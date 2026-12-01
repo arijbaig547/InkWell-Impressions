@@ -20923,7 +20923,10 @@ const products = [{
     ],
 
     images: [
-        "assets/assets/images/products/non-woven/IS214/IS214-Black.webp"
+        "assets/assets/images/products/non-woven/IS214/IS214-Black.webp",
+        "assets/assets/images/products/non-woven/IS214/IS214-Back.webp",
+        "assets/assets/images/products/non-woven/IS214/IS214-Promo1.webp",
+        "assets/assets/images/products/non-woven/IS214/IS214-Side.webp"
     ],
 
     specs: {
@@ -30124,33 +30127,48 @@ pricing: {
     ]
   },
 
-  pricing: {
+pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$11.63", "$8.95", "$7.66", "$6.48", "$6.31", "$6.15", "$5.52", "$5.22"] },
-        { label: "2 Color Imprint", prices: ["$12.24", "$9.56", "$8.26", "$7.20", "$7.01", "$6.84", "$6.14", "$5.84"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$13.42", "$10.74", "$9.41", "$8.58", "$8.36", "$8.15", "$7.31", "$7.01"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$11.63", "$8.95", "$7.66", "$6.48", "$6.31", "$6.15", "$5.52", "$5.40"]
+            },
+            {
+                label: "Colors - 2 Color Imprint - 1 Location",
+                prices: ["$12.24", "$9.56", "$8.26", "$7.20", "$7.01", "$6.84", "$6.14", "$6.00"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$13.42", "$10.74", "$9.41", "$8.58", "$8.36", "$8.15", "$7.31", "$7.15"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$5.52", "$4.25", "$3.64", "$3.08", "$3.00", "$2.93", "$2.63", "$2.33"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$5.52", "$4.25", "$3.64", "$3.08", "$3.00", "$2.93", "$2.63", "$2.57"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -30324,22 +30342,22 @@ pricing: {
         ]
     },
 
-  pricing: {
+pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$16.26", "$16.14", "$15.62", "$14.95", "$14.56", "$14.19", "$12.74", "$12.46"]
+                prices: ["$12.53", "$10.05", "$5.62", "$4.94", "$4.82", "$4.69", "$4.21", "$4.12"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$16.93", "$16.82", "$16.29", "$15.67", "$15.26", "$14.88", "$13.36", "$13.06"]
+                prices: ["$13.14", "$10.67", "$6.22", "$5.66", "$5.52", "$5.38", "$4.83", "$4.72"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$18.23", "$18.11", "$17.58", "$17.05", "$16.61", "$16.19", "$14.53", "$14.21"]
+                prices: ["$14.32", "$11.84", "$7.37", "$7.04", "$6.86", "$6.69", "$6.00", "$5.87"]
             },
             {
                 label: "Add Location",
@@ -30358,7 +30376,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$15.45", "$15.33", "$14.84", "$14.21", "$13.84", "$13.49", "$12.11", "$11.84"]
+                prices: ["$11.90", "$9.55", "$5.34", "$4.69", "$4.57", "$4.45", "$4.00", "$3.91"]
             }
         ],
         priceIncludes: "Blank",
@@ -30430,19 +30448,19 @@ pricing: {
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$24.49", "$18.81", "$15.95", "$11.14", "$10.85", "$10.57", "$9.49", "$9.19"]
+                prices: ["$24.49", "$18.81", "$15.95", "$11.14", "$10.85", "$10.57", "$9.49", "$9.28"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$25.11", "$19.42", "$16.55", "$11.86", "$11.55", "$11.26", "$10.10", "$9.80"]
+                prices: ["$25.11", "$19.42", "$16.55", "$11.86", "$11.55", "$11.26", "$10.10", "$9.88"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$26.28", "$20.60", "$17.70", "$13.24", "$12.89", "$12.57", "$11.28", "$10.98"]
+                prices: ["$26.28", "$20.60", "$17.70", "$13.24", "$12.89", "$12.57", "$11.28", "$11.03"]
             },
             {
                 label: "Add Location",
-                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$0.83"]
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
             }
         ],
         priceIncludes: "1 Location",
@@ -30457,7 +30475,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$23.27", "$17.87", "$15.15", "$10.58", "$10.31", "$10.05", "$9.02", "$8.72"]
+                prices: ["$23.27", "$17.87", "$15.15", "$10.58", "$10.31", "$10.05", "$9.02", "$8.82"]
             }
         ],
         priceIncludes: "Blank",
@@ -30546,11 +30564,11 @@ pricing: {
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$15.33", "$11.90", "$11.06", "$5.94", "$5.79", "$5.64", "$5.06", "$4.76"]
+                prices: ["$15.33", "$11.90", "$11.06", "$5.94", "$5.79", "$5.64", "$5.06", "$4.95"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$15.94", "$12.52", "$11.66", "$6.66", "$6.49", "$6.32", "$5.68", "$5.38"]
+                prices: ["$15.94", "$12.52", "$11.66", "$6.66", "$6.49", "$6.32", "$5.68", "$5.55"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
@@ -30562,7 +30580,7 @@ pricing: {
             }
         ],
         priceIncludes: "1 Location",
-        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
         leadTime: "5-7 Business Days after Art Approval",
         setupCharge: "$56.25 (V)",
         repeatSetup: "Free"
@@ -30573,7 +30591,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$14.56", "$11.31", "$10.51", "$5.64", "$5.49", "$5.35", "$4.81", "$4.51"]
+                prices: ["$14.56", "$11.31", "$10.51", "$5.64", "$5.49", "$5.35", "$4.81", "$4.70"]
             }
         ],
         priceIncludes: "Blank",
@@ -31459,22 +31477,22 @@ pricing: {
         ]
     },
 
-  pricing: {
+pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$14.78", "$14.68", "$13.88", "$14.95", "$14.56", "$14.19", "$12.74", "$12.44"]
+                prices: ["$16.26", "$16.14", "$15.62", "$14.95", "$14.56", "$14.19", "$12.74", "$12.46"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$15.39", "$15.29", "$14.48", "$15.67", "$15.26", "$14.88", "$13.36", "$13.06"]
+                prices: ["$16.93", "$16.82", "$16.29", "$15.67", "$15.26", "$14.88", "$13.36", "$13.06"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$16.57", "$16.47", "$15.63", "$17.05", "$16.61", "$16.19", "$14.53", "$14.23"]
+                prices: ["$18.23", "$18.11", "$17.58", "$17.05", "$16.61", "$16.19", "$14.53", "$14.21"]
             },
             {
                 label: "Add Location",
@@ -31493,7 +31511,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$14.04", "$13.94", "$13.19", "$14.21", "$13.84", "$13.49", "$12.11", "$11.81"]
+                prices: ["$15.45", "$15.33", "$14.84", "$14.21", "$13.84", "$13.49", "$12.11", "$11.84"]
             }
         ],
         priceIncludes: "Blank",
@@ -31840,33 +31858,48 @@ pricing: {
     ]
   },
 
-  pricing: {
+ pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$26.85", "$20.65", "$18.15", "$16.28", "$15.86", "$15.46", "$13.88", "$13.58"] },
-        { label: "2 Color Imprint", prices: ["$27.46", "$21.26", "$18.75", "$17.00", "$16.56", "$16.14", "$14.49", "$14.19"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$28.64", "$22.44", "$19.90", "$18.38", "$17.91", "$17.45", "$15.67", "$15.37"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$26.85", "$20.65", "$18.15", "$16.28", "$15.86", "$15.46", "$13.88", "$13.57"]
+            },
+            {
+                label: "Colors - 2 Color Imprint - 1 Location",
+                prices: ["$27.46", "$21.26", "$18.75", "$17.00", "$16.56", "$16.14", "$14.49", "$14.17"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$28.64", "$22.44", "$19.90", "$18.38", "$17.91", "$17.45", "$15.67", "$15.32"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$12.75", "$9.81", "$8.62", "$7.74", "$7.54", "$7.35", "$6.60", "$6.30"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$12.75", "$9.81", "$8.62", "$7.74", "$7.54", "$7.35", "$6.60", "$6.45"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -31927,30 +31960,42 @@ pricing: {
 
   pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$23.78", "$20.20", "$18.05", "$18.85", "$18.36", "$17.90", "$16.07", "$15.77"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$25.57", "$21.99", "$19.80", "$20.95", "$20.41", "$19.89", "$17.86", "$17.56"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$26.16", "$22.22", "$20.31", "$18.85", "$18.36", "$17.90", "$16.07", "$15.71"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$28.13", "$24.19", "$22.28", "$20.95", "$20.41", "$19.89", "$17.86", "$17.46"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$22.59", "$19.19", "$17.15", "$17.90", "$17.44", "$17.00", "$15.26", "$14.96"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$24.85", "$21.11", "$19.29", "$17.90", "$17.44", "$17.00", "$15.26", "$14.92"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -32006,33 +32051,48 @@ pricing: {
     ]
   },
 
-  pricing: {
+ pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$18.66", "$14.37", "$13.05", "$11.26", "$10.96", "$10.69", "$9.59", "$9.29"] },
-        { label: "2 Color Imprint", prices: ["$19.28", "$14.98", "$13.65", "$11.98", "$11.66", "$11.37", "$10.21", "$9.91"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$20.45", "$16.16", "$14.80", "$13.36", "$13.01", "$12.68", "$11.38", "$11.08"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$18.66", "$14.37", "$13.05", "$11.26", "$10.96", "$10.69", "$9.59", "$9.38"]
+            },
+            {
+                label: "Colors - 2 Color Imprint - 1 Location",
+                prices: ["$19.28", "$14.98", "$13.65", "$11.98", "$11.66", "$11.37", "$10.21", "$9.98"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$20.45", "$16.16", "$14.80", "$13.36", "$13.01", "$12.68", "$11.38", "$11.13"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$17.55", "$13.51", "$12.27", "$10.58", "$10.31", "$10.05", "$9.02", "$8.72"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$17.55", "$13.51", "$12.27", "$10.58", "$10.31", "$10.05", "$9.02", "$8.82"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -32825,33 +32885,49 @@ pricing: {
     ]
   },
 
-  pricing: {
+pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$32.57", "$25.01", "$22.39", "$19.84", "$19.32", "$18.83", "$16.91", "$16.61"] },
-        { label: "2 Color Imprint", prices: ["$33.19", "$25.62", "$22.99", "$20.56", "$20.02", "$19.52", "$17.52", "$17.22"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$34.36", "$26.80", "$24.14", "$21.94", "$21.37", "$20.83", "$18.70", "$18.40"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$32.57", "$25.01", "$22.39", "$19.84", "$19.32", "$18.83", "$16.91", "$16.53"]
+            },
+            {
+                label: "Colors - 2 Color Imprint - 1 Location",
+                prices: ["$33.19", "$25.62", "$22.99", "$20.56", "$20.02", "$19.52", "$17.52", "$17.13"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$34.36", "$26.80", "$24.14", "$21.94", "$21.37", "$20.83", "$18.70", "$18.28"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$30.95", "$23.76", "$21.27", "$18.84", "$18.35", "$17.89", "$16.06", "$15.76"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$30.95", "$23.76", "$21.27", "$18.84", "$18.35", "$17.89", "$16.06", "$15.70"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
+
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -33240,22 +33316,22 @@ pricing: {
         ]
     },
 
- pricing: {
+pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$13.13", "$10.08", "$8.55", "$5.87", "$5.72", "$5.57", "$5.00", "$4.70"]
+                prices: ["$13.13", "$10.08", "$8.55", "$5.87", "$5.72", "$5.57", "$5.00", "$4.89"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$13.75", "$10.70", "$9.15", "$6.59", "$6.42", "$6.25", "$5.61", "$5.31"]
+                prices: ["$13.75", "$10.70", "$9.15", "$6.59", "$6.42", "$6.25", "$5.61", "$5.49"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$14.92", "$11.87", "$10.30", "$7.97", "$7.76", "$7.56", "$6.79", "$6.49"]
+                prices: ["$14.92", "$11.87", "$10.30", "$7.97", "$7.76", "$7.56", "$6.79", "$6.64"]
             },
             {
                 label: "Add Location",
@@ -33274,7 +33350,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$6.24", "$4.79", "$4.06", "$2.78", "$2.71", "$2.64", "$2.37", "$2.07"]
+                prices: ["$6.24", "$4.79", "$4.06", "$2.78", "$2.71", "$2.64", "$2.37", "$2.32"]
             }
         ],
         priceIncludes: "Blank",
@@ -34645,18 +34721,18 @@ pricing: {
         ]
     },
 
-  pricing: {
+pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$16.11", "$12.43", "$11.15", "$7.96", "$7.75", "$7.55", "$6.78", "$6.48"]
+                prices: ["$16.11", "$12.43", "$11.15", "$7.96", "$7.75", "$7.55", "$6.78", "$6.63"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$16.72", "$13.04", "$11.75", "$8.68", "$8.45", "$8.24", "$7.39", "$7.09"]
+                prices: ["$16.72", "$13.04", "$11.75", "$8.68", "$8.45", "$8.24", "$7.39", "$7.23"]
             },
             {
                 label: "Add Location",
@@ -34675,14 +34751,14 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$7.65", "$5.90", "$5.30", "$3.78", "$3.68", "$3.59", "$3.22", "$2.92"]
+                prices: ["$7.65", "$5.90", "$5.30", "$3.78", "$3.68", "$3.59", "$3.22", "$3.15"]
             }
         ],
         priceIncludes: "Blank",
         leadTime: "Within 2 to 3 Business Days",
         moq: "12 Pcs - Pls contact us for pricing"
     }
-},
+},  
 
     additionalCharges: {
         setupCharge: "$56.25 (V)",
@@ -34934,26 +35010,26 @@ pricing: {
         ]
     },
 
-   pricing: {
+ pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$13.24", "$9.66", "$7.75", "$6.85", "$6.67", "$6.51", "$5.84", "$5.54"]
+                prices: ["$13.24", "$9.66", "$7.75", "$6.85", "$6.67", "$6.51", "$5.84", "$5.71"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$13.86", "$10.28", "$8.35", "$7.57", "$7.38", "$7.19", "$6.45", "$6.15"]
+                prices: ["$13.86", "$10.28", "$8.35", "$7.57", "$7.38", "$7.19", "$6.45", "$6.31"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$15.03", "$11.45", "$9.50", "$8.95", "$8.72", "$8.50", "$7.63", "$7.33"]
+                prices: ["$15.03", "$11.45", "$9.50", "$8.95", "$8.72", "$8.50", "$7.63", "$7.46"]
             },
             {
                 label: "Add Location",
-                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$0.83"]
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
             }
         ],
         priceIncludes: "1 Location",
@@ -34968,7 +35044,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$12.58", "$9.18", "$7.36", "$6.50", "$6.34", "$6.17", "$5.54", "$5.24"]
+                prices: ["$12.58", "$9.18", "$7.36", "$6.50", "$6.34", "$6.17", "$5.54", "$5.42"]
             }
         ],
         priceIncludes: "Blank",
@@ -35516,22 +35592,22 @@ pricing: {
         ]
     },
 
-  pricing: {
+pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$16.66", "$14.47", "$13.59", "$12.49", "$12.17", "$11.86", "$10.65", "$10.35"]
+                prices: ["$16.66", "$14.47", "$13.59", "$12.49", "$12.17", "$11.86", "$10.65", "$10.41"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$17.27", "$15.09", "$14.19", "$13.21", "$12.87", "$12.54", "$11.26", "$10.96"]
+                prices: ["$17.27", "$15.09", "$14.19", "$13.21", "$12.87", "$12.54", "$11.26", "$11.01"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$18.45", "$16.26", "$15.34", "$14.59", "$14.21", "$13.85", "$12.44", "$12.14"]
+                prices: ["$18.45", "$16.26", "$15.34", "$14.59", "$14.21", "$13.85", "$12.44", "$12.16"]
             },
             {
                 label: "Add Location",
@@ -35550,7 +35626,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$15.83", "$13.75", "$12.91", "$11.87", "$11.56", "$11.27", "$10.11", "$9.81"]
+                prices: ["$15.83", "$13.75", "$12.91", "$11.87", "$11.56", "$11.27", "$10.11", "$9.89"]
             }
         ],
         priceIncludes: "Blank",
@@ -35620,19 +35696,19 @@ pricing: {
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$21.06", "$16.21", "$14.85", "$13.22", "$12.88", "$12.55", "$11.27", "$10.97"]
+                prices: ["$21.06", "$16.21", "$14.85", "$13.22", "$12.88", "$12.55", "$11.27", "$11.02"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$21.67", "$16.82", "$15.45", "$13.94", "$13.58", "$13.24", "$11.88", "$11.58"]
+                prices: ["$21.67", "$16.82", "$15.45", "$13.94", "$13.58", "$13.24", "$11.88", "$11.62"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$22.85", "$18.00", "$16.60", "$15.32", "$14.93", "$14.55", "$13.06", "$12.76"]
+                prices: ["$22.85", "$18.00", "$16.60", "$15.32", "$14.93", "$14.55", "$13.06", "$12.77"]
             },
             {
                 label: "Add Location",
-                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$0.83"]
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
             }
         ],
         priceIncludes: "1 Location",
@@ -35647,7 +35723,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$19.79", "$15.24", "$13.96", "$12.43", "$12.11", "$11.80", "$10.60", "$10.30"]
+                prices: ["$19.79", "$15.24", "$13.96", "$12.43", "$12.11", "$11.80", "$10.60", "$10.36"]
             }
         ],
         priceIncludes: "Blank",
@@ -36153,19 +36229,19 @@ pricing: {
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$19.79", "$15.19", "$13.35", "$11.63", "$11.33", "$11.04", "$9.91", "$9.61"]
+                prices: ["$19.79", "$15.19", "$13.35", "$11.63", "$11.33", "$11.04", "$9.91", "$9.69"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$20.40", "$15.80", "$13.95", "$12.35", "$12.03", "$11.72", "$10.52", "$10.22"]
+                prices: ["$20.40", "$15.80", "$13.95", "$12.35", "$12.03", "$11.72", "$10.52", "$10.29"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$21.58", "$16.98", "$15.10", "$13.73", "$13.37", "$13.03", "$11.70", "$11.40"]
+                prices: ["$21.58", "$16.98", "$15.10", "$13.73", "$13.37", "$13.03", "$11.70", "$11.44"]
             },
             {
                 label: "Add Location",
-                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$0.83"]
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
             }
         ],
         priceIncludes: "1 Location",
@@ -36180,7 +36256,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$18.80", "$14.43", "$12.68", "$11.05", "$10.76", "$10.49", "$9.42", "$9.12"]
+                prices: ["$18.80", "$14.43", "$12.68", "$11.05", "$10.76", "$10.49", "$9.42", "$9.21"]
             }
         ],
         priceIncludes: "Blank",
