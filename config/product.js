@@ -30030,22 +30030,22 @@ pricing: {
         ]
     },
 
-  pricing: {
+pricing: {
     spot: {
         label: "PRICING (USD)",
         quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$10.28", "$9.46", "$8.89", "$9.71", "$9.46", "$9.22", "$8.27", "$7.97"]
+                prices: ["$10.28", "$9.46", "$8.89", "$9.71", "$9.46", "$9.22", "$9.10", "$8.88"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$10.89", "$10.07", "$9.49", "$10.43", "$10.16", "$9.90", "$8.89", "$8.59"]
+                prices: ["$10.89", "$10.07", "$9.49", "$10.43", "$10.16", "$9.90", "$9.78", "$9.54"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$12.07", "$11.25", "$10.64", "$11.81", "$11.50", "$11.21", "$10.06", "$9.76"]
+                prices: ["$12.07", "$11.25", "$10.64", "$11.81", "$11.50", "$11.21", "$11.07", "$10.80"]
             },
             {
                 label: "Add Location",
@@ -30064,7 +30064,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$9.77", "$8.99", "$8.45", "$9.23", "$8.99", "$8.76", "$7.86", "$7.56"]
+                prices: ["$9.77", "$8.99", "$8.45", "$9.23", "$8.99", "$8.76", "$8.65", "$8.44"]
             }
         ],
         priceIncludes: "Blank",
@@ -30767,32 +30767,44 @@ pricing: {
         ]
     },
 
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$11.28", "$13.29", "$11.81", "$11.29", "$10.86", "$10.61"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$13.20", "$15.74", "$14.18", "$13.62", "$13.13", "$13.05"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$10.71", "$12.63", "$11.22", "$10.73", "$10.31", "$10.09"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
+   pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$14.88", "$11.91", "$10.25", "$9.95", "$9.69", "$9.44", "$9.33", "$9.10"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$16.67", "$13.70", "$12.00", "$12.05", "$11.74", "$11.44", "$11.30", "$11.02"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$14.13", "$11.32", "$9.74", "$9.46", "$9.21", "$8.98", "$8.87", "$8.65"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
 
     additionalCharges: {
         setupCharge: "$56.25 (V)",
@@ -33861,33 +33873,48 @@ pricing: {
     ]
   },
 
-  pricing: {
+ pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$9.71", "$7.66", "$6.49", "$6.70", "$6.52", "$6.36", "$5.71", "$5.41"] },
-        { label: "2 Color Imprint", prices: ["$10.32", "$8.27", "$7.09", "$7.42", "$7.22", "$7.04", "$6.32", "$6.02"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$11.50", "$9.45", "$8.24", "$8.80", "$8.57", "$8.35", "$7.50", "$7.20"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - 1 Color Imprint - 1 Location",
+                prices: ["$9.71", "$7.66", "$6.49", "$6.70", "$6.52", "$6.36", "$6.28", "$6.12"]
+            },
+            {
+                label: "Colors - 2 Color Imprint - 1 Location",
+                prices: ["$10.32", "$8.27", "$7.09", "$7.42", "$7.22", "$7.04", "$6.95", "$6.78"]
+            },
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$11.50", "$9.45", "$8.24", "$8.80", "$8.57", "$8.35", "$8.25", "$8.05"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$9.23", "$7.28", "$6.17", "$6.36", "$6.19", "$6.04", "$5.42", "$5.12"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Blank",
+                prices: ["$9.23", "$7.28", "$6.17", "$6.36", "$6.19", "$6.04", "$5.96", "$5.82"]
+            }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -33957,15 +33984,15 @@ pricing: {
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$22.96", "$17.64", "$13.79", "$13.02", "$12.68", "$12.36", "$11.10", "$11.91", "$11.61"]
+                prices: ["$22.96", "$17.64", "$13.79", "$13.02", "$12.68", "$12.36", "$12.21", "$11.91", "$11.49"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$23.57", "$18.26", "$14.39", "$13.74", "$13.38", "$13.04", "$11.71", "$12.57", "$12.27"]
+                prices: ["$23.57", "$18.26", "$14.39", "$13.74", "$13.38", "$13.04", "$12.88", "$12.57", "$12.12"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$24.75", "$19.43", "$15.54", "$15.12", "$14.73", "$14.35", "$12.89", "$13.83", "$13.53"]
+                prices: ["$24.75", "$19.43", "$15.54", "$15.12", "$14.73", "$14.35", "$14.18", "$13.83", "$13.34"]
             },
             {
                 label: "Add Location",
@@ -33984,7 +34011,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$21.81", "$16.76", "$13.10", "$12.37", "$12.05", "$11.75", "$10.54", "$11.32", "$11.02"]
+                prices: ["$21.81", "$16.76", "$13.10", "$12.37", "$12.05", "$11.75", "$11.60", "$11.32", "$10.92"]
             }
         ],
         priceIncludes: "Blank",
@@ -34114,11 +34141,11 @@ pricing: {
     }
 },
 {
-    id: "ibat161",
+    id: "ibtm161",
     isBelpromo: true,
     templatesAvailable: false,
     name: "Double Wall Acrylic Tumbler With Straw - 16 oz",
-    code: "IBAT161",
+    code: "IBTM161",
     featureImage: "assets/assets/images/products/travel mugs/IBTM161/IBTM161-Featured.webp",
     slug: "double-wall-acrylic-tumbler-with-straw-16-oz",
     category: "Travel Mugs",
@@ -34182,15 +34209,15 @@ pricing: {
         rows: [
             {
                 label: "Colors - 1 Color Imprint - 1 Location",
-                prices: ["$9.97", "$7.72", "$6.45", "$4.28", "$4.17", "$4.07", "$3.65", "$3.92"]
+                prices: ["$9.97", "$7.72", "$6.45", "$4.28", "$4.17", "$4.07", "$4.02", "$3.92"]
             },
             {
                 label: "Colors - 2 Color Imprint - 1 Location",
-                prices: ["$10.59", "$8.34", "$7.05", "$5.00", "$4.87", "$4.75", "$4.26", "$4.58"]
+                prices: ["$10.59", "$8.34", "$7.05", "$5.00", "$4.87", "$4.75", "$4.69", "$4.58"]
             },
             {
                 label: "Colors - Full Color - 1 Location",
-                prices: ["$11.76", "$9.51", "$8.20", "$6.38", "$6.22", "$6.06", "$5.44", "$5.84"]
+                prices: ["$11.76", "$9.51", "$8.20", "$6.38", "$6.22", "$6.06", "$5.99", "$5.84"]
             },
             {
                 label: "Add Location",
@@ -34209,7 +34236,7 @@ pricing: {
         rows: [
             {
                 label: "Blank",
-                prices: ["$9.47", "$7.33", "$6.13", "$4.07", "$3.96", "$3.86", "$3.47", "$3.72"]
+                prices: ["$9.47", "$7.33", "$6.13", "$4.07", "$3.96", "$3.86", "$3.81", "$3.72"]
             }
         ],
         priceIncludes: "Blank",
@@ -37116,6 +37143,1261 @@ pricing: {
     secondSideImprint: "$1.00 (G) for Any Amount of Colors"
   }
 },
+{
+  id: "ibtm200",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Acrylic Tumbler - 14 oz",
+  code: "IBTM200",
+  featureImage: "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Featured.webp",
+  slug: "double-wall-acrylic-tumbler-14-oz",
+  category: "Travel Mugs",
+  material: "Double Wall Acrylic",
+  size: '2.5" Base x 6.5" H',
+  imprint: '3"W x 3"H',
+  hideGusset: true,
+  price: 6.25,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Red.webp",
+  description: "14 oz double wall acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Black.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Red.webp",
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Black.webp",
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Lime Green.webp",
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Featured.webp",
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "14 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM200",
+    material: "Double Wall Acrylic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "9.6 lbs",
+        boxDims: '18.7" L x 18.7" W x 7.87" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.70", "$12.12", "$9.45", "$7.19", "$7.00", "$6.82", "$6.74", "$6.57"] },
+        { label: "2 Color Imprint", prices: ["$16.31", "$12.73", "$10.05", "$7.91", "$7.70", "$7.51", "$7.41", "$7.23"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.49", "$13.91", "$11.20", "$9.29", "$9.05", "$8.82", "$8.71", "$8.50"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$14.91", "$11.52", "$8.98", "$6.83", "$6.65", "$6.48", "$6.40", "$6.25"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm170",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Acrylic Tumbler With Straw - 20 oz",
+  code: "IBTM170",
+  featureImage: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Featured.webp",
+  slug: "double-wall-acrylic-tumbler-with-straw-20-oz",
+  category: "Travel Mugs",
+  material: "Double Wall Acrylic",
+  size: '7.5" H x 4" Rim x 2.65" Base',
+  imprint: '2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 4.90,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Lime Green.webp",
+  description: "20 oz double wall acrylic tumbler with a straw, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Blue.webp" },
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Charcoal.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Clear.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Lime Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Lime Green.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Charcoal.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Clear.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Red.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Promo2.webp",
+    "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM170",
+    material: "Double Wall Acrylic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "14.2 lbs",
+        boxDims: '21.06" L x 20.87" W x 8.46" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.74", "$12.02", "$9.45", "$5.63", "$5.48", "$5.34", "$5.28", "$5.15"] },
+        { label: "2 Color Imprint", prices: ["$16.35", "$12.63", "$10.05", "$6.35", "$6.18", "$6.03", "$5.95", "$5.81"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.53", "$13.81", "$11.20", "$7.73", "$7.53", "$7.34", "$7.25", "$7.07"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$14.95", "$11.41", "$8.98", "$5.35", "$5.21", "$5.08", "$5.02", "$4.90"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm150",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Solid Clear Orbit Acrylic Tumbler - 24 oz",
+  code: "IBTM150",
+  slug: "double-wall-solid-clear-orbit-acrylic-tumbler-24-oz",
+  category: "Travel Mugs",
+  material: "AS Double Wall Acrylic",
+  size: '8.25" H x 3.85" W',
+  imprint: '3.00" W x 2.25" H',
+  hideGusset: true,
+  price: 5.95,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp",
+  description: "24 oz double wall solid clear orbit acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Black.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Promo2.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM150",
+    material: "AS Double Wall Acrylic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "15.5 lbs",
+        boxDims: '21.06" L x 21.06" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.70", "$12.12", "$9.45", "$6.85", "$6.67", "$6.51", "$6.42", "$6.27"] },
+        { label: "2 Color Imprint", prices: ["$16.31", "$12.73", "$10.05", "$7.57", "$7.38", "$7.19", "$7.10", "$6.93"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.49", "$13.91", "$11.20", "$8.95", "$8.72", "$8.50", "$8.39", "$8.19"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$14.91", "$11.52", "$8.98", "$6.50", "$6.34", "$6.17", "$6.10", "$5.95"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm207",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Acrylic Tumbler With Straw - 16 oz",
+  code: "IBTM207",
+  featureImage: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Featured.webp",
+  slug: "double-wall-acrylic-tumbler-with-straw-16-oz",
+  category: "Travel Mugs",
+  material: "AS Acrylic",
+  size: '7" H x 2.5" W',
+  imprint: '1 Color Imprint Area: 2.50"W x 2.50"H | 2 Color Imprint Area: 2.50"W x 2.50"H | 3+ Colors Imprint Area: 2.50"W x 2.50"H',
+  hideGusset: true,
+  price: 5.53,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Green.webp",
+  description: "16 oz double wall acrylic tumbler with a straw, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Blue.webp" },
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Charcoal.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Clear.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Green.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Red.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Purple.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Green.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Charcoal.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Clear.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Orange.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Red.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Purple.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Promo2.webp",
+    "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM207",
+    material: "AS Acrylic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "11.2 lbs",
+        boxDims: '18.9" L x 18.9" W x 7.87" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.39", "$11.81", "$9.25", "$6.36", "$6.19", "$6.04", "$5.96", "$5.82"] },
+        { label: "2 Color Imprint", prices: ["$16.01", "$12.43", "$9.85", "$7.08", "$6.90", "$6.72", "$6.64", "$6.48"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.18", "$13.60", "$11.00", "$8.46", "$8.24", "$8.03", "$7.93", "$7.74"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$14.63", "$11.22", "$8.79", "$6.05", "$5.89", "$5.74", "$5.67", "$5.53"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm153",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Tall Double Wall Orbit Acrylic Tumbler - 20 oz",
+  code: "IBTM153",
+  slug: "tall-double-wall-orbit-acrylic-tumbler-20-oz",
+  category: "Travel Mugs",
+  material: "AS Double Wall Acrylic",
+  size: '8.75" H x 3.25" W',
+  imprint: 'Imprint Area: 2.75" W x 2.75" H',
+  hideGusset: true,
+  price: 6.16,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Lime Green.webp",
+  description: "20 oz tall double wall orbit acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Clear.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Lime Green.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Lime Green.webp",
+    "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Clear.webp",
+    "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM153",
+    material: "AS Double Wall Acrylic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "15.7 lbs",
+        boxDims: '18.31" L x 18.31" W x 9.84" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.54", "$11.96", "$9.35", "$7.09", "$6.91", "$6.73", "$6.65", "$6.49"] },
+        { label: "2 Color Imprint", prices: ["$16.15", "$12.57", "$9.95", "$7.81", "$7.61", "$7.42", "$7.32", "$7.15"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.33", "$13.75", "$11.10", "$9.19", "$8.95", "$8.73", "$8.62", "$8.41"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$14.76", "$11.36", "$8.88", "$6.73", "$6.56", "$6.39", "$6.31", "$6.16"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm129",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Single Wall Mason Jar - 24 oz",
+  code: "IBTM129",
+  slug: "single-wall-mason-jar-24-oz",
+  category: "Travel Mugs",
+  material: "AS Plastic",
+  size: '6" H x 3" W',
+  imprint: '2.75”w x 3.00”h',
+  hideGusset: true,
+  price: 4.57,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Red.webp",
+  description: "24 oz single wall mason jar tumbler, perfect for a rustic feel on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Apple Green", hex: "#8DB600", image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Apple Green.webp" },
+    { name: "Aqua", hex: "#00FFFF", image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Aqua.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Clear.webp" },
+    { name: "Graphite", hex: "#383838", image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Graphite.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Red.webp",
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Apple Green.webp",
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Aqua.webp",
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Clear.webp",
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Graphite.webp",
+    "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM129",
+    material: "AS Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "6.8 lbs",
+        boxDims: '18.9" x 18.9" x 6.69"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$13.76", "$10.59", "$8.29", "$5.26", "$5.12", "$4.99", "$4.93", "$4.81"] },
+        { label: "2 Color Imprint", prices: ["$14.37", "$11.20", "$8.89", "$5.98", "$5.82", "$5.67", "$5.60", "$5.47"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$15.55", "$12.38", "$10.04", "$7.36", "$7.16", "$6.98", "$6.90", "$6.73"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$13.07", "$10.05", "$7.88", "$4.99", "$4.86", "$4.74", "$4.68", "$4.57"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm007",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stemless Wine Tumbler - 12 oz",
+  code: "IBTM007",
+  slug: "stemless-wine-tumbler-12-oz",
+  category: "Travel Mugs",
+  material: "304 Stainless Steel",
+  size: '4.38"D',
+  imprint: '4.38"D',
+  hideGusset: true,
+  price: 14.15,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM007/IBTM007-White.webp",
+  description: "12 oz stemless wine tumbler, perfect for full-color sublimation designs.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/travel mugs/IBTM007/IBTM007-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM007/IBTM007-White.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM007",
+    material: "304 Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "13 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+ pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            {
+                label: "Colors - Full Color - 1 Location",
+                prices: ["$22.76", "$21.67", "$18.45", "$15.47", "$15.07", "$14.68", "$14.50", "$14.15"]
+            },
+            {
+                label: "Add Location",
+                prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"]
+            }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Travel Mugs are printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: null
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm002",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Tall Tube SS Thermal Tumbler - 20 oz",
+  code: "IBTM002",
+  slug: "tall-tube-ss-thermal-tumbler-20-oz",
+  category: "Travel Mugs",
+  material: "Stainless Steel",
+  size: '9.96"w x 9.96"h x 2.875"d',
+  imprint: '8.976"w x 9.094"h',
+  hideGusset: true,
+  price: 9.04,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM002/IBTM002-White.webp",
+  description: "20 oz tall tube stainless steel thermal tumbler, perfect for keeping your drinks hot or cold.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/travel mugs/IBTM002/IBTM002-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM002/IBTM002-White.webp",
+    "assets/assets/images/products/travel mugs/IBTM002/IBTM002-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM002",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "33 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$18.45", "$16.83", "$16.03", "$14.27", "$13.90", "$13.55", "$12.16", "$11.89"] },
+        { label: "2 Color Imprint", prices: ["$19.13", "$17.51", "$16.71", "$14.99", "$14.60", "$14.23", "$12.77", "$12.49"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$20.42", "$18.80", "$18.00", "$16.37", "$15.94", "$15.54", "$13.95", "$13.64"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Blank", prices: ["$14.02", "$12.79", "$12.18", "$10.85", "$10.57", "$10.30", "$9.25", "$9.04"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm014",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Sublimation SS Skinny Tumbler - 20 oz",
+  code: "IBTM014",
+  slug: "sublimation-ss-skinny-tumbler-20-oz",
+  category: "Travel Mugs",
+  material: "304 stainless steel",
+  size: '3.0"w x 8.3"h',
+  imprint: '9.39"W x 8.2"H',
+  hideGusset: true,
+  price: 14.10,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM014/IBTM014-White.webp",
+  description: "20 oz stainless steel skinny tumbler, perfect for full-color sublimation designs.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/travel mugs/IBTM014/IBTM014-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM014/IBTM014-White.webp",
+    "assets/assets/images/products/travel mugs/IBTM014/IBTM014-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM014/IBTM014-Promo2.webp",
+    "assets/assets/images/products/travel mugs/IBTM014/IBTM014-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM014",
+    material: "304 stainless steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "9.9 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$22.69", "$21.63", "$18.39", "$15.42", "$15.02", "$14.64", "$14.46", "$14.10"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm003",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Orca SS Thermal Travel Mug - 16 oz",
+  code: "IBTM003",
+  slug: "orca-ss-thermal-travel-mug-16-oz",
+  category: "Travel Mugs",
+  material: "Stainless Steel",
+  size: '7.25"w x 7.25"h x 3.4"d',
+  imprint: '10"w x 5.5"h',
+  hideGusset: true,
+  price: 16.19,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM003/IBTM003-White.webp",
+  description: "16 oz Orca stainless steel thermal travel mug, perfect for keeping your drinks hot or cold.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/travel mugs/IBTM003/IBTM003-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM003/IBTM003-White.webp",
+    "assets/assets/images/products/travel mugs/IBTM003/IBTM003-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM003/IBTM003-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM003",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "23 lbs",
+        boxDims: '16.5" W x 24" H x 9" L'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$25.93", "$24.70", "$21.05", "$17.70", "$17.24", "$16.80", "$16.59", "$16.19"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm011",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Sublimation Tumbler - 12 oz",
+  code: "IBTM011",
+  slug: "stainless-steel-sublimation-tumbler-12-oz",
+  category: "Travel Mugs",
+  material: "Stainless Steel",
+  size: '3.3"w x 5.7"h',
+  imprint: '9.4"w x 4.1"h',
+  hideGusset: true,
+  price: 12.68,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM011/IBTM011-White.webp",
+  description: "12 oz stainless steel sublimation tumbler, perfect for full-color custom designs.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/travel mugs/IBTM011/IBTM011-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM011/IBTM011-White.webp",
+    "assets/assets/images/products/travel mugs/IBTM011/IBTM011-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM011/IBTM011-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM011",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "13.2 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$20.40", "$19.42", "$16.55", "$13.86", "$13.50", "$13.16", "$12.99", "$12.68"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm006",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Fine Stainless Steel White Rim Cup - 12 oz",
+  code: "IBTM006",
+  slug: "fine-stainless-steel-white-rim-cup-12-oz",
+  category: "Travel Mugs",
+  material: "Enamel SPCC + 304 Stainless Steel Rim",
+  size: '3.39"w x 3.14"h',
+  imprint: '7.78"w x 2.44"h',
+  hideGusset: true,
+  price: 11.36,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM006/IBTM006-White.webp",
+  description: "12 oz fine stainless steel white rim cup, perfect for camping or everyday use.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/travel mugs/IBTM006/IBTM006-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM006/IBTM006-White.webp",
+    "assets/assets/images/products/travel mugs/IBTM006/IBTM006-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM006",
+    material: "Enamel SPCC + 304 Stainless Steel Rim",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "19.84 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$18.26", "$17.38", "$14.79", "$12.42", "$12.10", "$11.79", "$11.64", "$11.36"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm289",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Copper Coated Moscow Mule Mug - 16 oz",
+  code: "IBTM289",
+  slug: "copper-coated-moscow-mule-mug-16-oz",
+  category: "Travel Mugs",
+  material: "Copper Coated Stainless Steel",
+  size: '3.26" W x 3.7" H',
+  imprint: '1 Color to Full Color: 2.00”W x 1.50”H',
+  hideGusset: true,
+  price: 11.27,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM289/IBTM289-Copper.webp",
+  description: "16 oz copper coated stainless steel mug with a stainless steel handle, inspired by the classic Moscow Mule.",
+  popular: false,
+
+  colors: [
+    { name: "Copper", hex: "#B87333", image: "assets/assets/images/products/travel mugs/IBTM289/IBTM289-Copper.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM289/IBTM289-Copper.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM289",
+    material: "Copper Coated Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "36 pcs",
+        boxWeight: "16.8 lbs",
+        boxDims: '23.23" L x 15.55" W x 9.25" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$22.96", "$17.64", "$16.35", "$14.39", "$14.01", "$13.66", "$12.26", "$11.99"] },
+        { label: "2 Color Imprint", prices: ["$23.57", "$18.26", "$16.95", "$15.11", "$14.72", "$14.34", "$12.88", "$12.59"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$24.75", "$19.43", "$18.10", "$16.49", "$16.06", "$15.65", "$14.05", "$13.74"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$21.58", "$16.59", "$15.37", "$13.52", "$13.17", "$12.84", "$11.53", "$11.27"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtmc19",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Customized Plastic Tumbler - 18 oz",
+  code: "IBTMC19",
+  slug: "double-wall-customized-plastic-tumbler-18-oz",
+  category: "Travel Mugs",
+  material: "plastic",
+  size: '7.3" H x 3.8" W',
+  imprint: '2.75”W x 1.50”H',
+  hideGusset: true,
+  price: 2.92,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTMC19/IBTMC19-Green.webp",
+  description: "18 oz double wall customized plastic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/travel mugs/IBTMC19/IBTMC19-Green.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTMC19/IBTMC19-Green.webp"
+  ],
+
+  specs: {
+    weight: "18 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTMC19",
+    material: "plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "12.5 lbs",
+        boxDims: '20.47" L x 20.47" W x 7.87" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$13.13", "$10.08", "$8.55", "$6.73", "$6.56", "$6.39", "$6.31", "$6.16"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.24", "$4.79", "$4.06", "$3.19", "$3.11", "$3.03", "$2.99", "$2.92"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibtm253",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Hombre Color Changing Tumbler - 16 oz",
+  code: "IBTM253",
+  slug: "hombre-color-changing-tumbler-16-oz",
+  category: "Travel Mugs",
+  material: "Plastic",
+  size: '3.55" W x 5" H x 2.75" B',
+  imprint: '3" W x 2.5" H',
+  hideGusset: true,
+  price: 2.72,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Pink.webp",
+  description: "16 oz Hombre color changing tumbler, perfect for a fun and refreshing drink experience.",
+  popular: false,
+
+  colors: [
+    { name: "Aqua Blue", hex: "#00FFFF", image: "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Aqua.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Orange.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Pink.webp" },
+    { name: "Yellow", hex: "#FFD700", image: "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Yellow.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Pink.webp",
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Aqua.webp",
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Orange.webp",
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Yellow.webp",
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Promo2.webp",
+    "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM253",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "120 pcs",
+        boxWeight: "14.05 lbs",
+        boxDims: '21.26" x 17.13" x 10.24"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.89", "$6.80", "$5.35", "$3.13", "$3.05", "$2.97", "$2.94", "$2.86"] },
+        { label: "2 Color Imprint", prices: ["$9.50", "$7.41", "$5.95", "$3.85", "$3.75", "$3.66", "$3.61", "$3.52"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.68", "$8.59", "$7.10", "$5.23", "$5.10", "$4.97", "$4.91", "$4.79"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.45", "$6.46", "$5.08", "$2.98", "$2.90", "$2.83", "$2.79", "$2.72"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+
+
+//SPORTS BOTTLES STARTS FROM HERE//
 {
     id: "ibsb20",
     isBelpromo: true,
