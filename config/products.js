@@ -2981,7 +2981,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.4375"H x 4"R x 3"Base',
-  price: 7.63,
+  price: 3.06,
   image: "assets/assets/images/products/ceramic mugs/IBCM1300/IBCM1300-White.webp",
   description: "Premium 13 oz stoneware campfire mug featuring UV DTF printing for vibrant, long-lasting designs.",
   popular: false
@@ -2989,12 +2989,13 @@ const products = [{
 {
   id: "ibcms7102",
   isBelpromo: true,
-  name: "11 oz Full Color Glossy Photo Mug", code: "IBCMS7102",
+  name: "11 oz Full Color Glossy Photo Mug", 
+  code: "IBCMS7102",
   slug: "11-oz-full-color-glossy-photo-mug",
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.5" W x 3.75" H x 3" R',
-  price: 5.18,
+  price: 4.20,
   image: "assets/assets/images/products/ceramic mugs/IBCMS7102/IBCMS7102-White.webp",
   description: "Glossy white ceramic mug with a large imprint area and comfortable curved handle, perfect for vibrant full-color photo sublimation.",
   popular: false
@@ -3009,7 +3010,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.10"W x 3.75"H x 3.15"B',
-  price: 3.32,
+  price: 1.75,
   image: "assets/assets/images/products/ceramic mugs/IBCM7102/IBCM7102-Pink.webp",
   description: "Traditional 11 oz ceramic mug in seventeen vibrant colors, featuring a glossy exterior, matching interior, and a comfortable curved handle.",
   popular: false
@@ -3038,7 +3039,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '2.1"W x 4.1"H x 3.9"Rim',
-  price: 3.79,
+  price: 3.10,
   image: "assets/assets/images/products/ceramic mugs/IBCM5000/IBCM5000-Maroon.webp",
   description: "Bistro-style 16 oz wide body ceramic mug with a glossy vibrant finish and high-curved grip, perfect for easy grab-n-go promotional branding.",
   popular: false
@@ -3052,7 +3053,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.1"H x 3.9"Rim x 2.1"W',
-  price: 4.58,
+  price: 2.69,
   image: "assets/assets/images/products/ceramic mugs/IBCM5003/IBCM5003-White.webp",
   description: "Bistro-style 16 oz wide body mug featuring a sleek two-tone design with a black exterior and bright colored interior, perfect for a vibrant promotional look.",
   popular: false
@@ -3066,7 +3067,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.5" H x 3.75" W',
-  price: 4.97,
+  price: 3.90,
   image: "assets/assets/images/products/ceramic mugs/IBCMST2900/IBCMST2900-Black.webp",
   description: "Miami 16 oz two-tone bistro mug with a vibrant color interior, clean white exterior, and color-matching grip.",
   popular: false
@@ -3080,7 +3081,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5" W x 5" H x 4" B',
-  price: 7.60,
+  price: 5.64,
   image: "assets/assets/images/products/ceramic mugs/IBCM96/IBCM96-Natural.webp",
   description: "Personalized 17 oz tankard beer mug made of natural coated stoneware, perfect for corporate events or gifting.",
   popular: false
@@ -3094,7 +3095,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.25"W x 4.5"H x 3.25"B',
-  price: 5.82,
+  price: 4.57,
   image: "assets/assets/images/products/ceramic mugs/IBCM1039/IBCM1039-Red.webp",
   description: "15 oz ceramic mug featuring a unique cork base, matte exterior, glossy interior, and a modern square handle for a stylish grip.",
   popular: false
@@ -3108,7 +3109,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.125"H x 3.25"R x 4.75"W',
-  price: 3.76,
+  price: 2.94,
   image: "assets/assets/images/products/ceramic mugs/IBCM599/IBCM599-Teal.webp",
   description: "Smooth molded 12 oz ceramic mug with a glossy vibrant exterior and high-curved grip, perfect for easy grab-n-go branding.",
   popular: false
@@ -3122,7 +3123,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5" W x 3.25" H x 2.75" B',
-  price: 3.10,
+  price: 2.47,
   image: "assets/assets/images/products/ceramic mugs/IBCM1038/IBCM1038-Blue.webp",
   description: "Compact and stylish 10 oz. mug designed for convenient stacking and everyday use, featuring a glossy colored exterior and white interior.",
   popular: false
@@ -3136,7 +3137,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.9"W x 4.5"H x 3.3"Rim',
-  price: 4.66,
+  price: 3.17,
   image: "assets/assets/images/products/ceramic mugs/IBCM1015/IBCM1015-Green.webp",
   description: "Large 15 oz ceramic mug with a glossy color exterior and matching interior, featuring a comfortable C-curved handle for easy gripping.",
   popular: false
@@ -3150,7 +3151,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.75"W x 3.5"H x 3.5"B',
-  price: 5.12,
+  price: 4.13,
   image: "assets/assets/images/products/ceramic mugs/IBCM1036/IBCM1036-White.webp",
   description: "Stylish 16 oz matte ceramic mug with a glossy color interior, designed with a stackable shape for easy storage and modern appeal.",
   popular: false
@@ -3164,7 +3165,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.5"W x 2.5"H x 2.75"B',
-  price: 4.56,
+  price: 3.28,
   image: "assets/assets/images/products/ceramic mugs/IBCM1301/IBCM1301-Black.webp",
   description: "Sturdy 7.5 oz tin cup style ceramic mug with a slightly flared top to prevent spills and a speckled finish for a rustic campfire look.",
   popular: false
@@ -3178,7 +3179,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5"H x 5.9"R x 2"B',
-  price: 5.29,
+  price: 4.27,
   image: "assets/assets/images/products/ceramic mugs/IBCM1600/IBCM1600-Maroon.webp",
   description: "Bowl-shaped 18 oz ceramic soup mug with a thick curved grip and glossy vibrant exterior, perfect for cozy promotional gifting.",
   popular: false
@@ -3192,7 +3193,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.15"W x 5.25"H x 2.75"B',
-  price: 5.36,
+  price: 4.42,
   image: "assets/assets/images/products/ceramic mugs/IBCM1035/IBCM1035-Black.webp",
   description: "Unique 17 oz ceramic mug featuring a speckled matte top finish with a neutral bottom and a glossy color interior.",
   popular: false
@@ -3206,7 +3207,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.25"W x 3.5"H',
-  price: 5.53,
+  price: 3.90,
   image: "assets/assets/images/products/ceramic mugs/IBCM1009/IBCM1009-Cobalt Blue.webp",
   description: "Classic 12 oz ceramic diner mug featuring a glazed two-tone design with a contrasting black rim, perfect for custom branding.",
   popular: false
@@ -3220,7 +3221,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5"W X 4.5"H X 2.25"B',
-  price: 6.07,
+  price: 4.10,
   image: "assets/assets/images/products/ceramic mugs/IBCM1021/IBCM1021-White.webp",
   description: "Admiral 16 oz ceramic mug featuring a pottery-like glaze finish with an artisan bottom and comfortable grip, perfect for cozy drinks.",
   popular: false
@@ -3234,7 +3235,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.375"Brim x 4.75"H',
-  price: 4.92,
+  price: 3.52,
   image: "assets/assets/images/products/ceramic mugs/IBCM7105/IBCM7105-Blue.webp",
   description: "Mocha 16 oz large coffee mug with a glossy vibrant exterior and high curved grip for easy grab-n-go handling.",
   popular: false
@@ -3248,7 +3249,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.75"W x 4.25"H',
-  price: 4.56,
+  price: 3.28,
   image: "assets/assets/images/products/ceramic mugs/IBCM1255/IBCM1255-Black.webp",
   description: "Two-tone 12 oz ceramic mug featuring a classic white exterior and a vibrant colored interior, offering a wide imprint area for branding.",
   popular: false
@@ -3262,7 +3263,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Porcelain",
   size: '2.4"H x 2.15"Rim x 2"Base',
-  price: 7.17,
+  price: 4.92,
   image: "assets/assets/images/products/ceramic mugs/IBEXP12SET/IBEXP12SET-White.webp",
   description: "Elegant 3 oz white porcelain espresso cup and saucer set, perfect for adding a touch of class to your promotional coffee breaks.",
   popular: false
@@ -3276,7 +3277,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5"W x 5"H',
-  price: 5.89,
+  price: 4.83,
   image: "assets/assets/images/products/ceramic mugs/IBCM1025/IBCM1025-Mint.webp",
   description: "Nebula 16 oz ceramic mug with a matte exterior, speckle accents, and a pottery-like glaze finish for a rustic, artisan feel.",
   popular: false
@@ -3290,7 +3291,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.75”W x 4.6”H',
-  price: 4.76,
+  price: 3.90,
   image: "assets/assets/images/products/ceramic mugs/IBCM1031/IBCM1031-Burnt Orange.webp",
   description: "17 oz speckled bistro-style ceramic mug with a clay bottom accent and an easy comfort grip for a cozy drinking experience.",
   popular: false
@@ -3304,7 +3305,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5"W x 4.25"H',
-  price: 3.39,
+  price: 2.76,
   image: "assets/assets/images/products/ceramic mugs/IBCM1029/IBCM1029-Lime Green.webp",
   description: "10 oz ceramic mug featuring a unique sesame speckle outer finish and an easy comfort grip, perfect for cozy hot drinks.",
   popular: false
@@ -3319,7 +3320,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4"H x 3.7"R x 2.56"B',
-  price: 4.07,
+  price: 2.91,
   image: "assets/assets/images/products/ceramic mugs/IBCM1200/IBCM1200-Red.webp",
   description: "Latte 12 oz ceramic mug with a unique shape, glossy vibrant exterior, and high curved grip for easy grab-n-go handling.",
   popular: false
@@ -3333,7 +3334,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.5"H x 3.3"Rim x 4.9"W',
-  price: 5.71,
+  price: 3.99	,
   image: "assets/assets/images/products/ceramic mugs/IBCM15TT/IBCM15TT-Green.webp",
   description: "15 oz two-tone ceramic mug with a glossy white exterior and vibrant color interior, featuring an easy comfort grip C-curved handle.",
   popular: false
@@ -3347,7 +3348,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramics",
   size: '3.25"W x 4"H x 3"B',
-  price: 4.76,
+  price: 3.90,
   image: "assets/assets/images/products/ceramic mugs/IBCM5018/IBCM5018-White.webp",
   description: "12 oz stackable ceramic mug with a matte grey finish and a pop color interior, designed for convenient and stylish storage.",
   popular: false
@@ -3361,7 +3362,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.25"W x 4.25"H x 2.25"B',
-  price: 1.75,
+  price: 1.43,
   image: "assets/assets/images/products/ceramic mugs/IBCM5021/IBCM5021-Blue.webp",
   description: "10 oz ceramic mug featuring a unique marble glaze finish on the outside and a smooth glossy white interior.",
   popular: false
@@ -3375,7 +3376,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Porcelain",
   size: '2.25"H x 2.25"Rim x 1.25"Base',
-  price: 7.17,
+  price: 4.92,
   image: "assets/assets/images/products/ceramic mugs/IBEXP14SET/IBEXP14SET-White.webp",
   description: "Elegant 2.5 oz white porcelain espresso cup and saucer set, perfect for a refined coffee experience.",
   popular: false
@@ -3389,7 +3390,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Porcelain",
   size: '2.25"H x 2.5"Rim x 1.6"Base',
-  price: 7.17,
+  price: 4.92,
   image: "assets/assets/images/products/ceramic mugs/IBEXP10SET/IBEXP10SET-White.webp",
   description: "Classic 2.75 oz white porcelain espresso cup and saucer set, perfect for serving rich, concentrated coffee.",
   popular: false
@@ -3403,7 +3404,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4"W x 3.5"H',
-  price: 3.06,
+  price: 2.51	,
   image: "assets/assets/images/products/ceramic mugs/IBCM1032/IBCM1032-White.webp",
   description: "Modern 14 oz stackable ceramic mug designed for easy storage and everyday convenience, perfect for hot beverages.",
   popular: false
@@ -3417,7 +3418,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.5 "W x 3.75"H',
-  price: 5.04,
+  price: 3.28,
   image: "assets/assets/images/products/ceramic mugs/IBCM7101/IBCM7101-Orange.webp",
   description: "Stylish 11 oz black matte coffee mug with a vibrant color interior and an easy comfort grip C-curved handle.",
   popular: false
@@ -3431,7 +3432,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.75"W x 4.25"H',
-  price: 5.53,
+  price: 3.99,
   image: "assets/assets/images/products/ceramic mugs/IBCM6000/IBCM6000-Cobalt Blue.webp",
   description: "13 oz two-tone latte mug with a smooth white exterior and a vibrant color interior, perfect for custom branding.",
   popular: false
@@ -3445,7 +3446,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '2.4"W x 4"H x 3.7"Rim',
-  price: 3.88,
+  price: 3.17,
   image: "assets/assets/images/products/ceramic mugs/IBCM1203/IBCM1203-Yellow.webp",
   description: "12 oz two-tone latte mug with a unique shape, black matte exterior, glossy colored interior, and high curved grip.",
   popular: false
@@ -3459,7 +3460,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.5"H x 3.25"R x 4.9"B',
-  price: 7.41,
+  price: 6.02,
   image: "assets/assets/images/products/ceramic mugs/IBCMS15TT/IBCMS15TT-Green.webp",
   description: "15 oz two-tone photo sublimation ceramic mug with a glossy white exterior and vibrant colored interior, perfect for full-color branding.",
   popular: false
@@ -3473,7 +3474,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4"H x 3.35"Rim x 2"Base',
-  price: 7.48,
+  price: 6.15,
   image: "assets/assets/images/products/ceramic mugs/IBCMP01/IBCMP01-White.webp",
   description: "Classic 11 oz bistro-style vitrified porcelain mug, featuring fully customizable imprint areas for your branding.",
   popular: false
@@ -3487,7 +3488,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.9"W x 4.5"H x 3.3"Rim',
-  price: 2.73,
+  price: 1.79,
   image: "assets/assets/images/products/ceramic mugs/IBCM99268/IBCM99268-Black.webp",
   description: "Grande 15 oz wide body ceramic mug with a two-toned glossy vibrant exterior and bright white interior, perfect for promotional branding.",
   popular: false
@@ -3501,7 +3502,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.5"W X 5"H X 2.75"B',
-  price: 6.07,
+  price: 4.10,
   image: "assets/assets/images/products/ceramic mugs/IBCM1016/IBCM1016-Beige.webp",
   description: "20 oz Grande wide body ceramic mug with a smooth matte exterior, matching interior, and easy comfort grip.",
   popular: false
@@ -3515,7 +3516,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.80"W X 4.5"H X 2.25"B',
-  price: 5.09,
+  price: 4.18,
   image: "assets/assets/images/products/ceramic mugs/IBCM1019/IBCM1019-Black.webp",
   description: "Unique 17 oz ceramic mug featuring a drip glaze rim and interior finish, adding a creative touch to your morning coffee.",
   popular: false
@@ -3529,7 +3530,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.1"B x 5.1"H',
-  price: 6.92,
+  price: 5.64,
   image: "assets/assets/images/products/ceramic mugs/IBCM1003/IBCM1003-White.webp",
   description: "Large 23 oz ceramic mug with a matching interior and exterior, perfect for large coffees, teas, or hot chocolate.",
   popular: false
@@ -3543,7 +3544,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.1"H x 3.25"R x 2.25"B',
-  price: 3.14,
+  price: 2.11,
   image: "assets/assets/images/products/ceramic mugs/IBCMCP02/IBCMCP02-White.webp",
   description: "10 oz vitrified porcelain latte mug with fully customizable imprint areas, perfect for a sleek and professional look.",
   popular: false
@@ -3557,7 +3558,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3"H x 3 1/4"R x 1 7/8"B',
-  price: 3.71,
+  price: 2.76,
   image: "assets/assets/images/products/ceramic mugs/IBEXP06/IBEXP06-White.webp",
   description: "Classic 6 oz white ceramic coffee mug, perfect for espresso or small promotional giveaways.",
   popular: false
@@ -3571,7 +3572,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.9"W x 4.5"H x 3.3"Rim',
-  price: 7.10,
+  price: 4.96,
   image: "assets/assets/images/products/ceramic mugs/IBCMS1015/IBCMS1015-White.webp",
   description: "15 oz photo sublimation white ceramic mug with a glossy exterior, perfect for vibrant full-color wrap-around designs.",
   popular: false
@@ -3585,7 +3586,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '5"W x 3.8"H',
-  price: 6.26,
+  price: 3.07,
   image: "assets/assets/images/products/ceramic mugs/IBCM55169/IBCM55169-Milky White.webp",
   description: "Classic 11 oz diner-style ceramic mug in milky white, featuring a glossy finish and thick curved grip for easy handling.",
   popular: false
@@ -3599,7 +3600,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.8"H x 3.4"Rim',
-  price: 6.12,
+  price: 3.07,
   image: "assets/assets/images/products/ceramic mugs/IBCM8000/IBCM8000-Ivory.webp",
   description: "Classic 12 oz diner mug with a glossy exterior and thick curved grip, perfect for comfortable everyday use.",
   popular: false
@@ -3613,7 +3614,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.25"W x 3.5"H',
-  price: 3.15,
+  price: 2.54,
   image: "assets/assets/images/products/ceramic mugs/IBCM1026/IBCM1026-White.webp",
   description: "11 oz ceramic mug featuring a matte exterior with speckle accents and an artisan bottom, adding a rustic touch to your coffee.",
   popular: false
@@ -3627,7 +3628,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware with Faux Cork Bottom",
   size: '3.25"W X 4.75"H X 2.75"B',
-  price: 8.41,
+  price: 6.83,
   image: "assets/assets/images/products/ceramic mugs/IBCM1022/IBCM1022-White.webp",
   description: "Stylish 13 oz stoneware mug with a faux cork bottom, matching matte exterior and glossy interior, plus a removable push-on lid.",
   popular: false
@@ -3641,7 +3642,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.75"W x 4.75"H x 3"B',
-  price: 4.93,
+  price: 4.04,
   image: "assets/assets/images/products/ceramic mugs/IBCM1034/IBCM1034-White.webp",
   description: "Stylish 15 oz matte ceramic mug with a natural cork bottom to protect surfaces and provide a modern, comfortable hold.",
   popular: false
@@ -3655,7 +3656,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.6"W x 3.7"H',
-  price: 3.30,
+  price: 2.70,
   image: "assets/assets/images/products/ceramic mugs/IBCM1033/IBCM1033-Grey.webp",
   description: "Stylish 13 oz latte mug with a matte finish, clay bottom accent, and comfortable grip for cozy hot drinks.",
   popular: false
@@ -3669,7 +3670,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3"W x 4.75"H',
-  price: 3.64,
+  price: 2.91,
   image: "assets/assets/images/products/ceramic mugs/IBCM1024/IBCM1024-White.webp",
   description: "13.5 oz ceramic mug with a matte speckled exterior, artisan bottom, and comfortable grip for a rustic feel.",
   popular: false
@@ -3683,7 +3684,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '2.6"H x 2.25"Base x 2.25"Rim',
-  price: 2.98,
+  price: 2.22,
   image: "assets/assets/images/products/ceramic mugs/IBEXP09/IBEXP09-White.webp",
   description: "Small and durable 4 oz mini ceramic mug with a C-shaped handle, perfect for espresso shots or promotional samplers.",
   popular: false
@@ -3697,7 +3698,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '2.25"H x 2.5"R x 3.4"Base',
-  price: 3.76,
+  price: 2.66,
   image: "assets/assets/images/products/ceramic mugs/IBEXP01/IBEXP01-White.webp",
   description: "Traditional style 2 oz ceramic espresso mug with a glossy white exterior and easy comfort grip C-curved handle.",
   popular: false
@@ -3711,7 +3712,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '4.75" width x 4.5" Height x 3.25" Rim',
-  price: 7.49,
+  price: 6.15	,
   image: "assets/assets/images/products/ceramic mugs/IBCM7102BK/IBCM7102BK-Black.webp",
   description: "Magic 11 oz photo sublimation ceramic mug that reveals your custom design when filled with hot drinks.",
   popular: false
@@ -3725,7 +3726,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.75" W x 3.5" H x 3" B',
-  price: 4.08,
+  price: 3.18,
   image: "assets/assets/images/products/ceramic mugs/IBCM1037/IBCM1037-Blue.webp",
   description: "14 oz latte ceramic mug with a matte exterior, glossy interior, white rim, and modern square handle design.",
   popular: false
@@ -3739,7 +3740,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Porcelain",
   size: '2.25" H x 2.25" Rim x 1.4" Base',
-  price: 7.17,
+  price: 4.92,
   image: "assets/assets/images/products/ceramic mugs/IBEXP11SET/IBEXP11SET-White.webp",
   description: "Elegant 2.5 oz white porcelain espresso cup and saucer set, perfect for serving rich espresso.",
   popular: false
@@ -3753,7 +3754,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '4.72" H x 3.1" R x 3.9" B',
-  price: 4.62,
+  price: 3.08,
   image: "assets/assets/images/products/ceramic mugs/IBCM95/IBCM95-White.webp",
   description: "Unique 18 oz inverted ceramic mug with a smooth shiny finish, perfect for coffee or beer.",
   popular: false
@@ -3767,7 +3768,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.5" W x 5.75" H x 4" B',
-  price: 8.14,
+  price: 6.15,
   image: "assets/assets/images/products/ceramic mugs/IBCM31/IBCM31-Natural.webp",
   description: "Heavy-duty 24 oz ceramic beer stein with a square handle for a secure grip, perfect for beer or large coffees.",
   popular: false
@@ -3781,7 +3782,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '2.75" W x 4.75" H x 3.5" B',
-  price: 7.36,
+  price: 5.21,
   image: "assets/assets/images/products/ceramic mugs/IBCM32/IBCM32-Natural.webp",
   description: "Personalized 10 oz bullet-style ceramic beer mug, a great promotional item for corporate events and giveaways.",
   popular: false
@@ -3795,7 +3796,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '5.75" H x 3" R x 3.95" B',
-  price: 21.76,
+  price: 14.39,
   image: "assets/assets/images/products/ceramic mugs/IBCM09/IBCM09-Blue.webp",
   description: "Custom printed 18.5 oz beige stoneware beer stein with cobalt blue accents, perfect for Oktoberfest or events.",
   popular: false
@@ -3810,7 +3811,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '2.5" W x 2" H x 1.625" B',
-  price: 3.56,
+  price: 2.41,
   image: "assets/assets/images/products/ceramic mugs/IBEXP07/IBEXP07-White.webp",
   description: "Durable 2 oz stoneware espresso cup with a glossy finish, perfect for serving rich espresso shots. (Saucers sold separately)",
   popular: false
@@ -3824,7 +3825,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3.25" W x 3.15" H x 1.85" B',
-  price: 1.91,
+  price: 1.25	,
   image: "assets/assets/images/products/ceramic mugs/IBCMH1018/IBCMH1018-White.webp",
   description: "7.5 oz Bombay ceramic mug made of stoneware, perfect for coffee or tea.",
   popular: false
@@ -3908,7 +3909,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '5.75" H x 3" R x 3.95" B',
-  price: 21.76,
+  price: 14.39,
   image: "assets/assets/images/products/ceramic mugs/IBCM10/IBCM10-Brown.webp",
   description: "Custom printed 18.5 oz beige stoneware beer stein with brown accents, perfect for Oktoberfest or events.",
   popular: false
@@ -3922,7 +3923,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '6.45" H x 2.75" R x 3.75" B',
-  price: 21.76,
+  price: 14.68,
   image: "assets/assets/images/products/ceramic mugs/IBCM20/IBCM20-Blue.webp",
   description: "Personalized 17 oz tankard beer mug made of natural coated stoneware with blue decorations on top, bottom, and handle.",
   popular: false
@@ -3936,7 +3937,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '4.75" W x 4.25" H',
-  price: 5.41,
+  price: 3.58,
   image: "assets/assets/images/products/ceramic mugs/IBCMB1255/IBCMB1255-Blue.webp",
   description: "Java 12 oz ceramic mug featuring a sleek black exterior with a vibrant colored interior, perfect for custom branding.",
   popular: false
@@ -3950,7 +3951,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Ceramic",
   size: '3.25" W x 5.25" H x 4" B',
-  price: 9.23,
+  price: 6.15,
   image: "assets/assets/images/products/ceramic mugs/IBCM94/IBCM94-Beige.webp",
   description: "Personalized 24 oz beige ceramic beer mug with a straight body and footed base, ideal for restaurants or Oktoberfest.",
   popular: false
@@ -3965,7 +3966,7 @@ const products = [{
   category: "Ceramic Mugs",
   material: "Stoneware",
   size: '3" H x 2.5" W x 1.75" B',
-  price: 5.04,
+  price: 3.83,
   image: "assets/assets/images/products/ceramic mugs/IBCM977/IBCM977-Natural.webp",
   description: "Miniature 2 oz ceramic beer mug with handle, perfect for shots or beer samplers.",
   popular: false
@@ -3979,7 +3980,7 @@ const products = [{
   category: "Travel Mugs",
   material: "AS & PP",
   size: '4" W x 9.5" H x 3" B',
-  price: 9.30,
+  price: 7.68,
   image: "assets/assets/images/products/travel mugs/IBTM255/IBTM255-Black.webp",
   description: "40 oz single-wall plastic tumbler with handle, screw-on lid, and straw. Keeps your drinks cold on the go.",
   popular: false
@@ -3993,7 +3994,7 @@ const products = [{
   category: "Travel Mugs",
   material: "201 Stainless Steel | Plastic",
   size: '3.25" W x 7.9" H',
-  price: 2.33,
+  price: 2.57,
   image: "assets/assets/images/products/travel mugs/IBTM248/IBTM248-Green.webp",
   description: "16 oz double-wall tumbler with a color grip design, perfect for keeping drinks hot or cold.",
   popular: false
@@ -4007,7 +4008,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Inner: 304 Stainless Steel; Outer: 201 Stainless Steel",
   size: '4" W x 9.5" H x 3" B',
-  price: 17.05,
+  price: 13.32,
   image: "assets/assets/images/products/travel mugs/IBTM387/IBTM387-Red.webp",
   description: "40 oz double-wall vacuum-insulated stainless steel travel mug with handle, slider lid, and straw. Keeps drinks hot for 6 hours and cold for 10.",
   popular: false
@@ -4021,7 +4022,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '8.5" H x 3.5" W x 2.8" D',
-  price: 13.98,
+  price: 13.96,
   image: "assets/assets/images/products/travel mugs/IBTM393/IBTM393-White.webp",
   description: "28 oz stainless steel tumbler, perfect for keeping your drinks hot or cold on the go.",
   popular: false
@@ -4035,7 +4036,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '2.35"W X 5.25"H X 2"B',
-  price: 4.15,
+  price: 4.35,
   image: "assets/assets/images/products/travel mugs/IBTM48/IBTM48-Blue.webp",
   description: "9 oz double-wall stemless flute wine glass with a matte finish throughout, clear plastic press-on lid, and bottom black EVA pad. Hand wash only.",
   popular: false
@@ -4049,7 +4050,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel, Plastic",
   size: '3"W X 4.75"H X 2.25"B',
-  price: 2.97,
+  price: 3.20,
   image: "assets/assets/images/products/travel mugs/IBTM47I/IBTM47I-Pink.webp",
   description: "12 oz iridescent stemless wine glass with a clear plastic lid. Features a stainless steel exterior and plastic interior.",
   popular: false
@@ -4063,7 +4064,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3”W x 5.25”H',
-  price: 6.30,
+  price: 6.45,
   image: "assets/assets/images/products/travel mugs/IBTM360/IBTM360-Black.webp",
   description: "12 oz stainless steel travel tumbler with a full color imprint option, perfect for custom branding on the go.",
   popular: false
@@ -4077,7 +4078,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Tritan Material",
   size: '3.35"W X 6.75"H X 2.5"B',
-  price: 5.12,
+  price: 5.30,
   image: "assets/assets/images/products/travel mugs/IBTM250/IBTM250-White.webp",
   description: "16 oz Tritan plastic coffee tumbler, perfect for your daily commute or office use.",
   popular: false
@@ -4091,7 +4092,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel, Plastic Lid",
   size: '3.25"W X 4"H X 3.25"B',
-  price: 14.96,
+  price: 14.92,
   image: "assets/assets/images/products/travel mugs/IBTM375/IBTM375-White.webp",
   description: "11 oz stainless steel coffee mug with a plastic lid, designed to keep your drinks hot or cold while on the go.",
   popular: false
@@ -4105,7 +4106,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3.1" W x 4.52" H',
-  price: 8.72,
+  price: 8.82,
   image: "assets/assets/images/products/travel mugs/IBTM291/IBTM291-Silver.webp",
   description: "14 oz double wall stainless steel mug with a comfortable handle, perfect for keeping your drinks hot or cold.",
   popular: false
@@ -4119,7 +4120,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Plastic/ Steel",
   size: '3.25" W x 7 " H',
-  price: 5.00,
+  price: 3.91,
   image: "assets/assets/images/products/travel mugs/IBTM58/IBTM58-Purple.webp",
   description: "16 oz insulated travel mug with a stainless steel outer wall, color accent, and spill-prevention slide lock lid. BPA-free.",
   popular: false
@@ -4133,7 +4134,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Interior / Exterior",
   size: '3.25" W x 7" H',
-  price: 11.29,
+  price: 8.82,
   image: "assets/assets/images/products/travel mugs/IBTM299/IBTM299-Silver.webp",
   description: "16 oz double-wall stainless steel travel tumbler with spill-prevention slide lock lid and a ribbed outer ring base design.",
   popular: false
@@ -4147,7 +4148,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel, Plastic",
   size: '3"W X 4.75"H X 2.25"B',
-  price: 6.02,
+  price: 4.70,
   image: "assets/assets/images/products/travel mugs/IBTM47/IBTM47-Lime Green.webp",
   description: "12 oz stemless wine glass with a stainless steel exterior and clear plastic lid, perfect for on-the-go sipping. BPA free.",
   popular: false
@@ -4161,7 +4162,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3.25"W X 4.25"H X 2.50"B',
-  price: 10.64,
+  price: 8.31,
   image: "assets/assets/images/products/travel mugs/IBTM378/IBTM378-White.webp",
   description: "12 oz vacuum insulated double-wall stainless steel travel mug with a press-in black transparent lid and black EVA pad.",
   popular: false
@@ -4175,7 +4176,7 @@ const products = [{
   category: "Travel Mugs",
   material: "AS Plastic",
   size: '3.75" W x 8" H x 2.5" B',
-  price: 10.09,
+  price: 7.88,
   image: "assets/assets/images/products/travel mugs/IBTM256/IBTM256-White.webp",
   description: "24 oz double-wall plastic tumbler with handle, screw-on lid, and color silicone spout. Straw included.",
   popular: false
@@ -4189,7 +4190,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel / Plastic",
   size: '3.5" W x 9.65" H x 2.95" B',
-  price: 11.74,
+  price: 9.17,
   image: "assets/assets/images/products/travel mugs/IBTM402/IBTM402-Cream.webp",
   description: "30 oz stainless steel travel mug with plastic liner, carrying handle, and wide mouth for easy cleaning. BPA-free.",
   popular: false
@@ -4203,7 +4204,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel, Plastic Interior",
   size: '4" W x 8.74" H x 3" B',
-  price: 9.88,
+  price: 7.72,
   image: "assets/assets/images/products/travel mugs/IBTM388/IBTM388-Teal.webp",
   description: "40 oz travel mug with stainless steel exterior and plastic interior, slider transparent lid, straw included, and EVA bottom pad.",
   popular: false
@@ -4218,7 +4219,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3.5" W x 9.65" H x 2.95" B',
-  price: 15.82,
+  price: 12.36,
   image: "assets/assets/images/products/travel mugs/IBTM389/IBTM389-Cream.webp",
   description: "30 oz stainless steel travel mug with carrying handle, double-wall vacuum insulation, and wide mouth for easy cleaning.",
   popular: false
@@ -4232,7 +4233,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel / Plastic",
   size: '7.5” H x 3.5” W',
-  price: 6.94,
+  price: 5.42,
   image: "assets/assets/images/products/travel mugs/IBTM398/IBTM398-Army Green.webp",
   description: "23 oz travel mug with plastic outer wall and stainless steel interior, matte finish, closure lid with straw opening, and included straw.",
   popular: false
@@ -4246,7 +4247,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3”W x 7.75”H',
-  price: 15.16,
+  price: 11.84,
   image: "assets/assets/images/products/travel mugs/IBTM350/IBTM350-Charcoal.webp",
   description: "20 oz double-wall vacuum insulated stainless steel tumbler with clear plastic sip lid. Keeps drinks hot for 4 hours and cold for 6.",
   popular: false
@@ -4260,7 +4261,7 @@ const products = [{
   category: "Travel Mugs",
   material: "AS Plastic",
   size: '9" H x 3.75" W x 2.5" D',
-  price: 8.73,
+  price: 6.82,
   image: "assets/assets/images/products/travel mugs/IBTM390/IBTM390-Lilac.webp",
   description: "24 oz double-wall plastic tumbler with a screw-on lid and straw included. Wide mouth for easy cleaning and pouring.",
   popular: false
@@ -4276,7 +4277,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3.95" W x 9.75" H x 2.9" B',
-  price: 19.21,
+  price: 15.01,
   image: "assets/assets/images/products/travel mugs/IBTM396/IBTM396-Powder Blue.webp",
   description: "40 oz double-wall stainless steel travel mug with handle and straw lid. Keeps drinks hot for 4 hours and cold for 8 hours.",
   popular: false
@@ -4290,7 +4291,7 @@ const products = [{
   category: "Travel Mugs",
   material: "AS Plastic",
   size: '3.75" W x 8" H x 2.75" B',
-  price: 9.79,
+  price: 7.65,
   image: "assets/assets/images/products/travel mugs/IBTM400/IBTM400-Black.webp",
   description: "25 oz double-wall plastic tumbler with a rubberized finish, dome screw-on lid, and included straw.",
   popular: false
@@ -4304,7 +4305,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel / Plastic",
   size: '3" W x 7" H',
-  price: 7.37,
+  price: 5.76,
   image: "assets/assets/images/products/travel mugs/IBTM386/IBTM386-White.webp",
   description: "20 oz travel mug with a stainless steel outer wall, plastic interior, and transparent black slider lid. Includes a matching color silicone straw.",
   popular: false
@@ -4318,7 +4319,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Polypropylene",
   size: '3.25" W x 6.75" H x 2.75" B',
-  price: 5.43,
+  price: 4.24,
   image: "assets/assets/images/products/travel mugs/IBTM405/IBTM405-White.webp",
   description: "22 oz double-wall plastic tumbler good for hot and cold liquids. BPA & BSA free, made in the USA.",
   popular: false
@@ -4332,7 +4333,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '7" H x 2.75" W',
-  price: 8.81,
+  price: 6.88,
   image: "assets/assets/images/products/travel mugs/IBTM399/IBTM399-Teal.webp",
   description: "22 oz single-wall stainless steel tumbler with a matte coating, silicone lid, and stainless steel straw with silicone tip.",
   popular: false
@@ -4346,7 +4347,7 @@ const products = [{
   category: "Travel Mugs",
   material: "PP Plastic & Stainless Steel",
   size: '7" H x 3.6" W x 2.75" D',
-  price: 6.39,
+  price: 4.99,
   image: "assets/assets/images/products/travel mugs/IBTM395/IBTM395-Red.webp",
   description: "16 oz travel mug with a clear plastic slider lid, plastic interior wall, stainless steel outer wall, and EVA bottom pad.",
   popular: false
@@ -4360,7 +4361,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3.5" H x 3" W',
-  price: 6.94,
+  price: 5.42,
   image: "assets/assets/images/products/travel mugs/IBTM332/IBTM332-Black.webp",
   description: "10 oz double-wall stainless steel mug with a brushed finish and a convenient carabiner handle for on-the-go use.",
   popular: false
@@ -4374,7 +4375,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Plastic",
   size: '7" H x 3.5" W (Top)',
-  price: 2.97,
+  price: 2.32,
   image: "assets/assets/images/products/travel mugs/IBTM24/IBTM24-Blue.webp",
   description: "16 oz BPA-free double-walled plastic tumbler with a screw-on lid. Handwash recommended for imprinted items.",
   popular: false
@@ -4389,7 +4390,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Interior / Exterior",
   size: '1.8"W x 1.56"H',
-  price: 5.71,
+  price: 2.34,
   image: "assets/assets/images/products/travel mugs/IBTM31/IBTM31-Silver.webp",
   description: "1 oz stainless steel keychain hip flask, perfect for on-the-go sipping.",
   popular: false
@@ -4404,7 +4405,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Interior / Exterior",
   size: '3.75" W x 4" H',
-  price: 5.83,
+  price: 5.99,
   image: "assets/assets/images/products/travel mugs/IBTM27/IBTM27-Blue.webp",
   description: "6 oz stainless steel hip flask, perfect for carrying your favorite spirits on the go.",
   popular: false
@@ -4418,7 +4419,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel and Black Plastic Insulated Liner",
   size: '3.25" W x 7" H',
-  price: 4.46,
+  price: 4.65,
   image: "assets/assets/images/products/travel mugs/IBTM65/IBTM65-Stainless Steel.webp",
   description: "16 oz stainless steel insulated travel mug with a black plastic liner, perfect for keeping your drinks hot or cold.",
   popular: false
@@ -4432,7 +4433,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '5" H x 3" W x 3.75" D',
-  price: 9.81,
+  price: 9.89,
   image: "assets/assets/images/products/travel mugs/IBTM30/IBTM30-Silver.webp",
   description: "Stainless steel beer mug, perfect for keeping your favorite brew cold and refreshing.",
   popular: false
@@ -4446,7 +4447,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Plastic & Steel Exterior / Plastic Interior",
   size: '3.25" W x 7" H',
-  price: 5.21,
+  price: 4.07,
   image: "assets/assets/images/products/travel mugs/IBTM63/IBTM63-Stainless Steel.webp",
   description: "16 oz black acrylic travel mug with a stainless-steel upper band, double-wall thermal plastic insulation, and chrome twist-on lid.",
   popular: false
@@ -4460,7 +4461,7 @@ const products = [{
   category: "Travel Mugs",
   material: "304 Stainless Steel",
   size: '4.5" H x 3.11" Rim x 2.75" Base',
-  price: 13.20,
+  price: 10.92,
   image: "assets/assets/images/products/travel mugs/IBTM41/IBTM41-White.webp",
   description: "11 oz double-wall stainless steel stemless wine glass. BPA free, recommended hand wash only (lid not included).",
   popular: false
@@ -4474,7 +4475,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior & Interior",
   size: '4” H x 3.25” W',
-  price: 16.19,
+  price: 12.65,
   image: "assets/assets/images/products/travel mugs/IBTM357/IBTM357-Grey.webp",
   description: "13.5 oz double-wall vacuum insulated stainless steel travel mug with handle and a transparent charcoal push lid.",
   popular: false
@@ -4488,7 +4489,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Acrylic",
   size: '6.25" H x 4" rim x 2.5" Base',
-  price: 4.34,
+  price: 3.72,
   image: "assets/assets/images/products/travel mugs/IBTM161/IBTM161-Lime Green.webp",
   description: "16 oz double-wall acrylic tumbler with matching straw and lid. Durable, BPA-free, and insulated.",
   popular: false
@@ -4502,7 +4503,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior Plastic interior",
   size: '3.8" W x 8.5" H',
-  price: 8.27,
+  price: 6.46	,
   image: "assets/assets/images/products/travel mugs/IBTM335/IBTM335-Rustic.webp",
   description: "20 oz tumbler with a stainless exterior and plastic interior, featuring a clear, shatter-resistant lid. BPA free.",
   popular: false
@@ -4516,7 +4517,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior / Plastic Tumbler",
   size: '4.1"H x 4.75" W',
-  price: 6.45,
+  price: 5.04,
   image: "assets/assets/images/products/travel mugs/IBTM7000/IBTM7000-Stainless Steel.webp",
   description: "12 oz travel mug with a stainless steel outer shell, double-wall plastic inner lining, and wide grip handle.",
   popular: false
@@ -4530,7 +4531,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '8"H x 4" W',
-  price: 6.48,
+  price: 5.06,
   image: "assets/assets/images/products/travel mugs/IBTM324/IBTM324-Red.webp",
   description: "27 oz double-wall vacuum insulated stainless steel travel mug with an easy sip lid. BPA free, keeps drinks hot for 4 hours and cold for 8.",
   popular: false
@@ -4544,7 +4545,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior / Plastic Interior",
   size: '5.75" W x 4.5" H',
-  price: 8.81,
+  price: 6.88,
   image: "assets/assets/images/products/travel mugs/IBTM22/IBTM22-Stainless Steel.webp",
   description: "16 oz stainless steel bistro mug with double-wall thermal plastic insulation and an easy grab-n-go wide grip handle.",
   popular: false
@@ -4558,7 +4559,7 @@ const products = [{
   category: "Travel Mugs",
   material: "PP Plastic and Stainless Steel",
   size: '7" H x 3.25" W x 2.75" D',
-  price: 6.68,
+  price: 5.22,
   image: "assets/assets/images/products/travel mugs/IBTM391/IBTM391-Red.webp",
   description: "16 oz travel mug with a plastic interior, stainless outer wall, and clear slider lid. Features an EVA bottom pad.",
   popular: false
@@ -4572,7 +4573,7 @@ const products = [{
   category: "Travel Mugs",
   material: "201 Stainless Steel",
   size: '4.75" H x 3.75" Rim x 2.75" Base',
-  price: 5.66,
+  price: 4.42,
   image: "assets/assets/images/products/travel mugs/IBTM270/IBTM270-Silver.webp",
   description: "16 oz stainless steel beer cup with a wide rim and powder-coated body, perfect for beverages on the go.",
   popular: false
@@ -4586,7 +4587,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Plastic Exterior / Plastic Interior",
   size: '5.5" W x 6.5" H',
-  price: 2.32,
+  price: 1.81	,
   image: "assets/assets/images/products/travel mugs/IBTM14/IBTM14-Black.webp",
   description: "14 oz acrylic insulated travel mug with a spill-prevention slide lock lid and an easy grab-n-go hook shaped handle.",
   popular: false
@@ -4600,7 +4601,7 @@ const products = [{
   category: "Travel Mugs",
   material: "BPA Free Plastic",
   size: '7.25" H x 3" W',
-  price: 4.03,
+  price: 3.15,
   image: "assets/assets/images/products/travel mugs/IBTM338/IBTM338-Black.webp",
   description: "16 oz double-wall insulated plastic travel mug with a flip lid and frosted color finishing. BPA free.",
   popular: false
@@ -4614,7 +4615,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Silicone, PP Plastic & Stainless Steel",
   size: '8.5" H x 3.4" W x 2.75" D',
-  price: 12.12,
+  price: 9.47,
   image: "assets/assets/images/products/travel mugs/IBTM394/IBTM394-White.webp",
   description: "26 oz double-wall stainless steel vacuum tumbler with a screw-on plastic lid and stainless straw included.",
   popular: false
@@ -4628,7 +4629,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior, Plastic Interior",
   size: '3.10"W X 8.40"H X 2.50"B',
-  price: 6.94,
+  price: 5.42,
   image: "assets/assets/images/products/travel mugs/IBTM377/IBTM377-Black.webp",
   description: "15 oz insulated stainless steel travel mug with a plastic color screw-on lid and flip closure. Features a silicone wrap and black EVA bottom pad. BPA free.",
   popular: false
@@ -4642,7 +4643,7 @@ const products = [{
   category: "Travel Mugs",
   material: "PP Plastic & Stainless Steel",
   size: '7.25" H x 3.5" W x 2.5" D',
-  price: 5.58,
+  price: 4.36,
   image: "assets/assets/images/products/travel mugs/IBTM392/IBTM392-White.webp",
   description: "16 oz two-tone tumbler with a plastic interior, stainless steel exterior, and a clear slider lid. Includes an EVA bottom pad.",
   popular: false
@@ -4656,7 +4657,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Plastic",
   size: '3.75" W x 8.5" H',
-  price: 4.03,
+  price: 3.15,
   image: "assets/assets/images/products/travel mugs/IBTM346/IBTM346-Blue.webp",
   description: "32 oz double-wall plastic travel mug with a solid color outer wall, clear lid, and color coordinated sliding lid.",
   popular: false
@@ -4670,7 +4671,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Outside | Plastic Inside",
   size: '3.25" W x 6" H',
-  price: 6.59,
+  price: 5.15,
   image: "assets/assets/images/products/travel mugs/IBTM245/IBTM245-Silver.webp",
   description: "16 oz travel mug with a stainless steel exterior, plastic interior, and spill-proof slide lock lid.",
   popular: false
@@ -4684,7 +4685,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior / Plastic Interior",
   size: '3.5" W x 5.75" H',
-  price: 6.31,
+  price: 4.93,
   image: "assets/assets/images/products/travel mugs/IBTM38/IBTM38-Stainless Steel.webp",
   description: "14 oz customized travel mug with a stainless steel outer shell, double-wall thermal plastic insulation, and wide grip handle.",
   popular: false
@@ -4698,7 +4699,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior / Plastic Interior",
   size: '3.25" W x 6.75" H',
-  price: 7.44,
+  price: 5.81,
   image: "assets/assets/images/products/travel mugs/IBTM19/IBTM19-Silver.webp",
   description: "16 oz stainless steel travel mug with double-wall thermal plastic insulation, a spill-prevention slide lock lid, and a hook-shaped handle.",
   popular: false
@@ -4712,7 +4713,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Steel Exterior / Plastic Interior",
   size: '3.15" W x 6.75" H',
-  price: 6.45,
+  price: 5.04,
   image: "assets/assets/images/products/travel mugs/IBTM18/IBTM18-Silver.webp",
   description: "14 oz double-wall stainless steel travel mug with thermal plastic insulation, a spill-prevention slide lock lid, and a hook-shaped handle.",
   popular: false
@@ -4726,7 +4727,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '4.5” W x 3.75” H x 3.5” Diameter',
-  price: 12.66,
+  price: 9.89,
   image: "assets/assets/images/products/travel mugs/IBTM16/IBTM16-Silver.webp",
   description: "15 oz stainless steel mug with handle, double-wall construction, exterior brush polishing, and interior mirror polishing.",
   popular: false
@@ -4740,7 +4741,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '3.25" W x 5" H',
-  price: 13.26,
+  price: 10.36,
   image: "assets/assets/images/products/travel mugs/IBTM320/IBTM320-Silver.webp",
   description: "17 oz large barrel stainless steel mug with handle, double-wall construction, and a brushed finish.",
   popular: false
@@ -4754,7 +4755,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel",
   size: '7" H x 3" W',
-  price: 16.01,
+  price: 12.51,
   image: "assets/assets/images/products/travel mugs/IBTM361/IBTM361-White.webp",
   description: "16 oz double-wall vacuum insulated stainless steel travel tumbler with a cork bottom and powder-finished coating.",
   popular: false
@@ -4768,7 +4769,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Steel, Plastic Interior",
   size: '5" H x 3" W',
-  price: 11.29,
+  price: 8.82,
   image: "assets/assets/images/products/travel mugs/IBTM380/IBTM380-Silver.webp",
   description: "13.5 oz stainless camper mug with a press-in transparent lid, stainless exterior, plastic interior, and EVA bottom pad.",
   popular: false
@@ -4782,7 +4783,7 @@ const products = [{
   category: "Travel Mugs",
   material: "304 Stainless Steel",
   size: '3"W X 4.75"H X 2.25"B',
-  price: 10.50,
+  price: 8.20,
   image: "assets/assets/images/products/travel mugs/IBTM46/IBTM46-White.webp",
   description: "11 oz double-wall vacuum-insulated stemless wine glass with popular stainless steel finish. BPA free, keeps drinks hot for 3 hours and cold for 5.",
   popular: false
@@ -4796,7 +4797,7 @@ const products = [{
   category: "Travel Mugs",
   material: "Stainless Exterior / Stainless Interior",
   size: '3.5" W x 5.5" H',
-  price: 11.79,
+  price: 9.21,
   image: "assets/assets/images/products/travel mugs/IBTM40/IBTM40-Silver.webp",
   description: "14 oz double-wall stainless steel mug with a plastic lid featuring a spill-prevention side lock.",
   popular: false
@@ -5108,7 +5109,7 @@ const products = [{
   category: "Sports Bottles",
   material: "Plastic",
   size: '7.75" H x 3" W x 2" Brim',
-  price: 1.34,
+  price: 1.15,
   image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Black.webp",
   description: "20 oz flexi-grip easy squeeze water bottle with a ridged push cap and easy-flow drinking spout. BPA free.",
   popular: false
@@ -5122,25 +5123,12 @@ const products = [{
   category: "Sports Bottles",
   material: "Plastic",
   size: '7.75" H x 3" W x 2" Brim',
-  price: 1.42,
+  price: 1.22,
   image: "assets/assets/images/products/sports bottles/IBSB20USA/IBSB20USA-WhiteRed.webp",
   description: "20 oz high-density polyethylene water bottle with a flexi-grip easy squeeze action and a ridged push spout cap.",
   popular: false
 },
-{
-  id: "ibsb105",
-  isBelpromo: true,
-  name: "Stainless Sports Water Bottle - 26 oz",
-  code: "IBSB105",
-  slug: "stainless-sports-water-bottle-26-oz",
-  category: "Sports Bottles",
-  material: "Stainless Steel",
-  size: '10.75" H x 2.75" W',
-  price: 10.16,
-  image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Red.webp",
-  description: "26 oz stainless steel sports water bottle with a unique twist cap design. BPA free and single insulated.",
-  popular: false
-},
+
 {
   id: "ibsb101",
   isBelpromo: true,
@@ -5150,39 +5138,12 @@ const products = [{
   category: "Sports Bottles",
   material: "Aluminum",
   size: '8" H x 3" W',
-  price: 5.73,
+  price: 4.92,
   image: "assets/assets/images/products/sports bottles/IBSB101/IBSB101-Lime Green.webp",
   description: "20 oz aluminum water bottle with a twist cap and carabiner for easy attachment. BPA free.",
   popular: false
 },
-{
-  id: "ibsbrsb35",
-  isBelpromo: true,
-  name: "HDPE Plastic Water Bottle with Quick Shot Lid - 32 oz",
-  code: "IBSBRSB35",
-  slug: "hdpe-plastic-water-bottle-with-quick-shot-lid-32-oz",
-  category: "Sports Bottles",
-  material: "HDPE Plastic",
-  size: '2.25"RIM X 3.25"W X 8.75"H',
-  price: 3.21,
-  image: "assets/assets/images/products/sports bottles/IBSBRSB35/IBSBRSB35-Neon Pink.webp",
-  description: "32 oz BPA-free HDPE plastic water bottle with a wide mouth, leak-resistant sure flow lid, and a straight wall design.",
-  popular: false
-},
-{
-  id: "ibsb351",
-  isBelpromo: true,
-  name: "Yutan Wide Mouth Plastic Water Bottle - 40 oz",
-  code: "IBSB351",
-  slug: "yutan-wide-mouth-plastic-water-bottle-40-oz",
-  category: "Sports Bottles",
-  material: "PCTG Plastic",
-  size: '3" W x 9.25" H x 3.5" B',
-  price: 10.09,
-  image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Black.webp",
-  description: "40 oz plastic water bottle with a wide mouth opening, leak-proof screw-on cap, and a carrying handle.",
-  popular: false
-},
+
 {
   id: "ibsb1663",
   isBelpromo: true,
@@ -5192,67 +5153,12 @@ const products = [{
   category: "Sports Bottles",
   material: "HDPE Plastic",
   size: '2.5" W x 7" H',
-  price: 1.25,
+  price: 1.08,
   image: "assets/assets/images/products/sports bottles/IBSB1663/IBSB1663-Orange.webp",
   description: "20 oz frosted HDPE plastic water bottle, lead and BPA free. Made in the USA.",
   popular: false
 },
-{
-  id: "ibsb117",
-  isBelpromo: true,
-  name: "Bullet Sports Water Bottle - 26 oz",
-  code: "IBSB117",
-  slug: "bullet-sports-water-bottle-26-oz",
-  category: "Sports Bottles",
-  material: "Stainless Steel",
-  size: '2.75" W x 10.25" H',
-  price: 11.29,
-  image: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp",
-  description: "26 oz single-wall stainless steel water bottle with silicone ring and carabiner. Features a twist cap for a water-tight seal. BPA free.",
-  popular: false
-},
-{
-  id: "ibsb271",
-  isBelpromo: true,
-  name: "Posh Stainless Steel Water Bottle - 20 oz",
-  code: "IBSB271",
-  slug: "posh-stainless-steel-water-bottle-20-oz",
-  category: "Sports Bottles",
-  material: "Stainless Steel",
-  size: '2.75”W x 10”H',
-  price: 17.24,
-  image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp",
-  description: "20 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap and matte color finish.",
-  popular: false
-},
-{
-  id: "ibsb28",
-  isBelpromo: true,
-  name: "Push Cap Plastic Water Bottle - 28 oz",
-  code: "IBSB28",
-  slug: "push-cap-plastic-water-bottle-28-oz",
-  category: "Sports Bottles",
-  material: "Plastic",
-  size: '9.8" H x 2.8" W x 2.25"Brim',
-  price: 1.93,
-  image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp",
-  description: "28 oz high-density polyethylene water bottle with a ridged cap and easy-flow colored drinking push cap.",
-  popular: false
-},
-{
-  id: "ibsg257",
-  isBelpromo: true,
-  name: "Sheridan Recycled Plastic Bottle - 26 oz",
-  code: "IBSG257",
-  slug: "sheridan-recycled-plastic-bottle-26-oz",
-  category: "Sports Bottles",
-  material: "Recycled PET",
-  size: '2.25" W x 8.15" H x 3" B',
-  price: 4.80,
-  image: "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Red.webp",
-  description: "26 oz sports water bottle made from 100% recycled PET material. Features a wide mouth, flap opener lid, and carrying handle.",
-  popular: false
-},
+
 {
   id: "ibsb329",
   isBelpromo: true,
@@ -5262,51 +5168,9 @@ const products = [{
   category: "Sports Bottles",
   material: "Stainless Steel",
   size: '3.5”W x 10.5”H',
-  price: 28.75,
+  price: 24.65,
   image: "assets/assets/images/products/sports bottles/IBSB329/IBSB329-Army Green.webp",
   description: "34 oz double-wall vacuum insulated stainless steel water bottle with a plastic flip lid, handle, and carrying strap.",
-  popular: false
-},
-{
-  id: "ibsg119",
-  isBelpromo: true,
-  name: "Plastic Water Bottle - 24 oz",
-  code: "IBSG119",
-  slug: "plastic-water-bottle-24-oz",
-  category: "Sports Bottles",
-  material: "Plastic PETG",
-  size: '9" H x 2.5" Diameter',
-  price: 3.98,
-  image: "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Green.webp",
-  description: "24 oz slim translucent plastic water bottle with a screw-on lid, flip-top mechanism, and inside straw. BPA free.",
-  popular: false
-},
-{
-  id: "ibsrpm016",
-  isBelpromo: true,
-  name: "Summit Black Bottle - 32 oz",
-  code: "IBSRPM016",
-  slug: "summit-black-bottle-32-oz",
-  category: "Sports Bottles",
-  material: "304 Stainless Steel",
-  size: '7.48"w x 3.54"h',
-  price: 21.36,
-  image: "assets/assets/images/products/sports bottles/IBSRPM016/IBSRPM016-Black.webp",
-  description: "32 oz double-walled stainless steel bottle with a powder-coated finish, white sublimation patch, and secure handle lid. Keeps drinks hot for 12 hours or cold for 24.",
-  popular: false
-},
-{
-  id: "ibsb135",
-  isBelpromo: true,
-  name: "Slim Stainless Steel Water Bottle - 25 oz",
-  code: "IBSB135",
-  slug: "slim-stainless-steel-water-bottle-25-oz",
-  category: "Sports Bottles",
-  material: "Stainless Steel",
-  size: '10" H x 2.75" W',
-  price: 8.49,
-  image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp",
-  description: "25 oz slim stainless steel water bottle with a metallic matte finish and flip-top lid with inside straw.",
   popular: false
 },
 {
@@ -5318,37 +5182,9 @@ const products = [{
   category: "Sports Bottles",
   material: "Stainless Steel",
   size: '2.5"W x 7.5"h',
-  price: 7.44,
+  price: 6.38,
   image: "assets/assets/images/products/sports bottles/IBSB350/IBSB350-Navy Blue.webp",
   description: "23 oz single-wall stainless steel water bottle with an easy carry loop handle and a wide mouth for easy filling.",
-  popular: false
-},
-{
-  id: "ibsg232",
-  isBelpromo: true,
-  name: "Wide Mouth Water Bottle - 38 oz",
-  code: "IBSG232",
-  slug: "wide-mouth-water-bottle-38-oz",
-  category: "Sports Bottles",
-  material: "Plastic PETG",
-  size: '3.54" W x 8.3" H',
-  price: 7.18,
-  image: "assets/assets/images/products/sports bottles/IBSG232/IBSG232-Lime Green.webp",
-  description: "38 oz wide mouth plastic water bottle with a screw-on cap, color matching trim, and transparent outer wall.",
-  popular: false
-},
-{
-  id: "ibsbrsb34",
-  isBelpromo: true,
-  name: "HDPE Plastic Sports Water Bottle - 32 oz",
-  code: "IBSBRSB34",
-  slug: "hdpe-plastic-sports-water-bottle-32-oz",
-  category: "Sports Bottles",
-  material: "HDPE Plastic",
-  size: '7.75" H x 3" W x 2" Brim',
-  price: 2.84,
-  image: "assets/assets/images/products/sports bottles/IBSBRSB34/IBSBRSB34-Neon Pink.webp",
-  description: "32 oz BPA-free HDPE plastic water bottle with a wide mouth, push-pull lid, and straight wall design. Made in the USA.",
   popular: false
 },
 {
@@ -5360,51 +5196,9 @@ const products = [{
   category: "Sports Bottles",
   material: "Silicone, PCTG Plastic",
   size: '2.75" W x 9" H x 3.5" D',
-  price: 5.95,
+  price: 5.10,
   image: "assets/assets/images/products/sports bottles/IBSB56/IBSB56-Blue.webp",
   description: "40 oz single-wall PCTG plastic water bottle with a screw-on lid, straw, retractable suction nozzle, carrying handle, and capacity measurements.",
-  popular: false
-},
-
-{
-  id: "ibsb28usa",
-  name: "28 oz. Plastic Water Bottles with Push Cap",
-  code: "IBSB28USA",
-  slug: "plastic-water-bottles-with-push-cap-28-oz",
-  category: "Sports Bottles",
-  material: "HDPE Plastic",
-  size: "28 oz.",
-  price: 3.04, // 100 qty ka 1 Color Imprint price
-  image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-Promo1.webp",
-  description: "High density white polyethylene water bottle featuring ridged lids with easy-flow push caps. Designed for good grip action, making it perfect for sports and outdoor hydration.",
-  popular: false
-},
-{
-  id: "ibsg147",
-  isBelpromo: true,
-  name: "Plastic Sports Water Bottle with Flip Lid - 22 oz",
-  code: "IBSG147",
-  slug: "plastic-sports-water-bottle-with-flip-lid-22-oz",
-  category: "Sports Bottles",
-  material: "Plastic",
-  size: '9.5" H x 2.6" W',
-  price: 6.20,
-  image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Lime Green.webp",
-  description: "22 oz BPA-free plastic sports water bottle with a flip-top lid, screw-on cap, and easy carry handle.",
-  popular: false
-},
-{
-  id: "ibsb334",
-  isBelpromo: true,
-  name: "Ransom Water Bottle with Strap - 17 oz",
-  code: "IBSB334",
-  slug: "ransom-water-bottle-with-strap-17-oz",
-  category: "Sports Bottles",
-  material: "Stainless Steel",
-  size: '2.75”W x 7.80”H',
-  price: 16.74,
-  image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Blue.webp",
-  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a plastic lid, stainless steel wrap, and carrying strap.",
   popular: false
 },
 {
@@ -5416,109 +5210,12 @@ const products = [{
   category: "Sports Bottles",
   material: "Plastic PETG",
   size: '2" W x 8.5" H',
-  price: 3.78,
+  price: 3.24	,
   image: "assets/assets/images/products/sports bottles/IBSB346/IBSB346-Navy Blue.webp",
   description: "27 oz single-wall plastic water bottle with an easy carry loop handle, twist-off cap, and shatter-proof design. BPA free.",
   popular: false
 },
-{
-  id: "ibsb291",
-  isBelpromo: true,
-  name: "Beau Water Bottle with Handle - 20 oz",
-  code: "IBSB291",
-  slug: "beau-water-bottle-with-handle-20-oz",
-  category: "Sports Bottles",
-  material: "Plastic",
-  size: '8" H x 3" W',
-  price: 4.74,
-  image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Light Pink.webp",
-  description: "20 oz high-density polyethylene water bottle with a flexi-grip easy squeeze action and ridged cap.",
-  popular: false
-},
-{
-  id: "ibsm301",
-  isBelpromo: true,
-  name: "Levian Cola Shaped Bottle - 17 oz",
-  code: "IBSM301",
-  slug: "levian-cola-shaped-bottle-17-oz",
-  category: "Sports Bottles",
-  material: "Stainless Interior / Exterior",
-  size: '3.42" W x 10" H',
-  price: 15.63,
-  image: "assets/assets/images/products/sports bottles/IBSM301/IBSM301-Red.webp",
-  description: "17 oz Levian cola-shaped vacuum bottle with double-wall insulation, a screw-on spill-resistant lid, and a wide mouth opening. BPA free.",
-  popular: false
-},
-{
-  id: "ibsb57",
-  isBelpromo: true,
-  name: "Winslow Stainless Steel Water Jug - 64 oz",
-  code: "IBSB57",
-  slug: "winslow-stainless-steel-water-jug-64-oz",
-  category: "Sports Bottles",
-  material: "Tritan Plastic / Stainless Steel",
-  size: '4.5" W x 8.25" H x 4.75" D',
-  price: 39.03,
-  image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp",
-  description: "64 oz double-wall stainless steel water jug with a Tritan screw-on lid, press-in button, flip lid lock, and carrying handle.",
-  popular: false
-},
-{
-  id: "ibsb2463",
-  isBelpromo: true,
-  name: "Poly-Clear Bike Water Bottle - 24 oz",
-  code: "IBSB2463",
-  slug: "poly-clear-bike-water-bottle-24-oz",
-  category: "Sports Bottles",
-  material: "PET Plastic",
-  size: '7" H',
-  price: 2.73,
-  image: "assets/assets/images/products/sports bottles/IBSB2463/IBSB2463-Clear.webp",
-  description: "24 oz clear PET plastic bike water bottle with a contoured shape, leak-resistant super sipper lid, and high gloss clarity. Made in the USA.",
-  popular: false
-},
-{
-  id: "ibsb323",
-  isBelpromo: true,
-  name: "Genie Plastic Water Bottle with Strap - 17 oz",
-  code: "IBSB323",
-  slug: "genie-plastic-water-bottle-with-strap-17-oz",
-  category: "Sports Bottles",
-  material: "AS Plastic",
-  size: '8.7" H x 2.5" W',
-  price: 4.74,
-  image: "assets/assets/images/products/sports bottles/IBSB323/IBSB323-Red.webp",
-  description: "17 oz BPA-free AS plastic water bottle with a sleek modern design and carrying strap. Hand wash only.",
-  popular: false
-},
-{
-  id: "ibsb151",
-  isBelpromo: true,
-  name: "Aluminum Water Bottle - 25 oz",
-  code: "IBSB151",
-  slug: "aluminum-water-bottle-25-oz",
-  category: "Sports Bottles",
-  material: "Aluminum",
-  size: '10" H x 2.75" W',
-  price: 8.81,
-  image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Red.webp",
-  description: "25 oz aluminum water bottle with a smooth metallic finish, black flip-top lid, push-release cap, and carabiner.",
-  popular: false
-},
-{
-  id: "ibsm237",
-  isBelpromo: true,
-  name: "Vacuum Stainless Steel Water Bottle - 17 oz",
-  code: "IBSM237",
-  slug: "vacuum-stainless-steel-water-bottle-17-oz",
-  category: "Sports Bottles",
-  material: "Stainless Steel",
-  size: '1.60"R X 2.80" W X 8.80"H',
-  price: 7.56,
-  image: "assets/assets/images/products/sports bottles/IBSM237/IBSM237-Red.webp",
-  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap. BPA free, keeps drinks hot for 6 hours and cold for 12.",
-  popular: false
-},
+
 {
   id: "ibsb324",
   isBelpromo: true,
@@ -5528,53 +5225,225 @@ const products = [{
   category: "Sports Bottles",
   material: "Plastic PETG",
   size: '11" H x 2" W',
-  price: 5.95,
+  price: 5.10,
   image: "assets/assets/images/products/sports bottles/IBSB324/IBSB324-Red.webp",
   description: "25 oz BPA-free PETG plastic water bottle with a cola-shaped design. Hand wash only.",
   popular: false
 },
+
+//NEW SPORTS BOTTLE STARTS HERE//
 {
-  id: "ibsf26",
+  id: "ibsb210",
   isBelpromo: true,
-  name: "Double Wall Stainless Steel Bottle - 18 oz",
-  code: "IBSF26",
-  slug: "double-wall-stainless-steel-bottle-18-oz",
+  name: "Sports Water Bottle with Straw - 22 oz",
+  code: "IBSB210",
+  slug: "sports-water-bottle-with-straw-22-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '9" H x 2" W x 3" B',
+  price: 5.95,
+  image: "assets/assets/images/products/sports bottles/IBSB210/IBSB210-Fuchsia.webp",
+  description: "22 oz sports water bottle with a straw, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb232",
+  isBelpromo: true,
+  name: "Wide Mouth Water Bottle - 38 oz",
+  code: "IBSB232",
+  slug: "wide-mouth-water-bottle-38-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '3.54" W x 8.3" H',
+  price: 6.16,
+  image: "assets/assets/images/products/sports bottles/IBSB232/IBSB232-Lime Green.webp",
+  description: "38 oz wide mouth plastic water bottle with a screw-on cap, color matching trim, and transparent outer wall.",
+  popular: false
+},
+{
+  id: "ibsb106",
+  isBelpromo: true,
+  name: "Aluminum Water Bottle - 24 oz",
+  code: "IBSB106",
+  slug: "aluminum-water-bottle-24-oz",
+  category: "Sports Bottles",
+  material: "Aluminum",
+  size: '2.8" W x 10.25" H',
+  price: 5.10,
+  image: "assets/assets/images/products/sports bottles/IBSB106/IBSB106-MetRed.webp",
+  description: "24 oz aluminum water bottle, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibsb006",
+  isBelpromo: true,
+  name: "Atlantic Cylindrical Plastic Water Bottle - 30 oz",
+  code: "IBSB006",
+  slug: "atlantic-cylindrical-plastic-water-bottle-30-oz",
+  category: "Sports Bottles",
+  material: "Plastic PET",
+  size: '3" W x 9.75" H',
+  price: 2.80,
+  image: "assets/assets/images/products/sports bottles/IBSB006/IBSB006-Pink.webp",
+  description: "30 oz Atlantic cylindrical plastic water bottle, perfect for staying hydrated.",
+  popular: false
+},
+{
+  id: "ibsb337",
+  isBelpromo: true,
+  name: "Juno Water Bottle with Flip Lid - 20 oz",
+  code: "IBSB337",
+  slug: "juno-water-bottle-with-flip-lid-20-oz",
   category: "Sports Bottles",
   material: "Stainless Steel",
-  size: '10" H x 3" W',
-  price: 19.85,
-  image: "assets/assets/images/products/sports bottles/IBSF26/IBSF26-Black.webp",
-  description: "18 oz double-wall vacuum insulated stainless steel bottle with a spill-proof straw lid and comfortable carrying handle. Keeps drinks hot for 6 hours and cold for 12.",
+  size: '2.5”W x 10”H',
+  price: 6.41,
+  image: "assets/assets/images/products/sports bottles/IBSB337/IBSB337-Blue.webp",
+  description: "20 oz stainless steel vacuum water bottle with a grey flip lid, matte color coating, and double wall insulation.",
   popular: false
 },
 {
-  id: "ibsb293",
+  id: "ibsb147",
   isBelpromo: true,
-  name: "Athlete Plastic Water Bottle - 60 oz",
-  code: "IBSB293",
-  slug: "athlete-plastic-water-bottle-60-oz",
+  name: "Plastic Sports Water Bottle with Flip Lid - 22 oz",
+  code: "IBSB147",
+  slug: "plastic-sports-water-bottle-with-flip-lid-22-oz",
   category: "Sports Bottles",
-  material: "Polypropylene",
-  size: '4.25” W x 11.25” H',
-  price: 4.47,
-  image: "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Grey.webp",
-  description: "60 oz translucent plastic water bottle with a contrasting solid colored cap, built-in carry handle, and flip-top lid.",
+  material: "Plastic",
+  size: '9.5" H x 2.6" W',
+  price: 5.31,
+  image: "assets/assets/images/products/sports bottles/IBSB147/IBSB147-Lime Green.webp",
+  description: "22 oz BPA-free plastic sports water bottle with a flip-top lid, screw-on cap, and easy carry handle.",
   popular: false
 },
 {
-  id: "ibsd600",
+  id: "ibsb114",
   isBelpromo: true,
-  name: "2-in-1 Cool Down Sports Kit",
-  code: "IBSD600",
-  slug: "2-in-1-cool-down-sports-kit",
+  name: "Stainless Steel Sports Bottle with Lid - 34 oz",
+  code: "IBSB114",
+  slug: "stainless-steel-sports-bottle-with-lid-34-oz",
   category: "Sports Bottles",
-  material: "Bottle: AS Plastic; Towel: Polyester",
-  size: '2.5” W x 6.75” H',
-  price: 6.20,
-  image: "assets/assets/images/products/sports bottles/IBSD600/IBSD600-Blue.webp",
-  description: "Sports kit with a cooling towel and clear bottle holder, featuring a phone holder at the bottom. Bottle holds 350 ml (11.83 oz).",
+  material: "Stainless Steel",
+  size: '3" W x 9" H',
+  price: 10.53,
+  image: "assets/assets/images/products/sports bottles/IBSB114/IBSB114-Teal.webp",
+  description: "34 oz stainless steel sports bottle with a lid, perfect for staying hydrated.",
   popular: false
-}
+},
+{
+  id: "ibsb349",
+  isBelpromo: true,
+  name: "Transparent Plastic Water Bottle with Carrying Handle - 17 oz",
+  code: "IBSB349",
+  slug: "transparent-plastic-water-bottle-with-carrying-handle-17-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '2.75" W x 5.75" H',
+  price: 4.04,
+  image: "assets/assets/images/products/sports bottles/IBSB349/IBSB349-Pink.webp",
+  description: "17 oz transparent plastic water bottle with a carrying handle, perfect for on-the-go hydration.",
+  popular: false
+},
+{
+  id: "ibsb222",
+  isBelpromo: true,
+  name: "Stainless Steel Canteen Water Bottle - 17 oz",
+  code: "IBSB222",
+  slug: "stainless-steel-canteen-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '8" H x 2.75" Base',
+  price: 13.03,
+  image: "assets/assets/images/products/sports bottles/IBSB222/IBSB222-Silver.webp",
+  description: "17 oz stainless steel canteen water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb68",
+  isBelpromo: true,
+  name: "Plastic Sports Bottle with Capacity Markings - 64 oz",
+  code: "IBSB68",
+  slug: "plastic-sports-bottle-with-capacity-markings-64-oz",
+  category: "Sports Bottles",
+  material: "PCTG Plastic",
+  size: '9.3" H x 4.45" W',
+  price: 9.25,
+  image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Teal.webp",
+  description: "64 oz plastic sports bottle with capacity markings, a silicone straw, and a carrying handle with flip open lid.",
+  popular: false
+},
+{
+  id: "ibsb009",
+  isBelpromo: true,
+  name: "Sinker Plastic Water Bottle - 19 oz",
+  code: "IBSB009",
+  slug: "sinker-plastic-water-bottle-19-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETE",
+  size: '4.5" W x 6.75" H x 2.35" B',
+  price: 2.34,
+  image: "assets/assets/images/products/sports bottles/IBSB009/IBSB009-Yellow.webp",
+  description: "19 oz Sinker plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb347",
+  isBelpromo: true,
+  name: "Fitness Plastic Water Bottle with Sip Straw - 30 oz",
+  code: "IBSB347",
+  slug: "fitness-plastic-water-bottle-with-sip-straw-30-oz",
+  category: "Sports Bottles",
+  material: "Plastic PCTG",
+  size: '3" W x 9" H',
+  price: 8.08,
+  image: "assets/assets/images/products/sports bottles/IBSB347/IBSB347-Blue.webp",
+  description: "30 oz fitness plastic water bottle with a sip straw, perfect for staying hydrated during workouts.",
+  popular: false
+},
+{
+  id: "ibsb252",
+  isBelpromo: true,
+  name: "Borneo Plastic Water Bottle with Carrying Handle - 24 oz",
+  code: "IBSB252",
+  slug: "borneo-plastic-water-bottle-with-carrying-handle-24-oz",
+  category: "Sports Bottles",
+  material: "AS Plastic",
+  size: '2.75"w x 7.65"h',
+  price: 4.83,
+  image: "assets/assets/images/products/sports bottles/IBSB252/IBSB252-Blue.webp",
+  description: "24 oz Borneo plastic water bottle with a carrying handle, perfect for on-the-go hydration.",
+  popular: false
+},
+{
+  id: "ibsb253",
+  isBelpromo: true,
+  name: "20 oz. Wood Top Stainless Steel Water Bottles",
+  code: "IBSB253",
+  slug: "20-oz-wood-top-stainless-steel-water-bottles",
+  category: "Sports Bottles",
+  material: "AS Plastic",
+  size: '2.75"w x 7.65"h',
+  price: 4.83,
+  image: "assets/assets/images/products/sports bottles/IBSB253/IBSB253-Silver.webp",
+  description: "20 oz. Wood Top Stainless Steel Water Bottles, perfect for on-the-go hydration.",
+  popular: false
+},
+{
+  id: "ibsb323",
+  isBelpromo: true,
+  name: "Wood Top Stainless Steel Water Bottle - 20 oz",
+  code: "IBSB323",
+  slug: "wood-top-stainless-steel-water-bottle-20-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel and Bamboo",
+  size: '4.5" W x 9.75" H',
+  price: 14.13,
+  image: "assets/assets/images/products/sports bottles/IBSB323/IBSB323-Silver.webp",
+  description: "20 oz stainless steel water bottle with a bamboo wood top, perfect for a natural and eco-friendly look.",
+  popular: false
+},
+
+
 
 
 ];
