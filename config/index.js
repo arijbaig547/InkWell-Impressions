@@ -45,6 +45,58 @@ document.addEventListener('DOMContentLoaded', function() {
     gsap.registerPlugin(ScrollTrigger);
 
 
+
+/* ============================================================ */
+/* CATEGORIES - CINEMATIC SPOTLIGHT SLIDER                       */
+/* ============================================================ */
+
+/* ============================================================ */
+/* CATEGORIES - CONTINUOUS INFINITE AUTO SLIDER                 */
+/* ============================================================ */
+
+const categoriesSlider = document.getElementById('categoriesSlider');
+const categoriesTrack = document.getElementById('categoriesTrack');
+const categoriesOriginal = document.getElementById('categoriesOriginal');
+
+if (categoriesSlider && categoriesTrack && categoriesOriginal) {
+
+    // Remove previous duplicate
+    categoriesTrack.querySelectorAll('.categories-card-group').forEach(group => {
+        if (group !== categoriesOriginal) {
+            group.remove();
+        }
+    });
+
+    // Create exact duplicate
+    const categoriesClone = categoriesOriginal.cloneNode(true);
+
+    // Remove duplicate ID
+    categoriesClone.removeAttribute('id');
+
+    categoriesTrack.appendChild(categoriesClone);
+
+    // Calculate speed based on actual content width
+    function updateCategoriesSpeed() {
+
+        const distance = categoriesOriginal.offsetWidth;
+
+        const speed = 115; // Pixels per second
+
+        const duration = distance / speed;
+
+        categoriesTrack.style.animationDuration = `${duration}s`;
+    }
+
+    updateCategoriesSpeed();
+
+    // Recalculate on resize
+    window.addEventListener('resize', updateCategoriesSpeed);
+
+}
+
+
+
+
 // ============================================================
 // ===== HERO BAG SLIDER - 3D CIRCULAR CAROUSEL (SINGLE) =====
 // ============================================================
@@ -109,10 +161,7 @@ if (bagSlider) {
 
 
     // ===== STATS ANIMATIONS =====
-    gsap.from(".gs-stat", {
-        scrollTrigger: { trigger: ".gs-stat", start: "top 85%" },
-        y: 30, opacity: 0, duration: 0.6, stagger: 0.15, ease: "power2.out"
-    });
+   
 
     // ===== CATEGORIES ANIMATIONS =====
     gsap.from(".gs-category", {

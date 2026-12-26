@@ -1,3 +1,4 @@
+
 /* ============================================================ */
 /* HERO BAG SLIDER - 3D CIRCULAR CAROUSEL (SINGLE VISIBLE)      */
 /* ============================================================ */
@@ -11,14 +12,31 @@
     perspective-origin: 50% 50%;
 }
 
-@media (min-width: 480px) { .hero-bag-slider { max-width: 320px; } }
-@media (min-width: 640px) { .hero-bag-slider { max-width: 350px; } }
-@media (min-width: 768px) { .hero-bag-slider { max-width: 400px; } }
-@media (min-width: 900px) and (max-width: 1199px) { .hero-bag-slider { max-width: 450px; } }
-@media (min-width: 1200px) { .hero-bag-slider { max-width: 550px; } }
-@media (min-width: 1400px) { .hero-bag-slider { max-width: 650px; } }
+@media (min-width: 480px) {
+    .hero-bag-slider { max-width: 320px; }
+}
 
-/* Default state - ALL slides hidden behind, scaled down */
+@media (min-width: 640px) {
+    .hero-bag-slider { max-width: 350px; }
+}
+
+@media (min-width: 768px) {
+    .hero-bag-slider { max-width: 400px; }
+}
+
+@media (min-width: 900px) and (max-width: 1199px) {
+    .hero-bag-slider { max-width: 450px; }
+}
+
+@media (min-width: 1200px) {
+    .hero-bag-slider { max-width: 550px; }
+}
+
+@media (min-width: 1400px) {
+    .hero-bag-slider { max-width: 650px; }
+}
+
+/* Default state - ALL slides hidden behind */
 .hero-bag-slide {
     position: absolute;
     inset: 0;
@@ -31,7 +49,6 @@
     z-index: 1;
     transform-origin: center center;
 
-    /* Backface hide karo taake reverse side pe na dikhe */
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
     will-change: transform, opacity;
@@ -41,18 +58,19 @@
         opacity 0.8s ease;
 }
 
-/* ACTIVE - front and center, full size (SIRF YEHI DIKHTI HAI) */
+/* ACTIVE - front and center */
 .hero-bag-slide.active {
     opacity: 1;
     transform: scale(1) translateY(0);
     z-index: 3;
 }
 
-/* EXITING - old slide scales up, rotates and flies out */
+/* EXITING - old slide flies out */
 .hero-bag-slide.exiting {
     opacity: 0;
     transform: scale(1.2) translateX(-55%) rotateY(50deg);
     z-index: 4;
+
     transition:
         transform 0.85s cubic-bezier(0.55, 0, 1, 0.45),
         opacity 0.7s ease;
@@ -70,7 +88,7 @@
     -webkit-backface-visibility: hidden;
 }
 
-/* Reduced motion */
+/* Hero reduced motion */
 @media (prefers-reduced-motion: reduce) {
     .hero-bag-slide,
     .hero-bag-slide.active,
@@ -81,29 +99,138 @@
 }
 
 /* ============================================================ */
-/* CATEGORIES - RESPONSIVE */
+/* CATEGORIES - CONTINUOUS INFINITE MARQUEE                     */
 /* ============================================================ */
-.category-card {
-    transition: all 0.4s ease;
+
+.categories-slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 15px 0 20px;
 }
 
+.categories-marquee-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: categoriesContinuous 35s linear infinite;
+}
+
+/* CONTINUOUS MOVEMENT */
+
+@keyframes categoriesContinuous {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* PAUSE ON HOVER */
+
+.categories-slider:hover .categories-marquee-track {
+    animation-play-state: paused;
+}
+
+/* CARD GROUP */
+
+.categories-card-group {
+    display: flex;
+    flex-shrink: 0;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 0 0.5rem;
+}
+
+@media (min-width: 640px) {
+    .categories-card-group {
+        gap: 1.25rem;
+        padding: 0 0.75rem;
+    }
+}
+
+/* CARDS */
+
+.categories-card-group > a {
+    flex-shrink: 0;
+    width: 260px !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 16px;
+    opacity: 1;
+    transform: none !important;
+    box-shadow: 0 4px 12px rgba(11, 19, 43, 0.06);
+    transition: box-shadow 300ms ease;
+}
+
+/* IMAGE */
+
+.categories-card-group > a > div:nth-child(2) {
+    height: 170px !important;
+}
+
+.categories-card-group > a img {
+    transform: none !important;
+    transition: none !important;
+}
+
+/* CONTENT */
+
+.categories-card-group > a > div:nth-child(3) {
+    padding: 18px !important;
+}
+
+/* HEADING */
+
+.categories-card-group > a h3 {
+    font-size: 1.2rem !important;
+    min-height: 48px !important;
+}
+
+/* DESCRIPTION */
+
+.categories-card-group > a p {
+    font-size: 0.78rem !important;
+    line-height: 1.6 !important;
+    min-height: 85px !important;
+}
+
+/* HOVER */
+
+.categories-card-group > a:hover {
+    box-shadow: 0 8px 20px rgba(11, 19, 43, 0.12);
+}
+
+/* MOBILE */
+
 @media (max-width: 639px) {
-    .category-card .category-icon {
-        width: 4rem;
-        height: 4rem;
+
+    .categories-card-group {
+        gap: 0.85rem;
     }
 
-    .category-card .category-icon i {
-        font-size: 1.8rem;
+    .categories-card-group > a {
+        width: 250px !important;
     }
 
-    .category-card h3 {
-        font-size: 1.3rem;
-        min-height: 50px;
+    .categories-card-group > a > div:nth-child(2) {
+        height: 155px !important;
     }
 
-    .category-card p {
-        font-size: 0.8rem;
-        min-height: 80px;
+    .categories-card-group > a > div:nth-child(3) {
+        padding: 16px !important;
+    }
+
+    .categories-card-group > a h3 {
+        font-size: 1.1rem !important;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .categories-marquee-track {
+        animation-play-state: paused;
     }
 }

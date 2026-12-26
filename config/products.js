@@ -191,7 +191,7 @@ const products = [{
   originalPrice: 50.00,
   image: "assets/assets/images/products/non-woven/IS135/IS135_White-White.webp",
   description: "Matte finish 105 GSM laminated non-woven tote with contrasting gussets and X-reinforced handles.",
-  popular: false
+  popular: true
 },
 {
   id: "is121",
@@ -2984,7 +2984,7 @@ const products = [{
   price: 3.06,
   image: "assets/assets/images/products/ceramic mugs/IBCM1300/IBCM1300-White.webp",
   description: "Premium 13 oz stoneware campfire mug featuring UV DTF printing for vibrant, long-lasting designs.",
-  popular: false
+  popular: true
 },
 {
   id: "ibcms7102",
@@ -3013,7 +3013,7 @@ const products = [{
   price: 1.75,
   image: "assets/assets/images/products/ceramic mugs/IBCM7102/IBCM7102-Pink.webp",
   description: "Traditional 11 oz ceramic mug in seventeen vibrant colors, featuring a glossy exterior, matching interior, and a comfortable curved handle.",
-  popular: false
+  popular: true
 },
 {
   id: "ibcm7102m",
@@ -3042,7 +3042,7 @@ const products = [{
   price: 3.10,
   image: "assets/assets/images/products/ceramic mugs/IBCM5000/IBCM5000-Maroon.webp",
   description: "Bistro-style 16 oz wide body ceramic mug with a glossy vibrant finish and high-curved grip, perfect for easy grab-n-go promotional branding.",
-  popular: false
+  popular: true
 },
 {
   id: "ibcm5003",
@@ -3056,7 +3056,7 @@ const products = [{
   price: 2.69,
   image: "assets/assets/images/products/ceramic mugs/IBCM5003/IBCM5003-White.webp",
   description: "Bistro-style 16 oz wide body mug featuring a sleek two-tone design with a black exterior and bright colored interior, perfect for a vibrant promotional look.",
-  popular: false
+  popular: true
 },
 {
   id: "ibcmst2900",
@@ -3715,7 +3715,7 @@ const products = [{
   price: 6.15	,
   image: "assets/assets/images/products/ceramic mugs/IBCM7102BK/IBCM7102BK-Black.webp",
   description: "Magic 11 oz photo sublimation ceramic mug that reveals your custom design when filled with hot drinks.",
-  popular: false
+  popular: true
 },
 {
   id: "ibcm1037",
@@ -3842,7 +3842,7 @@ const products = [{
   price: 4.76,
   image: "assets/assets/images/products/ceramic mugs/IBCM5019/IBCM5019-White.webp",
   description: "17 oz Norman ceramic container, perfect for coffee, tea, or storing small items.",
-  popular: false
+  popular: true
 },
 {
   id: "ibcm2050",
@@ -4053,7 +4053,7 @@ const products = [{
   price: 3.20,
   image: "assets/assets/images/products/travel mugs/IBTM47I/IBTM47I-Pink.webp",
   description: "12 oz iridescent stemless wine glass with a clear plastic lid. Features a stainless steel exterior and plastic interior.",
-  popular: false
+  popular: true
 },
 {
   id: "ibtm360",
@@ -4222,7 +4222,7 @@ const products = [{
   price: 12.36,
   image: "assets/assets/images/products/travel mugs/IBTM389/IBTM389-Cream.webp",
   description: "30 oz stainless steel travel mug with carrying handle, double-wall vacuum insulation, and wide mouth for easy cleaning.",
-  popular: false
+  popular: true
 },
 {
   id: "ibtm398",
@@ -5112,7 +5112,7 @@ const products = [{
   price: 1.15,
   image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Black.webp",
   description: "20 oz flexi-grip easy squeeze water bottle with a ridged push cap and easy-flow drinking spout. BPA free.",
-  popular: false
+  popular: true
 },
 {
   id: "ibsb20usa",
@@ -5244,8 +5244,9 @@ const products = [{
   price: 5.95,
   image: "assets/assets/images/products/sports bottles/IBSB210/IBSB210-Fuchsia.webp",
   description: "22 oz sports water bottle with a straw, perfect for staying hydrated on the go.",
-  popular: false
+  popular: true
 },
+
 {
   id: "ibsb232",
   isBelpromo: true,
@@ -5414,20 +5415,7 @@ const products = [{
   description: "24 oz Borneo plastic water bottle with a carrying handle, perfect for on-the-go hydration.",
   popular: false
 },
-{
-  id: "ibsb253",
-  isBelpromo: true,
-  name: "20 oz. Wood Top Stainless Steel Water Bottles",
-  code: "IBSB253",
-  slug: "20-oz-wood-top-stainless-steel-water-bottles",
-  category: "Sports Bottles",
-  material: "AS Plastic",
-  size: '2.75"w x 7.65"h',
-  price: 4.83,
-  image: "assets/assets/images/products/sports bottles/IBSB253/IBSB253-Silver.webp",
-  description: "20 oz. Wood Top Stainless Steel Water Bottles, perfect for on-the-go hydration.",
-  popular: false
-},
+
 {
   id: "ibsb323",
   isBelpromo: true,
@@ -5442,10 +5430,2382 @@ const products = [{
   description: "20 oz stainless steel water bottle with a bamboo wood top, perfect for a natural and eco-friendly look.",
   popular: false
 },
+{
+  id: "ibsb233",
+  isBelpromo: true,
+  name: "Vacuum Insulated Water Bottle with Carrying Strap - 17 oz",
+  code: "IBSB233",
+  slug: "vacuum-insulated-water-bottle-with-carrying-strap-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '9"H x 2.5" W',
+  price: 5.62,
+  image: "assets/assets/images/products/sports bottles/IBSB233/IBSB233-Black.webp",
+  description: "17 oz vacuum insulated stainless steel water bottle with a carrying strap, perfect for on-the-go hydration.",
+  popular: false
+},
+{
+  id: "ibsb142",
+  isBelpromo: true,
+  name: "Plastic Sports Bottle with Push Top - 26 oz",
+  code: "IBSB142",
+  slug: "plastic-sports-bottle-with-push-top-26-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '2.25" W x 9.25" H',
+  price: 1.11,
+  image: "assets/assets/images/products/sports bottles/IBSB142/IBSB142-White.webp",
+  description: "26 oz plastic sports bottle with a push top, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb26",
+  isBelpromo: true,
+  name: "Double Wall Stainless Steel Bottle - 18 oz",
+  code: "IBSB26",
+  slug: "double-wall-stainless-steel-bottle-18-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10" H x 3" W',
+  price: 17.02,
+  image: "assets/assets/images/products/sports bottles/IBSB26/IBSB26-Black.webp",
+  description: "18 oz double wall stainless steel bottle, perfect for keeping your drinks hot or cold.",
+  popular: false
+},
+{
+  id: "ibsb251",
+  isBelpromo: true,
+  name: "Gridiron Infuser Water Bottle - 27 oz",
+  code: "IBSB251",
+  slug: "gridiron-infuser-water-bottle-27-oz",
+  category: "Sports Bottles",
+  material: "Tritan Plastic",
+  size: '2.50"W X 10.50"H X 2.25"B',
+  price: 6.25,
+  image: "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Lime Green.webp",
+  description: "27 oz Tritan plastic infuser water bottle, perfect for adding fruit or herbs to your drink.",
+  popular: false
+},
+{
+  id: "ibsb249",
+  isBelpromo: true,
+  name: "Chenab Plastic Water Bottle - 23 oz",
+  code: "IBSB249",
+  slug: "chenab-plastic-water-bottle-23-oz",
+  category: "Sports Bottles",
+  material: "Tritan™ Material",
+  size: '2.65"w x 7.65"h',
+  price: 5.20,
+  image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Light Blue.webp",
+  description: "23 oz Tritan plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb335",
+  isBelpromo: true,
+  name: "Kangaroo Glass Bottle in Neoprene Pouch - 25 oz",
+  code: "IBSB335",
+  slug: "kangaroo-glass-bottle-in-neoprene-pouch-25-oz",
+  category: "Sports Bottles",
+  material: "Glass",
+  size: '3”W x 9”H',
+  price: 9.36,
+  image: "assets/assets/images/products/sports bottles/IBSB335/IBSB335-Navy Blue.webp",
+  description: "25 oz Kangaroo glass bottle in a neoprene pouch, perfect for a stylish and protective hydration option.",
+  popular: false
+},
+{
+  id: "ibsb34",
+  isBelpromo: true,
+  name: "HDPE Plastic Sports Water Bottle - 32 oz",
+  code: "IBSB34",
+  slug: "hdpe-plastic-sports-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '7.75" H x 3" W x 2" Brim',
+  price: 2.44,
+  image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Pink.webp",
+  description: "32 oz HDPE plastic sports water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb135",
+  isBelpromo: true,
+  name: "Slim Stainless Steel Water Bottle - 25 oz",
+  code: "IBSB135",
+  slug: "slim-stainless-steel-water-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10" H x 2.75" W',
+  price: 7.66,
+  image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp",
+  description: "25 oz slim stainless steel water bottle with a metallic matte finish and flip-top lid with inside straw.",
+  popular: false
+},
+{
+  id: "ibsb334",
+  isBelpromo: true,
+  name: "Ransom Water Bottle with Strap - 17 oz",
+  code: "IBSB334",
+  slug: "ransom-water-bottle-with-strap-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '2.75”W x 7.80”H',
+  price: 14.36,
+  image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Blue.webp",
+  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a plastic lid, stainless steel wrap, and carrying strap.",
+  popular: false
+},
+{
+  id: "ibsb35",
+  isBelpromo: true,
+  name: "HDPE Plastic Water Bottle with Quick Shot Lid - 32 oz",
+  code: "IBSB35",
+  slug: "hdpe-plastic-water-bottle-with-quick-shot-lid-32-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '2.25"RIM X 3.25"W X 8.75"H',
+  price: 2.75,
+  image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Neon Pink.webp",
+  description: "32 oz HDPE plastic water bottle with a quick shot lid, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb28usa",
+  isBelpromo: true,
+  name: "Plastic Water Bottle with Push Cap - 28 oz",
+  code: "IBSB28USA",
+  slug: "plastic-water-bottle-with-push-cap-28-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '9.8" H x 2.8" W x 2.25"Brim',
+  price: 1.79,
+  image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteGreen.webp",
+  description: "28 oz HDPE plastic water bottle with a push cap, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb117",
+  isBelpromo: true,
+  name: "Bullet Sports Water Bottle - 26 oz",
+  code: "IBSB117",
+  slug: "bullet-sports-water-bottle-26-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '2.75" W x 10.25" H',
+  price: 9.68,
+  image: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp",
+  description: "26 oz single-wall stainless steel water bottle with silicone ring and carabiner. Features a twist cap for a water-tight seal. BPA free.",
+  popular: false
+},
+{
+  id: "ibsb291",
+  isBelpromo: true,
+  name: "Beau Water Bottle with Handle - 20 oz",
+  code: "IBSB291",
+  slug: "beau-water-bottle-with-handle-20-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '8" H x 3" W',
+  price: 4.06,
+  image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Light Pink.webp",
+  description: "20 oz Beau water bottle with a handle, perfect for easy carrying and hydration on the go.",
+  popular: false
+},
+{
+  id: "ibsb293",
+  isBelpromo: true,
+  name: "Athlete Plastic Water Bottle - 60 oz",
+  code: "IBSB293",
+  slug: "athlete-plastic-water-bottle-60-oz",
+  category: "Sports Bottles",
+  material: "Polypropylene",
+  size: '4.25” W x 11.25” H',
+  price: 3.83,
+  image: "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Smoke.webp",
+  description: "60 oz Athlete plastic water bottle, perfect for staying hydrated during long workouts.",
+  popular: false
+},
+{
+  id: "ibsb28",
+  isBelpromo: true,
+  name: "Push Cap Plastic Water Bottle - 28 oz",
+  code: "IBSB28",
+  slug: "push-cap-plastic-water-bottle-28-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '9.8" H x 2.8" W x 2.25"Brim',
+  price: 1.66,
+  image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp",
+  description: "28 oz plastic water bottle with a push cap and ridged cap design, perfect for on-the-go hydration.",
+  popular: false
+},
+{
+  id: "ibsb600",
+  isBelpromo: true,
+  name: "2-in-1 Cool Down Sports Kit",
+  code: "IBSB600",
+  slug: "2-in-1-cool-down-sports-kit",
+  category: "Sports Bottles",
+  material: "Bottle: AS Plastic; Towel: Polyester",
+  size: '2.5” W x 6.75” H',
+  price: 5.31,
+  image: "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Blue.webp",
+  description: "Sports kit with a cooling towel and clear bottle holder, featuring a phone holder at the bottom. Bottle holds 350 ml (11.83 oz).",
+  popular: false
+},
+{
+  id: "ibsb119",
+  isBelpromo: true,
+  name: "Plastic Water Bottle - 24 oz",
+  code: "IBSB119",
+  slug: "plastic-water-bottle-24-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '9" H x 2.5" Diameter',
+  price: 3.41,
+  image: "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Blue.webp",
+  description: "24 oz slim translucent plastic water bottle with a screw-on lid, flip-top mechanism, and inside straw. BPA free.",
+  popular: false
+},
+{
+  id: "ibsb144",
+  isBelpromo: true,
+  name: "Sports Water Bottle with Straw - 19 oz",
+  code: "IBSB144",
+  slug: "sports-water-bottle-with-straw-19-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '10" H x 3" W',
+  price: 8.12,
+  image: "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Red.webp",
+  description: "19 oz plastic sports water bottle with a straw, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb02",
+  isBelpromo: true,
+  name: "Plastic Shaker Bottle - 25 oz",
+  code: "IBSB02",
+  slug: "plastic-shaker-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '8" H',
+  price: 2.23,
+  image: "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Red.webp",
+  description: "25 oz plastic shaker bottle, perfect for mixing protein shakes or other drinks on the go.",
+  popular: false
+},
+{
+  id: "ibsb151",
+  isBelpromo: true,
+  name: "Aluminum Water Bottle - 25 oz",
+  code: "IBSB151",
+  slug: "aluminum-water-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Aluminum",
+  size: '10" H x 2.75" W',
+  price: 7.55,
+  image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Red.webp",
+  description: "25 oz aluminum water bottle with a smooth metallic finish, black flip-top lid, push-release cap, and carabiner.",
+  popular: false
+},
+{
+  id: "ibsb148",
+  isBelpromo: true,
+  name: "Plastic Sports Water Bottle with Drink Spout - 22 oz",
+  code: "IBSB148",
+  slug: "plastic-sports-water-bottle-with-drink-spout-22-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '3"w x 8"h',
+  price: 5.63,
+  image: "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Lime Green.webp",
+  description: "22 oz plastic sports water bottle with a drink spout, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb301s",
+  isBelpromo: true,
+  name: "Speckle Finish Water Bottle - 17 oz",
+  code: "IBSB301S",
+  slug: "speckle-finish-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '3.42" W x 10" H',
+  price: 5.32,
+  image: "assets/assets/images/products/sports bottles/IBSB301S/IBSB301S-Red.webp",
+  description: "17 oz stainless steel water bottle with a speckle finish, perfect for on-the-go hydration.",
+  popular: false
+},
+{
+  id: "ibsb55",
+  isBelpromo: true,
+  name: "Sports Bottle with Twist Lid - 23 oz",
+  code: "IBSB55",
+  slug: "sports-bottle-with-twist-lid-23-oz",
+  category: "Sports Bottles",
+  material: "Recyclable Hard Plastic / Stainless Steel",
+  size: '9.25" Height x 2.75 " Width',
+  price: 2.55,
+  image: "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Orange.webp",
+  description: "23 oz sports bottle with a twist lid, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb01",
+  isBelpromo: true,
+  name: "Shaker Bottle - 16 oz",
+  code: "IBSB01",
+  slug: "shaker-bottle-16-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '6" H x 3" Base',
+  price: 2.10,
+  image: "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Red.webp",
+  description: "16 oz plastic shaker bottle, perfect for mixing protein shakes or other drinks on the go.",
+  popular: false
+},
+{
+  id: "ibsb3263",
+  isBelpromo: true,
+  name: "Poly-Clear Plastic Water Bottle - 32 oz",
+  code: "IBSB3263",
+  slug: "poly-clear-plastic-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "PET Plastic",
+  size: '3.25" W X 8.75" H',
+  price: 2.74,
+  image: "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Red.webp",
+  description: "32 oz poly-clear plastic water bottle, perfect for staying hydrated.",
+  popular: false
+},
+{
+  id: "ibsb03",
+  isBelpromo: true,
+  name: "Plastic Shaker Bottle with Mixer - 24 oz",
+  code: "IBSB03",
+  slug: "plastic-shaker-bottle-with-mixer-24-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '9.2"H x 3.3"W',
+  price: 5.73,
+  image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Bright Pink.webp",
+  description: "24 oz plastic shaker bottle with a mixer, perfect for protein shakes and smoothies.",
+  popular: false
+},
+{
+  id: "ibsb338577",
+  isBelpromo: true,
+  name: "Clear Plastic Carafe with Lid - 34 oz",
+  code: "IBSB338577",
+  slug: "clear-plastic-carafe-with-lid-34-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '9.5" H x 4" W (Base)',
+  price: 2.77,
+  image: "assets/assets/images/products/sports bottles/IBSB338577/IBSB338577-Smoke.webp",
+  description: "34 oz clear plastic carafe with a lid, perfect for serving water or other beverages.",
+  popular: false
+},
+{
+  id: "ibsb2463",
+  isBelpromo: true,
+  name: "Poly-Clear Bike Water Bottle - 24 oz",
+  code: "IBSB2463",
+  slug: "poly-clear-bike-water-bottle-24-oz",
+  category: "Sports Bottles",
+  material: "PET Plastic",
+  size: '7" H',
+  price: 2.34,
+  image: "assets/assets/images/products/sports bottles/IBSB2463/IBSB2463-Clear.webp",
+  description: "24 oz clear PET plastic bike water bottle with a contoured shape, leak-resistant super sipper lid, and high gloss clarity. Made in the USA.",
+  popular: false
+},
+{
+  id: "ibsb2465",
+  isBelpromo: true,
+  name: "Bike Water Bottle with Flip Top - 24 oz",
+  code: "IBSB2465",
+  slug: "bike-water-bottle-with-flip-top-24-oz",
+  category: "Sports Bottles",
+  material: "PET Plastic",
+  size: '3" W x 7" H',
+  price: 1.44,
+  image: "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Trans Red.webp",
+  description: "24 oz bike water bottle with a flip top, perfect for staying hydrated while cycling.",
+  popular: false
+},
+{
+  id: "ibsb001",
+  isBelpromo: true,
+  name: "Stainless Steel Insulated Water Bottle - 17 oz",
+  code: "IBSB001",
+  slug: "stainless-steel-insulated-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10.50"H x 2.85"D (tapers to 1.55")',
+  price: 15.42,
+  image: "assets/assets/images/products/sports bottles/IBSB001/IBSB001-White.webp",
+  description: "17 oz stainless steel insulated water bottle, perfect for keeping your drinks hot or cold.",
+  popular: false
+},
+{
+  id: "ibsb004",
+  isBelpromo: true,
+  name: "Orca SS Sports Bottle - 20 oz",
+  code: "IBSB004",
+  slug: "orca-ss-sports-bottle-20-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '8.5"h x 1.3"d',
+  price: 9.87,
+  image: "assets/assets/images/products/sports bottles/IBSB004/IBSB004-White.webp",
+  description: "20 oz Orca stainless steel sports bottle, perfect for full-color sublimation designs.",
+  popular: false
+},
+{
+  id: "ibsb072",
+  isBelpromo: true,
+  name: "Parvo Soft Plastic Water Bottle - 25 oz",
+  code: "IBSB072",
+  slug: "parvo-soft-plastic-water-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "PETE Plastic",
+  size: '2" W x 9" H x 3" B',
+  price: 3.02,
+  image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Pink.webp",
+  description: "25 oz Parvo soft plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb257",
+  isBelpromo: true,
+  name: "Sheridan Recycled Plastic Bottle - 26 oz",
+  code: "IBSB257",
+  slug: "sheridan-recycled-plastic-bottle-26-oz",
+  category: "Sports Bottles",
+  material: "Recycled PET",
+  size: '2.25" W x 8.15" H x 3" B',
+  price: 4.12,
+  image: "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Red.webp",
+  description: "26 oz sports water bottle made from 100% recycled PET material. Features a wide mouth, flap opener lid, and carrying handle.",
+  popular: false
+},
+{
+  id: "ibsb351",
+  isBelpromo: true,
+  name: "Yutan Wide Mouth Plastic Water Bottle - 40 oz",
+  code: "IBSB351",
+  slug: "yutan-wide-mouth-plastic-water-bottle-40-oz",
+  category: "Sports Bottles",
+  material: "PCTG Plastic",
+  size: '3" W x 9.25" H x 3.5" B',
+  price: 8.65,
+  image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-White.webp",
+  description: "40 oz Yutan wide mouth plastic water bottle, perfect for staying hydrated all day.",
+  popular: false
+},
+{
+  id: "ibsb016",
+  isBelpromo: true,
+  name: "Summit Black Bottle - 32 oz",
+  code: "IBSB016",
+  slug: "summit-black-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "304 Stainless Steel",
+  size: '7.48"w x 3.54"h',
+  price: 18.32,
+  image: "assets/assets/images/products/sports bottles/IBSB016/IBSB016-Black.webp",
+  description: "32 oz Summit black bottle, perfect for full-color sublimation designs.",
+  popular: false
+},
+{
+  id: "ibsb301",
+  isBelpromo: true,
+  name: "Levian Cola Shaped Bottle - 17 oz",
+  code: "IBSB301",
+  slug: "levian-cola-shaped-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Interior / Exterior",
+  size: '3.42" W x 10" H',
+  price: 12.21,
+  image: "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Red.webp",
+  description: "17 oz Levian cola-shaped vacuum bottle with double-wall insulation, a screw-on spill-resistant lid, and a wide mouth opening. BPA free.",
+  popular: false
+},
+{
+  id: "ibsb237",
+  isBelpromo: true,
+  name: "Vacuum Stainless Steel Water Bottle - 17 oz",
+  code: "IBSB237",
+  slug: "vacuum-stainless-steel-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '1.60"R X 2.80" W X 8.80"H',
+  price: 5.91,
+  image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp",
+  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap. BPA free, keeps drinks hot for 6 hours and cold for 12.",
+  popular: false
+},
+{
+  id: "ibsb227",
+  isBelpromo: true,
+  name: "Vacuum Stainless Steel Water Bottle - 32 oz",
+  code: "IBSB227",
+  slug: "vacuum-stainless-steel-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10" H x 3.5" W',
+  price: 16.48,
+  image: "assets/assets/images/products/sports bottles/IBSB227/IBSB227-Silver.webp",
+  description: "32 oz vacuum insulated stainless steel water bottle, designed to keep your drinks hot or cold during long adventures.",
+  popular: false
+},
+{
+  id: "ibsb018",
+  isBelpromo: true,
+  name: "Summit SS Water Bottle - 32 oz",
+  code: "IBSB018",
+  slug: "summit-ss-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "304 stainless steel",
+  size: '3.25"W x 9"H x 3.25"Dia',
+  price: 15.45,
+  image: "assets/assets/images/products/sports bottles/IBSB018/IBSB018-White.webp",
+  description: "32 oz Summit stainless steel water bottle, perfect for full-color sublimation designs.",
+  popular: false
+},
+{
+  id: "ibsb225",
+  isBelpromo: true,
+  name: "Vacuum Stainless Steel Water Bottle - 27 oz",
+  code: "IBSB225",
+  slug: "vacuum-stainless-steel-water-bottle-27-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '3.5"W x 8.5"H',
+  price: 15.70,
+  image: "assets/assets/images/products/sports bottles/IBSB225/IBSB225-Silver.webp",
+  description: "27 oz vacuum insulated stainless steel water bottle, perfect for keeping drinks hot or cold on the go.",
+  popular: false
+},
+{
+  id: "ibsb1055037",
+  isBelpromo: true,
+  name: "Bordeaux Glass Wine Bottle - 25 oz",
+  code: "IBSB1055037",
+  slug: "bordeaux-glass-wine-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Glass",
+  size: '2.75"W X 11.50"H X 1"D',
+  price: 2.25,
+  image: "assets/assets/images/products/sports bottles/IBSB1055037/IBSB1055037-Clear.webp",
+  description: "25 oz Bordeaux glass wine bottle, perfect for custom branding or gifting.",
+  popular: false
+},
+{
+  id: "ibsb105",
+  isBelpromo: true,
+  name: "Stainless Sports Water Bottle - 26 oz",
+  code: "IBSB105",
+  slug: "stainless-sports-water-bottle-26-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10.75" H x 2.75" W',
+  price: 8.71,
+  image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-MetBlue.webp",
+  description: "26 oz stainless steel sports water bottle with a unique twist cap design. BPA free and single insulated.",
+  popular: false
+},
+{
+  id: "ibtm170",
+  isBelpromo: true,
+  name: "Double Wall Acrylic Tumbler With Straw - 20 oz",
+  code: "IBTM170",
+  slug: "double-wall-acrylic-tumbler-with-straw-20-oz",
+  category: "Sports Bottles",
+  material: "Double Wall Acrylic",
+  size: '7.5" H x 4" Rim x 2.65" Base',
+  price: 4.90,
+  image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Lime Green.webp",
+  description: "20 oz double wall acrylic tumbler with a straw, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibsb271",
+  isBelpromo: true,
+  name: "Posh Stainless Steel Water Bottle - 20 oz",
+  code: "IBSB271",
+  slug: "posh-stainless-steel-water-bottle-20-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '2.75”W x 10”H',
+  price: 14.78,
+  image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp",
+  description: "20 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap and matte color finish.",
+  popular: false
+},
+{
+  id: "ibsb57",
+  isBelpromo: true,
+  name: "Winslow Stainless Steel Water Jug - 64 oz",
+  code: "IBSB57",
+  slug: "winslow-stainless-steel-water-jug-64-oz",
+  category: "Sports Bottles",
+  material: "Tritan Plastic / Stainless Steel",
+  size: '4.5" W x 8.25" H x 4.75" D',
+  price: 33.46,
+  image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp",
+  description: "64 oz double-wall stainless steel water jug with a Tritan screw-on lid, press-in button, flip lid lock, and carrying handle.",
+  popular: false
+},
+{
+  id: "ibsb33",
+  isBelpromo: true,
+  name: "HDPE Plastic Water Bottle with Sipper Lid - 32 oz",
+  code: "IBSB33",
+  slug: "hdpe-plastic-water-bottle-with-sipper-lid-32-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '7.75" H x 3" W x 2" Brim',
+  price: 1.22,
+  image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Red.webp",
+  description: "32 oz HDPE plastic water bottle with a sipper lid, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb064",
+  isBelpromo: true,
+  name: "Lenexa Plastic Water Bottle - 34 oz",
+  code: "IBSB064",
+  slug: "lenexa-plastic-water-bottle-34-oz",
+  category: "Sports Bottles",
+  material: "Plastic PET",
+  size: '3"W x 8.5"H',
+  price: 1.76,
+  image: "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Red.webp",
+  description: "34 oz Lenexa plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibsb153",
+  isBelpromo: true,
+  name: "Aluminum Water Bottle with Snap Lid - 25 oz",
+  code: "IBSB153",
+  slug: "aluminum-water-bottle-with-snap-lid-25-oz",
+  category: "Sports Bottles",
+  material: "Aluminum",
+  size: '2.95"w x 8"h',
+  price: 5.73,
+  image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Red.webp",
+  description: "25 oz aluminum water bottle with a snap lid, perfect for staying hydrated on the go.",
+  popular: true
+},
+{
+  id: "ibsb003",
+  isBelpromo: true,
+  name: "4-Piece Straw Pack with Brush",
+  code: "IBSB003",
+  slug: "4-piece-straw-pack-with-brush",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: 'Box: 4.5" W x 9" H | Straw: 9” L x 0.25” W',
+  price: 2.17,
+  image: "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Pack.webp",
+  description: "4-piece stainless steel straw pack with a cleaning brush, perfect for eco-friendly sipping on the go.",
+  popular: false
+},
+{
+  id: "ibsb141",
+  isBelpromo: true,
+  name: "Sicilia Stainless Steel Sports Water Bottle - 27 oz",
+  code: "IBSB141",
+  slug: "sicilia-stainless-steel-sports-water-bottle-27-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '9 1/2" H x 2 5/8" W',
+  price: 9.25,
+  image: "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Blue.webp",
+  description: "27 oz Sicilia stainless steel sports water bottle, perfect for staying hydrated on the go.",
+  popular: false
+},
+{
+  id: "ibtm161",
+  isBelpromo: true,
+  name: "Double Wall Acrylic Tumbler With Straw - 16 oz",
+  code: "IBTM161",
+  slug: "double-wall-acrylic-tumbler-with-straw-16-oz",
+  category: "Sports Bottles",
+  material: "Acrylic",
+  size: '6.25" H x 4" rim x 2.5" Base',
+  price: 3.72,
+  image: "assets/assets/images/products/travel mugs/IBTM161/IBTM161-Lime Green.webp",
+  description: "16 oz double-wall acrylic tumbler with matching straw and lid. Durable, BPA-free, and insulated.",
+  popular: false
+},
+{
+  id: "ibtm150",
+  isBelpromo: true,
+  name: "Double Wall Solid Clear Orbit Acrylic Tumbler - 24 oz",
+  code: "IBTM150",
+  slug: "double-wall-solid-clear-orbit-acrylic-tumbler-24-oz",
+  category: "Sports Bottles",
+  material: "AS Double Wall Acrylic",
+  size: '8.25" H x 3.85" W',
+  price: 5.95,
+  image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp",
+  description: "24 oz double wall solid clear orbit acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibsbw323",
+  isBelpromo: true,
+  name: "Genie Plastic Water Bottle with Strap - 17 oz",
+  code: "IBSBW323",
+  slug: "genie-plastic-water-bottle-with-strap-17-oz",
+  category: "Sports Bottles",
+  material: "AS Plastic",
+  size: '8.7" H x 2.5" W',
+  price: 4.06,
+  image: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Lime Green.webp",
+  description: "17 oz BPA-free AS plastic water bottle with a sleek modern design and carrying strap. Hand wash only.",
+  popular: false
+},
+//Acrylic Tumblers Starts Here//
+{
+  id: "ibtm129",
+  isBelpromo: true,
+  name: "Single Wall Mason Jar - 24 oz",
+  code: "IBTM129",
+  slug: "single-wall-mason-jar-24-oz",
+  category: "Acrylic Tumblers",
+  material: "AS Plastic",
+  size: '6" H x 3" W',
+  price: 4.57,
+  image: "assets/assets/images/products/travel mugs/IBTM129/IBTM129-Red.webp",
+  description: "24 oz single wall mason jar tumbler, perfect for a rustic feel on the go.",
+  popular: false
+},
+{
+  id: "ibtm153",
+  isBelpromo: true,
+  name: "Tall Double Wall Orbit Acrylic Tumbler - 20 oz",
+  code: "IBTM153",
+  slug: "tall-double-wall-orbit-acrylic-tumbler-20-oz",
+  category: "Acrylic Tumblers",
+  material: "AS Double Wall Acrylic",
+  size: '8.75" H x 3.25" W',
+  price: 6.16,
+  image: "assets/assets/images/products/travel mugs/IBTM153/IBTM153-Lime Green.webp",
+  description: "20 oz tall double wall orbit acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibtm170",
+  isBelpromo: true,
+  name: "Double Wall Acrylic Tumbler With Straw - 20 oz",
+  code: "IBTM170",
+  slug: "double-wall-acrylic-tumbler-with-straw-20-oz",
+  category: "Acrylic Tumblers",
+  material: "Double Wall Acrylic",
+  size: '7.5" H x 4" Rim x 2.65" Base',
+  price: 4.90,
+  image: "assets/assets/images/products/travel mugs/IBTM170/IBTM170-Lime Green.webp",
+  description: "20 oz double wall acrylic tumbler with a straw, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibtm256",
+  isBelpromo: true,
+  name: "Tilden Plastic Tumbler with Handle - 24 oz",
+  code: "IBTM256",
+  slug: "tilden-plastic-tumbler-with-handle-24-oz",
+  category: "Acrylic Tumblers",
+  material: "AS Plastic",
+  size: '3.75" W x 8" H x 2.5" B',
+  price: 7.88,
+  image: "assets/assets/images/products/travel mugs/IBTM256/IBTM256-White.webp",
+  description: "24 oz double-wall plastic tumbler with handle, screw-on lid, and color silicone spout. Straw included.",
+  popular: false
+},
+{
+  id: "ibtm161",
+  isBelpromo: true,
+  name: "Double Wall Acrylic Tumbler With Straw - 16 oz",
+  code: "IBTM161",
+  slug: "double-wall-acrylic-tumbler-with-straw-16-oz",
+  category: "Acrylic Tumblers",
+  material: "Acrylic",
+  size: '6.25" H x 4" rim x 2.5" Base',
+  price: 3.72,
+  image: "assets/assets/images/products/travel mugs/IBTM161/IBTM161-Lime Green.webp",
+  description: "16 oz double-wall acrylic tumbler with matching straw and lid. Durable, BPA-free, and insulated.",
+  popular: false
+},
+{
+  id: "ibtm150",
+  isBelpromo: true,
+  name: "Double Wall Solid Clear Orbit Acrylic Tumbler - 24 oz",
+  code: "IBTM150",
+  slug: "double-wall-solid-clear-orbit-acrylic-tumbler-24-oz",
+  category: "Acrylic Tumblers",
+  material: "AS Double Wall Acrylic",
+  size: '8.25" H x 3.85" W',
+  price: 5.95,
+  image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp",
+  description: "24 oz double wall solid clear orbit acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibtm207",
+  isBelpromo: true,
+  name: "Double Wall Acrylic Tumbler With Straw - 16 oz",
+  code: "IBTM207",
+  slug: "double-wall-acrylic-tumbler-with-straw-16-oz",
+  category: "Acrylic Tumblers",
+  material: "AS Acrylic",
+  size: '7" H x 2.5" W',
+  price: 5.53,
+  image: "assets/assets/images/products/travel mugs/IBTM207/IBTM207-Green.webp",
+  description: "16 oz double wall acrylic tumbler with a straw, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibtm200",
+  isBelpromo: true,
+  name: "Double Wall Acrylic Tumbler - 14 oz",
+  code: "IBTM200",
+  slug: "double-wall-acrylic-tumbler-14-oz",
+  category: "Acrylic Tumblers",
+  material: "Double Wall Acrylic",
+  size: '2.5" Base x 6.5" H',
+  price: 6.25,
+  image: "assets/assets/images/products/travel mugs/IBTM200/IBTM200-Red.webp",
+  description: "14 oz double wall acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibat254",
+  isBelpromo: true,
+  name: "Moran Plastic Cocktail Ball with Straw - 15 oz",
+  code: "IBAT254",
+  slug: "moran-plastic-cocktail-ball-with-straw-15-oz",
+  category: "Acrylic Tumblers",
+  material: "Plastic",
+  size: '2" W x 4" H x 1" B',
+  price: 3.10,
+  image: "assets/assets/images/products/acrylic tumblers/IBAT254/IBAT254-Clear.webp",
+  description: "15 oz Moran plastic cocktail ball with a straw, perfect for serving fun and festive drinks.",
+  popular: false
+},
+//   Stadium Cups Starts Here     //
+{
+  id: "ibsc16m",
+  isBelpromo: true,
+  name: "Color Changing Mood Stadium Cup - 16 oz",
+  code: "IBSC16M",
+  slug: "color-changing-mood-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene Plastic",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  price: 1.12,
+  image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Blue.webp",
+  description: "16 oz color-changing mood stadium cup, perfect for parties and events where the cup changes color with cold drinks.",
+  popular: false
+},
+{
+  id: "ibscff12",
+  isBelpromo: true,
+  name: "Flex Frosted Plastic Stadium Cup - 12 oz",
+  code: "IBSCFF12",
+  slug: "flex-frosted-plastic-stadium-cup-12-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '4.25” H x 3” W x 2” B',
+  price: 0.95,
+  image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Blue.webp",
+  description: "12 oz Flex frosted plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibsc12",
+  isBelpromo: true,
+  name: "Plastic Stadium Cup - 12 oz",
+  code: "IBSC12",
+  slug: "plastic-stadium-cup-12-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '12 oz. | 4.25” H X 2.25” BASE X 3 1/16” RIM',
+  price: 0.66,
+  image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Yellow.webp",
+  description: "12 oz plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibsc22",
+  isBelpromo: true,
+  name: "Plastic Stadium Cup - 22 oz",
+  code: "IBSC22",
+  slug: "plastic-stadium-cup-22-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '22 oz | 5.5” H X 2 7/16” BASE X 3 9/16” RIM',
+  price: 0.75,
+  image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Lime Green.webp",
+  description: "22 oz plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibsc24m",
+  isBelpromo: true,
+  name: "Color Changing Mood Stadium Cup - 24 oz",
+  code: "IBSC24M",
+  slug: "color-changing-mood-stadium-cup-24-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene Plastic",
+  size: '3.75" W x 7" H x 2.75" B',
+  price: 0.75,
+  image: "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Orange.webp",
+  description: "24 oz color-changing mood stadium cup, perfect for parties and events where the cup changes color with cold drinks.",
+  popular: false
+},
+{
+  id: "ibsc16l",
+  isBelpromo: true,
+  name: "Plastic Stadium Cup with Lid and Straw - 16 oz",
+  code: "IBSC16L",
+  slug: "plastic-stadium-cup-with-lid-and-straw-16-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  price: 1.30,
+  image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Red.webp", // Colorful default
+  description: "16 oz plastic stadium cup with a matching lid and straw, perfect for parties, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibsc04",
+  isBelpromo: true,
+  name: "Party Cup Shot Glasses - 2 oz",
+  code: "IBSC04",
+  slug: "party-cup-shot-glasses-2-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '2.25" H x 2.25" Rim x 1.5" Base',
+  price: 1.50,
+  image: "assets/assets/images/products/stadium cups/IBSC04/IBSC04-Red.webp",
+  description: "2 oz party cup shot glasses, perfect for parties, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibsc32",
+  isBelpromo: true,
+  name: "Plastic Stadium Cup - 32 oz",
+  code: "IBSC32",
+  slug: "plastic-stadium-cup-32-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '32 oz | 6.75” H X 2 7/8” BASE X 3 15/16” RIM',
+  price: 1.13,
+  image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Orange.webp", // Colorful default
+  description: "32 oz plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibscff16",
+  isBelpromo: true,
+  name: "Flex Frosted Plastic Stadium Cup - 16 oz",
+  code: "IBSCFF16",
+  slug: "flex-frosted-plastic-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  price: 0.91,
+  image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Pink.webp", // Colorful default
+  description: "16 oz Flex frosted plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: true
+},
+{
+  id: "ibtm253",
+  isBelpromo: true,
+  name: "Hombre Color Changing Tumbler - 16 oz",
+  code: "IBTM253",
+  slug: "hombre-color-changing-tumbler-16-oz",
+category: "Stadium Cups",
+  material: "Plastic",
+  size: '3.55" W x 5" H x 2.75" B',
+  price: 2.72,
+  image: "assets/assets/images/products/travel mugs/IBTM253/IBTM253-Pink.webp",
+  description: "16 oz Hombre color changing tumbler, perfect for a fun and refreshing drink experience.",
+  popular: false
+},
+{
+  id: "ibtm270",
+  isBelpromo: true,
+  name: "Stainless Steel Beer Cup - 16 oz",
+  code: "IBTM270",
+  slug: "stainless-steel-beer-cup-16-oz",
+  category: "Stadium Cups",
+  material: "201 Stainless Steel",
+  size: '4.75" H x 3.75" Rim x 2.75" Base',
+  price: 4.42,
+  image: "assets/assets/images/products/travel mugs/IBTM270/IBTM270-Silver.webp",
+  description: "16 oz stainless steel beer cup with a wide rim and powder-coated body, perfect for beverages on the go.",
+  popular: false
+},
+{
+  id: "ibsc16",
+  isBelpromo: true,
+  name: "Reusable Plastic Stadium Cup - 16 oz",
+  code: "IBSC16",
+  slug: "reusable-plastic-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  price: 0.74,
+  image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Coral.webp", // Colorful default
+  description: "16 oz reusable plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: true
+},
+{
+  id: "ibsc013",
+  isBelpromo: true,
+  name: "Full Color Stadium Cup - 16 oz",
+  code: "IBSC013",
+  slug: "full-color-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene (PP)",
+  size: '3.50" D x 4.25" H',
+  price: 1.32,
+  image: "assets/assets/images/products/stadium cups/IBSC013/IBSC013-Promo1.webp", // Colorful default
+  description: "16 oz full color stadium cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false
+},
 
+//Can coolers Starts Here//
+{
+  id: "ibccepu",
+  isBelpromo: true,
+  name: "Custom Collapsible Beer Can Cooler - 4mm",
+  code: "IBCCEPU",
+  slug: "custom-collapsible-beer-can-cooler-4mm",
+  category: "Can Coolers",
+  material: "Polyurethane Foam 4mm",
+  size: '4” W x 4” H x 2.5” B',
+  price: 0.74,
+  image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Coral.webp", // Colorful default
+  description: "Custom 4mm collapsible polyurethane foam can cooler, fits most 12-16 oz cans, longnecks, and water bottles.",
+  popular: true
+},
+{
+  id: "ibccpuast",
+  isBelpromo: true,
+  name: "Assorted Premium Collapsible Can Cooler - 4mm",
+  code: "IBCCPUAST",
+  slug: "assorted-premium-collapsible-can-cooler-4mm",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Holds most 12-16 oz cans',
+  price: 0.77,
+  image: "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Assorted.webp", // Colorful assorted default
+  description: "Assorted premium 4mm collapsible polyurethane foam can cooler, fits most 12-16 oz cans, longnecks, and water bottles.",
+  popular: false
+},
+{
+  id: "ibccu018",
+  isBelpromo: true,
+  name: "Digital Pattern Foam Can Cooler",
+  code: "IBCCU018",
+  slug: "digital-pattern-foam-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane 3MM Foam",
+  size: 'Laying Flat: 5" H x 4" W',
+  price: 1.45,
+  image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Orange.webp", // Colorful default
+  description: "Digital pattern 3mm polyurethane foam can cooler, perfect for vibrant promotional giveaways and events.",
+  popular: false
+},
+{
+  id: "ibccp001",
+  isBelpromo: true,
+  name: "Neoprene Collapsible Can Cooler",
+  code: "IBCCP001",
+  slug: "neoprene-collapsible-can-cooler",
+  category: "Can Coolers",
+  material: "3.5mm Neoprene",
+  size: 'Fit 12 oz Cans',
+  price: 1.21,
+  image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Neon Orange.webp", // Colorful default
+  description: "3.5mm neoprene collapsible can cooler, fits 12 oz cans, perfect for promotional giveaways and events.",
+  popular: false
+},
+{
+  id: "ibccs001",
+  isBelpromo: true,
+  name: "Stainless Steel Custom Can Cooler",
+  code: "IBCCS001",
+  slug: "stainless-steel-custom-can-cooler",
+  category: "Can Coolers",
+  material: "Stainless Steel Exterior | Foam Interior",
+  size: '3.5" W x 4" H',
+  price: 5.20,
+  image: "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Promo1.webp", // Colorful/lively default
+  description: "Stainless steel exterior can cooler with foam interior, perfect for keeping beverages cold during promotions and events.",
+  popular: false
+},
+{
+  id: "ibccu002",
+  isBelpromo: true,
+  name: "Zipper Beer Bottle Insulator",
+  code: "IBCCU002",
+  slug: "zipper-beer-bottle-insulator",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Fits 12oz Longneck Bottles',
+  price: 1.69,
+  image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Neon Orange.webp", // Colorful default
+  description: "Zipper beer bottle insulator made from polyurethane foam, fits 12oz longneck bottles, perfect for events and promotions.",
+  popular: false
+},
+{
+  id: "ibccu019",
+  isBelpromo: true,
+  name: "Canvas Foam Can Cooler",
+  code: "IBCCU019",
+  slug: "canvas-foam-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane 3MM Foam",
+  size: 'Laying Flat: 4" W x 5" H',
+  price: 0.94,
+  image: "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Red.webp", // Colorful default
+  description: "Canvas-style 3mm polyurethane foam can cooler, perfect for events, promotions, and everyday use.",
+  popular: false
+},
+{
+  id: "ibccp002",
+  isBelpromo: true,
+  name: "Neoprene Water Bottle Drawstring Insulator",
+  code: "IBCCP002",
+  slug: "neoprene-water-bottle-drawstring-insulator",
+  category: "Can Coolers",
+  material: "3mm Neoprene",
+  size: 'Fits 12 oz. Longneck Bottles',
+  price: 1.65,
+  image: "assets/assets/images/products/can coolers/IBCCP002/IBCCP002-Neon Orange.webp",
+  description: "3mm neoprene water bottle drawstring insulator, fits 12 oz longneck bottles, perfect for events and promotions.",
+  popular: false
+},
+{
+  id: "ibccpuf",
+  isBelpromo: true,
+  name: "Full Color Budget Collapsible Can Cooler",
+  code: "IBCCPUF",
+  slug: "full-color-budget-collapsible-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Holds most 12-16 oz. Cans, Longnecks, and Water Bottles',
+  price: 2.51,
+  image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Yellow.webp", // Colorful default
+  description: "Full color budget collapsible polyurethane foam can cooler, fits most 12-16 oz cans, longnecks, and water bottles.",
+  popular: false
+},
+{
+  id: "ibcclim01",
+  isBelpromo: true,
+  name: "Collapsible Slim Can Cooler",
+  code: "IBCCLIM01",
+  slug: "collapsible-slim-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: '3.54"W x 4.84"H',
+  price: 0.94,
+  image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Lime Green.webp", // Colorful default
+  description: "Collapsible slim can cooler made from polyurethane foam, perfect for slim cans, events, and promotional giveaways.",
+  popular: false
+},
+{
+  id: "ibccp004",
+  isBelpromo: true,
+  name: "Neoprene Zippered Beer Bottle Coolie",
+  code: "IBCCP004",
+  slug: "neoprene-zippered-beer-bottle-coolie",
+  category: "Can Coolers",
+  material: "Neoprene | Rubber bottom",
+  size: '7.5" H',
+  price: 1.11,
+  image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Neon Orange.webp", // Colorful default
+  description: "Neoprene zippered beer bottle coolie with rubber bottom, perfect for keeping bottles cold at events and promotions.",
+  popular: false
+},
+{
+  id: "ibcczpu",
+  isBelpromo: true,
+  name: "Full Color Economy Collapsible Can Cooler",
+  code: "IBCCZPU",
+  slug: "full-color-economy-collapsible-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Fits 12oz Cans',
+  price: 1.59,
+  image: "assets/assets/images/products/can coolers/IBCCZPU/IBCCZPU-Promo1.webp", // Colorful/lively default
+  description: "Full color economy collapsible polyurethane foam can cooler, fits 12oz cans, perfect for promotional giveaways and events.",
+  popular: false
+},
+//Paper Cups Start Here//
+{
+  id: "ibpc013",
+  isBelpromo: true,
+  name: "Full Color Stadium Cup - 16 oz",
+  code: "IBPC013",
+  slug: "full-color-stadium-cup-16-oz",
+  category: "Paper Cups",
+  material: "Polypropylene (PP)",
+  size: '3.50" D x 4.25" H',
+  price: 1.37,
+  image: "assets/assets/images/products/paper cups/IBPC013/IBPC013-Promo1.webp", // Colorful default
+  description: "16 oz full color stadium cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false
+},
+{
+  id: "ibpc052",
+  isBelpromo: true,
+  name: "Full Color Paper Cup - 16 oz",
+  code: "IBPC052",
+  slug: "full-color-paper-cup-16-oz",
+  category: "Paper Cups",
+  material: "FSC-certified paper",
+  size: '5.25" H x 3.5" D',
+  price: 1.81,
+  image: "assets/assets/images/products/paper cups/IBPC052/IBPC052-Promo1.webp", // Colorful default
+  description: "16 oz full color FSC-certified paper cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false
+},
+{
+  id: "ibpc051",
+  isBelpromo: true,
+  name: "Full Color Paper Cup - 12 oz",
+  code: "IBPC051",
+  slug: "full-color-paper-cup-12-oz",
+  category: "Paper Cups",
+  material: "FSC Certified paper",
+  size: '3.5" W x 4.4" H',
+  price: 1.70,
+  image: "assets/assets/images/products/paper cups/IBPC051/IBPC051-Promo1.webp", // Colorful default
+  description: "12 oz full color FSC Certified paper cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false
+},
+{
+  id: "ibpc049",
+  isBelpromo: true,
+  name: "Full Color Paper Cup - 5 oz",
+  code: "IBPC049",
+  slug: "full-color-paper-cup-5-oz",
+  category: "Paper Cups",
+  material: "FSC Certified paper",
+  size: '2.5" W x 3" H',
+  price: 1.37,
+  image: "assets/assets/images/products/paper cups/IBPC049/IBPC049-Promo1.webp", // Colorful default
+  description: "5 oz full color FSC Certified paper cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false
+},
+//Coasters//
+{
+  id: "ibc1",
+  isBelpromo: true,
+  name: "Round Foam Bud Coaster - 4 inch",
+  code: "IBC1",
+  slug: "round-foam-bud-coaster-4-inch",
+  category: "Coasters",
+  material: "Polyurethane Foam",
+  size: '4" Diameter x 1/8" Thickness',
+  price: 0.85,
+  image: "assets/assets/images/products/coasters/IBC1/IBC1-Neon Orange.webp", // Colorful default
+  description: "4 inch round polyurethane foam bud coaster, perfect for events, promotions, and everyday use.",
+  popular: false
+},
+{
+  id: "ibc02",
+  isBelpromo: true,
+  name: "Square Personalized Ceramic Coaster - 4 inch",
+  code: "IBC02",
+  slug: "square-personalized-ceramic-coaster-4-inch",
+  category: "Coasters",
+  material: "Ceramic",
+  size: '4" W x 4" H',
+  price: 2.51,
+  image: "assets/assets/images/products/coasters/IBC02/IBC02-Promo2.webp", // Lively default
+  description: "4 inch square personalized ceramic coaster with cork bottom pad, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibc2",
+  isBelpromo: true,
+  name: "Squared Foam Custom Coaster - 4 inch",
+  code: "IBC2",
+  slug: "squared-foam-custom-coaster-4-inch",
+  category: "Coasters",
+  material: "Polyurethane Foam",
+  size: '4" W x 4" H',
+  price: 0.72,
+  image: "assets/assets/images/products/coasters/IBC2/IBC2-Neon Orange.webp", // Colorful default
+  description: "4 inch squared polyurethane foam custom coaster, perfect for events, promotions, and everyday use.",
+  popular: false
+},
+{
+  id: "ibc01",
+  isBelpromo: true,
+  name: "Round Personalized Ceramic Coaster - 4 inch",
+  code: "IBC01",
+  slug: "round-personalized-ceramic-coaster-4-inch",
+  category: "Coasters",
+  material: "Ceramic",
+  size: '4" Diameter',
+  price: 2.51,
+  image: "assets/assets/images/products/coasters/IBC01/IBC01-Promo1.webp",
+  description: "4 inch round personalized ceramic coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibgc01",
+  isBelpromo: true,
+  name: "Round Glass Coaster - 4 inch",
+  code: "IBGC01",
+  slug: "round-glass-coaster-4-inch",
+  category: "Coasters",
+  material: "Glass",
+  size: '4" Diameter',
+  price: 2.94,
+  image: "assets/assets/images/products/coasters/IBGC01/IBGC01-Promo1.webp", // Lively default
+  description: "4 inch round high-quality glass coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibgc02",
+  isBelpromo: true,
+  name: "Square Custom Glass Coaster - 4 inch",
+  code: "IBGC02",
+  slug: "square-custom-glass-coaster-4-inch",
+  category: "Coasters",
+  material: "Glass",
+  size: '4" W x 4" H',
+  price: 2.94,
+  image: "assets/assets/images/products/coasters/IBGC02/IBGC02-Promo1.webp", // Lively default
+  description: "4 inch square custom glass coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibc11",
+  isBelpromo: true,
+  name: "Round Marble and Wood Coaster with Bottle Opener - 4 inch",
+  code: "IBC11",
+  slug: "round-marble-and-wood-coaster-with-bottle-opener-4-inch",
+  category: "Coasters",
+  material: "Marble and Wood",
+  size: '4" Diameter',
+  price: 3.24,
+  image: "assets/assets/images/products/coasters/IBC11/IBC11-White.webp",
+  description: "4 inch round marble and wood coaster with bottle opener, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibcw06",
+  isBelpromo: true,
+  name: "Square Coaster Set with Stand - 6 Piece",
+  code: "IBCW06",
+  slug: "square-coaster-set-with-stand-6-piece",
+  category: "Coasters",
+  material: "430 Stainless Steel",
+  size: 'Stand 3.75"W x 3.75"H Coasters 3.5"W x 3.5"H',
+  price: 6.88,
+  image: "assets/assets/images/products/coasters/IBCW06/IBCW06-Stainless Steel.webp",
+  description: "6 piece square stainless steel coaster set with stand, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibc02f",
+  isBelpromo: true,
+  name: "Square Full Color Custom Glass Coaster - 4 inch",
+  code: "IBC02F",
+  slug: "square-full-color-custom-glass-coaster-4-inch",
+  category: "Coasters",
+  material: "Glass",
+  size: '4" W x 4" H',
+  price: 4.82,
+  image: "assets/assets/images/products/coasters/IBC02F/IBC02F-Clear.webp", 
+  description: "4 inch square full color custom glass coaster, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false
+},
+{
+  id: "ibc08",
+  isBelpromo: true,
+  name: "Round Slate Coaster - 4 inch",
+  code: "IBC08",
+  slug: "round-slate-coaster-4-inch",
+  category: "Coasters",
+  material: "Slate",
+  size: '4" Diameter',
+  price: 2.51,
+  image: "assets/assets/images/products/coasters/IBC08/IBC08-Black.webp", // Lively default
+  description: "4 inch round slate coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibc09",
+  isBelpromo: true,
+  name: "Square Slate Coaster - 4 inch",
+  code: "IBC09",
+  slug: "square-slate-coaster-4-inch",
+  category: "Coasters",
+  material: "Slate",
+  size: '4"W X 4"H',
+  price: 2.51,
+  image: "assets/assets/images/products/coasters/IBC09/IBC09-Black.webp", 
+  description: "4 inch square slate coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibc03",
+  isBelpromo: true,
+  name: "Stainless Steel Round Coaster - 4 inch",
+  code: "IBC03",
+  slug: "stainless-steel-round-coaster-4-inch",
+  category: "Coasters",
+  material: "Stainless Steel",
+  size: '4” Diameter',
+  price: 2.41,
+  image: "assets/assets/images/products/coasters/IBC03/IBC03-Silver.webp",
+  description: "4 inch round stainless steel coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+{
+  id: "ibc10",
+  isBelpromo: true,
+  name: "Bamboo Coaster with Concealed Bottle Opener",
+  code: "IBC10",
+  slug: "bamboo-coaster-with-concealed-bottle-opener",
+  category: "Coasters",
+  material: "Bamboo and Metal",
+  size: '3.5" W x 3.5" H',
+  price: 1.71,
+  image: "assets/assets/images/products/coasters/IBC10/IBC10-Brown.webp", // Main product image, NO Promo
+  description: "3.5 inch square bamboo coaster with a concealed bottle opener, perfect for events, promotions, and home use.",
+  popular: false
+},
+//Bottle Openers Start Here//
+{
+  id: "ibbo06",
+  isBelpromo: true,
+  name: "Bottle Opener Metal Keychain",
+  code: "IBBO06",
+  slug: "bottle-opener-metal-keychain",
+  category: "Bottle Openers",
+  material: "Metal- Aluminum",
+  size: '3.25" W x .45" H',
+  price: 1.26,
+  image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Orange.webp", // Main product image, NO Promo
+  description: "3.25 inch metal aluminum bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo165",
+  isBelpromo: true,
+  name: "Reflection Metal Keychain with Bottle Opener",
+  code: "IBBO165",
+  slug: "reflection-metal-keychain-with-bottle-opener",
+  category: "Bottle Openers",
+  material: "Zinc Alloy",
+  size: '1” W x 3.5” H',
+  price: 2.18,
+  image: "assets/assets/images/products/bottle openers/IBBO165/IBBO165-Silver.webp", // Main product image, NO Promo
+  description: "Reflection metal keychain with bottle opener made from zinc alloy, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo148",
+  isBelpromo: true,
+  name: "Aluminum Bottle Opener Keychain",
+  code: "IBBO148",
+  slug: "aluminum-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Aluminum",
+  size: '2.75" W x 1" H',
+  price: 1.67,
+  image: "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Purple.webp", // Main product image, NO Promo
+  description: "2.75 inch aluminum bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo112",
+  isBelpromo: true,
+  name: "Bottle Opener & LED Keychain",
+  code: "IBBO112",
+  slug: "bottle-opener-led-keychain",
+  category: "Bottle Openers",
+  material: "Plastic",
+  size: '3" H x 2.85" W',
+  price: 1.26,
+  image: "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Red.webp", // Main product image, NO Promo
+  description: "Bottle opener and LED keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo147",
+  isBelpromo: true,
+  name: "Portable Bottle Opener Keychain",
+  code: "IBBO147",
+  slug: "portable-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Aluminum",
+  size: '3" W x 0.56" H',
+  price: 1.26,
+  image: "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Red.webp", // Main product image, NO Promo
+  description: "3 inch portable aluminum bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo4036",
+  isBelpromo: true,
+  name: "Stainless Steel Wine Bottle Opener",
+  code: "IBBO4036",
+  slug: "stainless-steel-wine-bottle-opener",
+  category: "Bottle Openers",
+  material: "Stainless Steel",
+  size: '4.38"W x 1.13"H x 0.50"D',
+  price: 3.86,
+  image: "assets/assets/images/products/bottle openers/IBBO4036/IBBO4036-Silver.webp", // Main product image, NO Promo
+  description: "Stainless steel wine bottle opener, perfect for events, promotions, and everyday use.",
+  popular: false
+},
+{
+  id: "ibbo4073",
+  isBelpromo: true,
+  name: "Stainless Steel Beer Bottle Opener",
+  code: "IBBO4073",
+  slug: "stainless-steel-beer-bottle-opener",
+  category: "Bottle Openers",
+  material: "Stainless Steel",
+  size: '7 1/8" W x 1 1/2" H',
+  price: 4.45,
+  image: "assets/assets/images/products/bottle openers/IBBO4073/IBBO4073-Silver.webp", // Main product image, NO Promo
+  description: "Stainless steel beer bottle opener, perfect for events, promotions, and everyday use.",
+  popular: false
+},
+{
+  id: "ibbo121",
+  isBelpromo: true,
+  name: "2-in-1 Bottle Opener Keychain",
+  code: "IBBO121",
+  slug: "2-in-1-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Metal",
+  size: '5" W x 1.5" H (including keyring)',
+  price: 3.18,
+  image: "assets/assets/images/products/bottle openers/IBBO121/IBBO121-Black.webp", // Main product image, NO Promo
+  description: "2-in-1 metal bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo54",
+  isBelpromo: true,
+  name: "Heart Shaped Bottle Opener Keychain",
+  code: "IBBO54",
+  slug: "heart-shaped-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Polish chrome metal",
+  size: '3.25" x 1.25"',
+  price: 2.97,
+  image: "assets/assets/images/products/bottle openers/IBBO54/IBBO54-Silver.webp", // Main product image, NO Promo
+  description: "3.25 inch heart shaped bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibbo12",
+  isBelpromo: true,
+  name: "Bottle Opener Keychain",
+  code: "IBBO12",
+  slug: "bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Polish chrome metal",
+  size: '3.25" x 1.15"',
+  price: 2.86,
+  image: "assets/assets/images/products/bottle openers/IBBO12/IBBO12-Silver.webp", // Main product image, NO Promo
+  description: "3.25 inch polish chrome metal bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false
+},
+{
+  id: "ibc06",
+  isBelpromo: true,
+  name: "Stainless Steel Square Coaster - 3.5 inch",
+  code: "IBC06",
+  slug: "stainless-steel-square-coaster-3-5-inch",
+  category: "Coasters",
+  material: "Stainless Steel",
+  size: '3.5” W x 3.5” H',
+  price: 2.41,
+  image: "assets/assets/images/products/coasters/IBC06/IBC06-Silver.webp", // Main product image, NO Promo
+  description: "3.5 inch square stainless steel coaster, perfect for events, promotions, and home use.",
+  popular: false
+},
+//Beer Mugs Starts Here//
+{
+  id: "ibgw16",
+  isBelpromo: true,
+  name: "Glass Pint Beer Stein - 16 oz",
+  code: "IBGW16",
+  slug: "glass-pint-beer-stein-16-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4.125" W x 5.875" H',
+  price: 5.08,
+  image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Blue.webp", // Main product image, NO Promo
+  description: "16 oz glass pint beer stein, perfect for events, promotions, and everyday use.",
+  popular: false
+},
+{
+  id: "ibgw25",
+  isBelpromo: true,
+  name: "Libbey Oktoberfest Beer Mug - 1 Liter",
+  code: "IBGW25",
+  slug: "libbey-oktoberfest-beer-mug-1-liter",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '7.9" H x 4.2" W x 4.1" B',
+  price: 11.66,
+  image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Blue.webp", // Main product image, NO Promo
+  description: "1 liter Libbey Oktoberfest glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw0314al",
+  isBelpromo: true,
+  name: "Dimpled Glass Beer Mug - 17.75 oz",
+  code: "IBGW0314AL",
+  slug: "dimpled-glass-beer-mug-17-75-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5.8" H x 3.3" D',
+  price: 5.18,
+  image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Green.webp", // Main product image, NO Promo
+  description: "17.75 oz dimpled glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5011",
+  isBelpromo: true,
+  name: "Libbey Rim Base Beer Mug - 15 oz",
+  code: "IBGW5011",
+  slug: "libbey-rim-base-beer-mug-15-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5 3/8" H x 3" Rim x 2 1/2" Base',
+  price: 4.44,
+  image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Blue.webp", // Main product image, NO Promo
+  description: "15 oz Libbey rim base glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5092",
+  isBelpromo: true,
+  name: "Libbey Tankard Starburst Beer Mug - 16 oz",
+  code: "IBGW5092",
+  slug: "libbey-tankard-starburst-beer-mug-16-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5.125" W x 6.25" H',
+  price: 4.75,
+  image: "assets/assets/images/products/beer glasses/IBGW5092/IBGW5092-Clear.webp", // Main product image, NO Promo
+  description: "16 oz Libbey Tankard Starburst glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5272",
+  isBelpromo: true,
+  name: "Libbey Tavern Glass Beer Mug - 25 oz",
+  code: "IBGW5272",
+  slug: "libbey-tavern-glass-beer-mug-25-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.5" W x 7" H',
+  price: 6.02,
+  image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Clear.webp", // Main product image, NO Promo
+  description: "25 oz Libbey Tavern glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5273",
+  isBelpromo: true,
+  name: "Libbey Groomsmen Glass Beer Mug - 12 oz",
+  code: "IBGW5273",
+  slug: "libbey-groomsmen-glass-beer-mug-12-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4.625" W x 5.5" H',
+  price: 4.74,
+  image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Blue.webp", // Main product image, NO Promo
+  description: "12 oz Libbey Groomsmen glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw53331",
+  isBelpromo: true,
+  name: "ARC Glass Beer Mug - 14 oz",
+  code: "IBGW53331",
+  slug: "arc-glass-beer-mug-14-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5" W x 5.5" H',
+  price: 5.86,
+  image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Blue.webp", // Main product image, NO Promo
+  description: "14 oz ARC glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibcm31",
+  isBelpromo: true,
+  name: "Ceramic Beer Stein - 24 oz",
+  code: "IBCM31",
+  slug: "ceramic-beer-stein-24-oz",
+  category: "Beer Mugs",
+  material: "Ceramic",
+  size: '3.5" W x 5.75" H x 4" B',
+  price: 6.15,
+  image: "assets/assets/images/products/ceramic mugs/IBCM31/IBCM31-Natural.webp",
+  description: "Heavy-duty 24 oz ceramic beer stein with a square handle for a secure grip, perfect for beer or large coffees.",
+  popular: false
+},
+{
+  id: "ibgw53404",
+  isBelpromo: true,
+  name: "ARC Glass Beer Mug - 25 oz",
+  code: "IBGW53404",
+  slug: "arc-glass-beer-mug-25-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5.5" W x 6.5" H',
+  price: 6.36,
+  image: "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Clear.webp", // Main product image, NO Promo
+  description: "25 oz ARC glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw97084",
+  isBelpromo: true,
+  name: "Libbey Mason Jar with Handle - 16 oz",
+  code: "IBGW97084",
+  slug: "libbey-mason-jar-with-handle-16-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4.1" W x 5.3" H',
+  price: 3.94,
+  image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Blue.webp", // Main product image, NO Promo
+  description: "16 oz Libbey Mason Jar with handle, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibcmbm94",
+  isBelpromo: true,
+  name: "Beige Ceramic Beer Mug - 24 oz",
+  code: "IBCMBM94",
+  slug: "beige-ceramic-beer-mug-24-oz",
+  category: "Beer Mugs",
+  material: "Ceramic",
+  size: '3.25" W x 5.25" H x 4" B',
+  price: 6.15,
+  image: "assets/assets/images/products/ceramic mugs/IBCM94/IBCM94-Beige.webp",
+  description: "Personalized 24 oz beige ceramic beer mug with a straight body and footed base, ideal for restaurants or Oktoberfest.",
+  popular: false
+},
+{
+  id: "ibtm30",
+  isBelpromo: true,
+  name: "Stainless Steel Beer Mug",
+  code: "IBTM30",
+  slug: "stainless-steel-beer-mug",
+  category: "Beer Mugs",
+  material: "Stainless Steel",
+  size: '5" H x 3" W x 3.75" D',
+  price: 9.89,
+  image: "assets/assets/images/products/travel mugs/IBTM30/IBTM30-Silver.webp",
+  description: "Stainless steel beer mug, perfect for keeping your favorite brew cold and refreshing.",
+  popular: false
+},
+{
+  id: "ibgw1000038",
+  isBelpromo: true,
+  name: "Libbey Soccer Chalice Beer Glass - 21 oz",
+  code: "IBGW1000038",
+  slug: "libbey-soccer-chalice-beer-glass-21-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4.25" W x 7.2" H x 4" B',
+  price: 3.24,
+  image: "assets/assets/images/products/beer glasses/IBGW1000038/IBGW1000038-Clear.webp", // Main product image, NO Promo
+  description: "21 oz Libbey Soccer Chalice glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5027",
+  isBelpromo: true,
+  name: "Libbey Maritime Glass Beer Mug - 15 oz",
+  code: "IBGW5027",
+  slug: "libbey-maritime-glass-beer-mug-15-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5" W x 5.125" H',
+  price: 5.39,
+  image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Blue.webp", // Main product image, NO Promo
+  description: "15 oz Libbey Maritime glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw38519",
+  isBelpromo: true,
+  name: "ARC Britannia Glass Beer Mug - 10 oz",
+  code: "IBGW38519",
+  slug: "arc-britannia-glass-beer-mug-10-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.00" W x 3.75" H x 2.31" B',
+  price: 3.13,
+  image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Blue.webp", // Main product image, NO Promo
+  description: "10 oz ARC Britannia glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw8670",
+  isBelpromo: true,
+  name: "ARC Ferdinand Glass Beer Mug - 18 oz",
+  code: "IBGW8670",
+  slug: "arc-ferdinand-glass-beer-mug-18-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '7 3/8" H x 3 1/8" Rim x 2 8/9" Base',
+  price: 5.46,
+  image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Blue.webp", // Main product image, NO Promo
+  description: "18 oz ARC Ferdinand glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw24",
+  isBelpromo: true,
+  name: "Libbey Oktoberfest Beer Mug - .5 Liter",
+  code: "IBGW24",
+  slug: "libbey-oktoberfest-beer-mug-half-liter",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '6.25"H x 3.25" W x 3.5" B',
+  price: 6.11,
+  image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Clear.webp", // Main product image, NO Promo
+  description: ".5 Liter Libbey Oktoberfest glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibtm289",
+  isBelpromo: true,
+  name: "Copper Coated Moscow Mule Mug - 16 oz",
+  code: "IBTM289",
+  slug: "copper-coated-moscow-mule-mug-16-oz",
+  category: "Beer Mugs",
+  material: "Copper Coated Stainless Steel",
+  size: '3.26" W x 3.7" H',
+  price: 11.27,
+  image: "assets/assets/images/products/travel mugs/IBTM289/IBTM289-Copper.webp",
+  description: "16 oz copper coated stainless steel mug with a stainless steel handle, inspired by the classic Moscow Mule.",
+  popular: false
+},
 
-
-
+{
+  id: "ibtm270",
+  isBelpromo: true,
+  name: "Stainless Steel Beer Cup - 16 oz",
+  code: "IBTM270",
+  slug: "stainless-steel-beer-cup-16-oz",
+  category: "Beer Mugs",
+  material: "201 Stainless Steel",
+  size: '4.75" H x 3.75" Rim x 2.75" Base',
+  price: 4.42,
+  image: "assets/assets/images/products/travel mugs/IBTM270/IBTM270-Silver.webp",
+  description: "16 oz stainless steel beer cup with a wide rim and powder-coated body, perfect for beverages on the go.",
+  popular: false
+},
+{
+  id: "ibgw363413",
+  isBelpromo: true,
+  name: "Clear Glass Beer Growler - 64 oz",
+  code: "IBGW363413",
+  slug: "clear-glass-beer-growler-64-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '11.5" H x 4.5" Base x 1.5" R',
+  price: 6.89,
+  image: "assets/assets/images/products/beer glasses/IBGW363413/IBGW363413-Clear.webp", // Main product image, NO Promo
+  description: "64 oz clear glass beer growler, perfect for craft beer lovers, events, and promotions.",
+  popular: false
+},
+{
+  id: "ibgw9800",
+  isBelpromo: true,
+  name: "Colored Mason Jar with Straw - 15 oz",
+  code: "IBGW9800",
+  slug: "colored-mason-jar-with-straw-15-oz",
+  category: "Beer Mugs",
+  material: "Glass/Tin/Plastic Straws",
+  size: '5.2" H x 2.6" Rim x 2.6" Base',
+  price: 2.13,
+  image: "assets/assets/images/products/beer glasses/IBGW9800/IBGW9800-Green.webp", // Main product image, NO Promo
+  description: "15 oz colored glass mason jar with straw, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw9709",
+  isBelpromo: true,
+  name: "Mason Jar Sampler Glass - 4.5 oz",
+  code: "IBGW9709",
+  slug: "mason-jar-sampler-glass-4-5-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.25" H x 1.5" Rim x 2" Base',
+  price: 2.02,
+  image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Blue.webp", // Main product image, NO Promo
+  description: "4.5 oz Mason Jar Sampler glass, perfect for tastings, events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw0625al",
+  isBelpromo: true,
+  name: "Brussels Glass Beer Tankard - 16.25 oz",
+  code: "IBGW0625AL",
+  slug: "brussels-glass-beer-tankard-16-25-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3"W X 5.75"H X 3.25"B',
+  price: 3.27,
+  image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Blue.webp", // Main product image, NO Promo
+  description: "16.25 oz Brussels glass beer tankard, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibtm291",
+  isBelpromo: true,
+  name: "Stainless Steel Double Wall Mug with Handle - 14 oz",
+  code: "IBTM291",
+  slug: "stainless-steel-double-wall-mug-with-handle-14-oz",
+  category: "Beer Mugs",
+  material: "Stainless Steel",
+  size: '3.1" W x 4.52" H',
+  price: 8.82,
+  image: "assets/assets/images/products/travel mugs/IBTM291/IBTM291-Silver.webp",
+  description: "14 oz double wall stainless steel mug with a comfortable handle, perfect for keeping your drinks hot or cold.",
+  popular: false
+},
+{
+  id: "ibgw0378fr",
+  isBelpromo: true,
+  name: "Frosted Pint Glass - 16 oz",
+  code: "IBGW0378FR",
+  slug: "frosted-pint-glass-16-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.375"W x 5.8125"H',
+  price: 2.17,
+  image: "assets/assets/images/products/beer glasses/IBGW0378FR/IBGW0378FR-Frosted.webp", // Main product image, NO Promo
+  description: "16 oz frosted glass pint glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5262",
+  isBelpromo: true,
+  name: "Super Taro Beer Mug - 33 oz",
+  code: "IBGW5262",
+  slug: "super-taro-beer-mug-33-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4" W x 7.87" H',
+  price: 6.38,
+  image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Blue.webp", // Main product image, NO Promo
+  description: "33 oz Super Taro glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibcmbm09",
+  isBelpromo: true,
+  name: "Ceramic Beer Mug - 18.5 oz",
+  code: "IBCMBM09",
+  slug: "ceramic-beer-mug-18-5-oz",
+  category: "Beer Mugs",
+  material: "Stoneware",
+  size: '5.75" H x 3" R x 3.95" B',
+  price: 14.39,
+  image: "assets/assets/images/products/ceramic mugs/IBCM09/IBCM09-Blue.webp",
+  description: "Custom printed 18.5 oz beige stoneware beer stein with cobalt blue accents, perfect for Oktoberfest or events.",
+  popular: false
+},
+{
+  id: "ibgw0621al",
+  isBelpromo: true,
+  name: "Brussels Glass Beer Tankard - 16.25 oz",
+  code: "IBGW0621AL",
+  slug: "brussels-glass-beer-tankard-16-25-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3"W X 5.75"H X 3.25"B',
+  price: 3.75,
+  image: "assets/assets/images/products/beer glasses/IBGW0621AL/IBGW0621AL-Pink.webp", // Main product image, NO Promo
+  description: "16.25 oz Brussels glass beer tankard, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw26",
+  isBelpromo: true,
+  name: "Munich Glass Beer Mug - 14 oz",
+  code: "IBGW26",
+  slug: "munich-glass-beer-mug-14-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5.25" H x 3.15" Rim x 2.25" Base',
+  price: 3.67,
+  image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Blue.webp", // Main product image, NO Promo
+  description: "14 oz Munich glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibcmbm20",
+  isBelpromo: true,
+  name: "Ceramic Tankard - 17 oz",
+  code: "IBCMBM20",
+  slug: "ceramic-tankard-17-oz",
+  category: "Beer Mugs",
+  material: "Ceramic",
+  size: '6.45" H x 2.75" R x 3.75" B',
+  price: 14.68,
+  image: "assets/assets/images/products/ceramic mugs/IBCM20/IBCM20-Blue.webp",
+  description: "Personalized 17 oz tankard beer mug made of natural coated stoneware with blue decorations on top, bottom, and handle.",
+  popular: false
+},
+{
+  id: "ibcmbm10",
+  isBelpromo: true,
+  name: "Ceramic Beer Stein - 18.5 oz",
+  code: "IBCMBM10",
+  slug: "ceramic-beer-stein-18-5-oz",
+  category: "Beer Mugs",
+  material: "Stoneware",
+  size: '5.75" H x 3" R x 3.95" B',
+  price: 14.39,
+  image: "assets/assets/images/products/ceramic mugs/IBCM10/IBCM10-Brown.webp",
+  description: "Custom printed 18.5 oz beige stoneware beer stein with brown accents, perfect for Oktoberfest or events.",
+  popular: false
+},
+{
+  id: "ibgw35",
+  isBelpromo: true,
+  name: "Munich Das Boot Beer Glass - 44 oz",
+  code: "IBGW35",
+  slug: "munich-das-boot-beer-glass-44-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '10” H x 4” W x 5.25” L',
+  price: 11.83,
+  image: "assets/assets/images/products/beer glasses/IBGW35/IBGW35-Clear.webp", // Main product image, NO Promo
+  description: "44 oz Munich Das Boot glass beer boot, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibcmbm97",
+  isBelpromo: true,
+  name: "Bremen Ceramic Pilsner Glass - 15 oz",
+  code: "IBCMBM97",
+  slug: "bremen-ceramic-pilsner-glass-15-oz",
+  category: "Beer Mugs",
+  material: "Stoneware",
+  size: '8.25" H x 2.75" W',
+  price: 9.75,
+  image: "assets/assets/images/products/ceramic mugs/IBCMBM97/IBCMBM97-Blue.webp",
+  description: "15 oz stoneware ceramic pilsner glass, perfect for a unique beer-drinking experience.",
+  popular: false
+},
+{
+  id: "ibcmbm977",
+  isBelpromo: true,
+  name: "Bremen Mini Ceramic Beer Mug Shooter - 2 oz",
+  code: "IBCMBM977",
+  slug: "bremen-mini-ceramic-beer-mug-shooter-2-oz",
+  category: "Beer Mugs",
+  material: "Stoneware",
+  size: '3" H x 2.5" W x 1.75" B',
+  price: 3.83,
+  image: "assets/assets/images/products/ceramic mugs/IBCM977/IBCM977-Natural.webp",
+  description: "Miniature 2 oz ceramic beer mug with handle, perfect for shots or beer samplers.",
+  popular: false
+},
+{
+  id: "ibgw38518",
+  isBelpromo: true,
+  name: "ARC Britannia Glass Beer Mug - 20 oz",
+  code: "IBGW38518",
+  slug: "arc-britannia-glass-beer-mug-20-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.75" W x 4.94" H x 2.69" B',
+  price: 3.61,
+  image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Blue.webp", // Main product image, NO Promo
+  description: "20 oz ARC Britannia glass beer mug, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw363411",
+  isBelpromo: true,
+  name: "Amber Glass Beer Growler - 64 oz",
+  code: "IBGW363411",
+  slug: "amber-glass-beer-growler-64-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '11.5" H x 4.5" Base x 1.5" R',
+  price: 6.89,
+  image: "assets/assets/images/products/beer glasses/IBGW363411/IBGW363411-Amber.webp", // Main product image, NO Promo
+  description: "64 oz amber glass beer growler, perfect for craft beer lovers, events, and promotions.",
+  popular: false
+},
+{
+  id: "ibtm320",
+  isBelpromo: true,
+  name: "Large Barrel Moscow Mule Mug - 17 oz",
+  code: "IBTM320",
+  slug: "large-barrel-moscow-mule-mug-17-oz",
+  category: "Beer Mugs",
+  material: "Stainless Steel",
+  size: '3.25" W x 5" H',
+  price: 10.36,
+  image: "assets/assets/images/products/travel mugs/IBTM320/IBTM320-Silver.webp",
+  description: "17 oz large barrel stainless steel mug with handle, double-wall construction, and a brushed finish.",
+  popular: false
+},
+//Wine Glasses Start Here//
+{
+  id: "ibgw5414al",
+  isBelpromo: true,
+  name: "Rioja White Wine Glass - 10 oz",
+  code: "IBGW5414AL",
+  slug: "rioja-white-wine-glass-10-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2"W X 7.75"H X 2.75"B',
+  price: 2.63,
+  image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Blue.webp", // Main product image, NO Promo
+  description: "10 oz Rioja white wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw8303",
+  isBelpromo: true,
+  name: "ARC Stemless Wine Glass - 15 oz",
+  code: "IBGW8303",
+  slug: "arc-stemless-wine-glass-15-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.5" R x 4.5" H',
+  price: 2.10,
+  image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Blue.webp", // Main product image, NO Promo
+  description: "15 oz ARC stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw207",
+  isBelpromo: true,
+  name: "Stemless Wine Glass - 9 oz",
+  code: "IBGW207",
+  slug: "stemless-wine-glass-9-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.15" W x 3.75" H',
+  price: 2.08,
+  image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Blue.webp", // Main product image, NO Promo
+  description: "9 oz stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5468ap",
+  isBelpromo: true,
+  name: "Brunello Color Hue Wine Goblet - 11 oz",
+  code: "IBGW5468AP",
+  slug: "brunello-color-hue-wine-goblet-11-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.45” W x 8.5” H x 3” B',
+  price: 1.93,
+  image: "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Black.webp", // Main product image, NO Promo
+  description: "11 oz Brunello color hue wine goblet, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw8832",
+  isBelpromo: true,
+  name: "Stemless Etched Wine Glass - 9 oz",
+  code: "IBGW8832",
+  slug: "stemless-etched-wine-glass-9-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.25” W x 4”H',
+  price: 2.11,
+  image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Purple.webp", // Main product image, NO Promo
+  description: "9 oz stemless etched wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw8304",
+  isBelpromo: true,
+  name: "ARC Stemless Wine Glass - 21 oz",
+  code: "IBGW8304",
+  slug: "arc-stemless-wine-glass-21-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '3" W x 5" H',
+  price: 2.36,
+  image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Pink.webp", // Main product image, colorful (Pink), NO Promo
+  description: "21 oz ARC stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw0760al",
+  isBelpromo: true,
+  name: "Silicia Stemless Wine Glass - 12 oz",
+  code: "IBGW0760AL",
+  slug: "silicia-stemless-wine-glass-12-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.4” W x 4.5” H',
+  price: 1.78,
+  image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Pink.webp", // Main product image, colorful (Pink), NO Promo
+  description: "12 oz Silicia stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw102",
+  isBelpromo: true,
+  name: "Plastic Champagne Flute - 6.7 oz",
+  code: "IBGW102",
+  slug: "plastic-champagne-flute-6-7-oz",
+  category: "Wine Glasses",
+  material: "PS Material",
+  size: '2.5"w x 7"h',
+  price: 3.13,
+  image: "assets/assets/images/products/wine glasses/IBGW102/IBGW102-Clear.webp", // Main product image, NO Promo
+  description: "6.7 oz durable plastic champagne flute made from versatile PS material. Hand wash only.",
+  popular: false
+},
+{
+  id: "ibgw8766",
+  isBelpromo: true,
+  name: "Libbey Wine Glass - 6.5 oz",
+  code: "IBGW8766",
+  slug: "libbey-wine-glass-6-5-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.5" W x 6.75" H',
+  price: 2.91,
+  image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Green.webp", // Main product image, colorful, NO Promo
+  description: "6.5 oz Libbey glass wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw104",
+  isBelpromo: true,
+  name: "Stemless Plastic Wine Glass - 10 oz",
+  code: "IBGW104",
+  slug: "stemless-plastic-wine-glass-10-oz",
+  category: "Wine Glasses",
+  material: "PS Material",
+  size: '2.5"w x 4"h',
+  price: 2.24,
+  image: "assets/assets/images/products/wine glasses/IBGW104/IBGW104-Clear.webp", // Main product image, NO Promo
+  description: "10 oz stemless plastic wine glass made from durable PS material, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw101",
+  isBelpromo: true,
+  name: "Plastic White Wine Glass - 10 oz",
+  code: "IBGW101",
+  slug: "plastic-white-wine-glass-10-oz",
+  category: "Wine Glasses",
+  material: "PS Material",
+  size: '3"w x 7"h',
+  price: 3.17,
+  image: "assets/assets/images/products/wine glasses/IBGW101/IBGW101-Clear.webp", // Main product image, NO Promo
+  description: "10 oz plastic white wine glass made from durable PS material, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw5477al",
+  isBelpromo: true,
+  name: "Bolonia Wine Glass - 12 oz",
+  code: "IBGW5477AL",
+  slug: "bolonia-wine-glass-12-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.5"W x 8.25"H x 3"B',
+  price: 2.09,
+  image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Green.webp", // Main product image, colorful Green, NO Promo
+  description: "12 oz Bolonia glass wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw106",
+  isBelpromo: true,
+  name: "Plastic Stemless Wine Glass - 16 oz",
+  code: "IBGW106",
+  slug: "plastic-stemless-wine-glass-16-oz",
+  category: "Wine Glasses",
+  material: "PET Material",
+  size: '2.75" W x 4.75" H',
+  price: 2.04,
+  image: "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Blue.webp", // Main product image, colorful Blue, NO Promo
+  description: "16 oz plastic stemless wine glass made from durable PET material, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgwc102",
+  isBelpromo: true,
+  name: "Lead Free Crystal Wine Glass - 13.25 oz",
+  code: "IBGWC102",
+  slug: "lead-free-crystal-wine-glass-13-25-oz",
+  category: "Wine Glasses",
+  material: "Lead Free Crystal Glass",
+  size: '8 13/16" H x 2 3/8" Rim x 3" Base',
+  price: 7.02,
+  image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Green.webp", // Main product image, colorful Green, NO Promo
+  description: "13.25 oz lead free crystal glass wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibgw2015",
+  isBelpromo: true,
+  name: "ARC Perfection Stemless Wine Glass - 5.5 oz",
+  code: "IBGW2015",
+  slug: "arc-perfection-stemless-wine-glass-5-5-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '3 1/4" H x 1 7/8" Rim x 1 1/2" Base',
+  price: 2.12,
+  image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Green.webp", // Main product image, colorful Green, NO Promo
+  description: "5.5 oz ARC Perfection stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false
+},
+{
+  id: "ibtm47i",
+  isBelpromo: true,
+  name: "Iridescent Stemless Wine Glass with Lid - 12 oz",
+  code: "IBTM47I",
+  slug: "iridescent-stemless-wine-glass-with-lid-12-oz",
+  category: "Wine Glasses",
+  material: "Stainless Steel, Plastic",
+  size: '3"W X 4.75"H X 2.25"B',
+  price: 3.20,
+  image: "assets/assets/images/products/travel mugs/IBTM47I/IBTM47I-Pink.webp",
+  description: "12 oz iridescent stemless wine glass with a clear plastic lid. Features a stainless steel exterior and plastic interior.",
+  popular: true
+},
 ];
 
 // ============================================================
@@ -5540,7 +7900,7 @@ function initLazyBackground() {
   const sortSelect = document.getElementById('sort-select');
 
   // ✅ PAGINATION SETTINGS
-  const PRODUCTS_PER_PAGE = 12;
+  const PRODUCTS_PER_PAGE = 16;
   let currentPage = 1;
   let totalPages = 1;
 
@@ -5986,89 +8346,174 @@ ${(isApparel || isBelpromo) ? `
   }
 
   // ✅ GENERATE FIXED POPULAR DATA ONCE
-  function generatePopularCache() {
-    const emojis = ['🔥', '⭐', '💫', '✨', '🌟', '🎯', '💎', '👑'];
-    const colors = ['#FF6B6B', '#FFD93D', '#6BCB77', '#4D96FF', '#FF6B8A', '#FFB347', '#A66CFF', '#FF8A5C'];
+ // ============================================================
+// SAFE POPULAR CACHE — originalPrice missing ho to bhi crash na ho
+// ============================================================
+function generatePopularCache() {
+  const emojis = ['🔥', '⭐', '💫', '✨', '🌟', '🎯', '💎', '👑'];
+  const colors = ['#FF6B6B', '#FFD93D', '#6BCB77', '#4D96FF', '#FF6B8A', '#FFB347', '#A66CFF', '#FF8A5C'];
 
-    const popularProducts = products.filter(p => p.popular === true);
+  // Sirf woh items jinka price maujood hai
+  const popularProducts = products.filter(p =>
+    p.popular === true && p.price != null
+  );
 
-    return popularProducts.map((product, index) => {
-      const randomBuyers = Math.floor(100 + Math.random() * 900);
-      const randomRating = (Math.random() * 150 + 30).toFixed(0);
-      const randomReviews = (Math.random() * 150 + 30).toFixed(0);
+  return popularProducts.map((product, index) => {
+    const randomBuyers = Math.floor(100 + Math.random() * 900);
+    const randomRating = (Math.random() * 150 + 30).toFixed(0);
+    const randomReviews = (Math.random() * 150 + 30).toFixed(0);
 
-      return {
-        ...product,
-        emoji: emojis[index % emojis.length],
-        color: colors[index % colors.length],
-        buyers: randomBuyers,
-        rating: randomRating,
-        reviews: randomReviews,
-        index: index + 1
-      };
-    });
+    return {
+      ...product,
+      emoji: emojis[index % emojis.length],
+      color: colors[index % colors.length],
+      buyers: randomBuyers,
+      rating: randomRating,
+      reviews: randomReviews,
+      index: index + 1
+    };
+  });
+}
+
+// ============================================================
+// ============================================================
+// POPULAR SLIDER — auto-move + arrows + dots
+// ============================================================
+// ============================================================
+// POPULAR MARQUEE — continuous, seamless, hover-pause
+// ============================================================
+function initPopularMarquee() {
+  const grid = document.getElementById('popular-grid');
+  if (!grid) return;
+
+  // Purana nav hatao (agar hai)
+  const oldNav = document.getElementById('popular-slider-nav');
+  if (oldNav) oldNav.remove();
+
+  // Purana interval clear
+  if (window.__popularSliderInterval) {
+    clearInterval(window.__popularSliderInterval);
+    window.__popularSliderInterval = null;
   }
 
-  function renderPopularProducts() {
-    const grid = document.getElementById('popular-grid');
-    if (!grid) return;
+  // Wrap grid in marquee container (agar pehle se nahi hai)
+  let wrap = grid.parentElement;
+  if (!wrap.classList.contains('popular-marquee-wrap')) {
+    wrap = document.createElement('div');
+    wrap.className = 'popular-marquee-wrap';
+    grid.parentNode.insertBefore(wrap, grid);
+    wrap.appendChild(grid);
+  }
 
-    if (!popularCache) {
-      popularCache = generatePopularCache();
-    }
+  // Original cards ki count
+  const originalCards = [...grid.children];
+  if (originalCards.length === 0) return;
 
-    grid.innerHTML = popularCache.map((product, index) => {
+  // Clone cards — seamless loop ke liye (original + clone = 2x)
+  // Sirf tab clone karo jab pehle se clone na hon
+  if (!grid.dataset.cloned) {
+    originalCards.forEach(card => {
+      const clone = card.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      clone.classList.add('marquee-clone');
+      // clone pe click disable (optional)
+      clone.style.pointerEvents = 'none';
+      grid.appendChild(clone);
+    });
+    grid.dataset.cloned = '1';
+  }
+
+  // Animation duration content ke hisaab se set karo
+  // (jitne zyada cards, utna slow — natural lagta hai)
+  const totalWidth = grid.scrollWidth / 2; // half = original set
+  const speed = 130; // px per second — adjust karo (40 slow, 80 fast)
+  const duration = Math.max(15, totalWidth / speed);
+  grid.style.animationDuration = duration + 's';
+}
+
+function renderPopularProducts() {
+  const grid = document.getElementById('popular-grid');
+  if (!grid) return;
+
+  if (!popularCache) {
+    popularCache = generatePopularCache();
+  }
+
+  // Koi popular item nahi to section khali rakho
+  if (!popularCache.length) {
+    grid.innerHTML = '';
+    return;
+  }
+
+  grid.innerHTML = popularCache.map((product, index) => {
+    // Safe price strings
+    const priceStr = product.price != null
+      ? `$${Number(product.price).toFixed(2)}`
+      : '';
+
+    const origPriceBlock = product.originalPrice != null
+      ? `
+          <span class="text-[12px] text-brand-textSecondary font-medium">Setup Was</span>
+          <span class="text-[15px] text-brand-textSecondary line-through opacity-50 font-medium">$${Number(product.originalPrice).toFixed(2)}</span>
+        `
+      : '';
+
+    // Safe particles (random values ek baar generate)
+    const particles = [...Array(6)].map((_, i) => {
+      const left = Math.random() * 100;
+      const delay = Math.random() * 4;
+      const duration = 3 + Math.random() * 4;
+      const size = 2 + Math.random() * 5;
+      const bg = [product.color, '#C81F45', '#FF6B8A', '#FFD700'][i % 4];
       return `
-            <div class="popular-card" style="animation-delay: ${index * 0.15}s" 
-                 onclick="window.location.href='product.html?id=${product.id}'">
-                <div class="popular-shine"></div>
-                <div class="popular-particles">
-                    ${[...Array(6)].map((_, i) => `
-                        <div class="particle" style="
-                            left: ${Math.random() * 100}%;
-                            animation-delay: ${Math.random() * 4}s;
-                            animation-duration: ${3 + Math.random() * 4}s;
-                            width: ${2 + Math.random() * 5}px;
-                            height: ${2 + Math.random() * 5}px;
-                            background: ${[product.color, '#C81F45', '#FF6B8A', '#FFD700'][i % 4]};
-                        "></div>
-                    `).join('')}
-                </div>
-                <span class="popular-tag">
-                    <i class="fa-solid fa-fire" style="color: #FF6B35; margin-right: 4px;"></i>
-                    Trending #${product.index}
-                </span>
-               
-                <img src="${product.image}" alt="${product.name}" class="popular-image">
-                <div class="popular-content">
-                    <h1 class="popular-code">${product.code}</h1>
-                    <h4 class="popular-name">${product.name}</h4>
-                    <div class="flex items-center gap-1 mt-1">
-                        <div class="flex text-amber-400 text-[9px]">
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <span class="text-[9px] text-brand-textSecondary">(${product.reviews})</span>
-                    </div>
-                    <div class="flex items-center gap-2 mt-2 flex-wrap">
-                        <span class="text-[12px] text-brand-textSecondary font-medium">Setup Was</span>
-                        <span class="text-[15px] text-brand-textSecondary line-through opacity-50 font-medium">$${product.originalPrice.toFixed(2)}</span>
-                        <span class="popular-price font-bold text-brand-crimson text-sm">$${product.price.toFixed(2)}</span>
-                        <span class="text-[8px] font-bold text-brand-crimson bg-red-50 px-1.5 py-0.5 rounded border border-brand-crimson/30">Now Net</span>
-                    </div>
-                </div>
-            </div>
-        `;
+        <div class="particle" style="
+            left: ${left}%;
+            animation-delay: ${delay}s;
+            animation-duration: ${duration}s;
+            width: ${size}px;
+            height: ${size}px;
+            background: ${bg};
+        "></div>
+      `;
     }).join('');
 
-    setTimeout(() => {
-      const section = document.getElementById('popular-section');
-      if (section) section.classList.add('visible');
-    }, 200);
-  }
+    return `
+      <div class="popular-card" style="animation-delay: ${index * 0.15}s"
+           onclick="window.location.href='product.html?id=${encodeURIComponent(product.id)}'">
+          <div class="popular-shine"></div>
+          <div class="popular-particles">${particles}</div>
+          
+          <img src="${product.image}" alt="${product.name}" class="popular-image">
+          <div class="popular-content">
+              <h1 class="popular-code">${product.code}</h1>
+              <h4 class="popular-name">${product.name}</h4>
+              <div class="flex items-center gap-1 mt-1">
+                  <div class="flex text-amber-400 text-[9px]">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                  </div>
+                  <span class="text-[9px] text-brand-textSecondary">(${product.reviews})</span>
+              </div>
+              <div class="flex items-center gap-2 mt-2 flex-wrap">
+                  ${origPriceBlock}
+                  <span class="popular-price font-bold text-brand-crimson text-sm">${priceStr}</span>
+                  <span class="text-[8px] font-bold text-brand-crimson bg-red-50 px-1.5 py-0.5 rounded border border-brand-crimson/30">Now Net</span>
+              </div>
+          </div>
+      </div>
+    `;
+  }).join('');
+
+  setTimeout(() => {
+  const section = document.getElementById('popular-section');
+  if (section) section.classList.add('visible');
+  // ↓ yeh line badlo
+  if (typeof initPopularMarquee === 'function') initPopularMarquee();
+}, 200);
+}
 
   function copySidebarContent() {
     const desktopSidebar = document.getElementById('sidebar');

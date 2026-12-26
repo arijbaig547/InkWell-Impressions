@@ -1,3 +1,4 @@
+
 /* ============================================================ */
 /* GLOBAL STYLES - Shared across all pages                       */
 /* ============================================================ */
@@ -444,7 +445,6 @@ h3 {
     animation: navbarCtaFloat 3s ease-in-out infinite;
 }
 
-
 /* ============================================================ */
 /* MOVING LIGHT SHINE                                            */
 /* ============================================================ */
@@ -452,10 +452,8 @@ h3 {
 .login-cta::before {
     content: "";
     position: absolute;
-
     top: -80%;
     left: -45%;
-
     width: 35%;
     height: 260%;
 
@@ -467,38 +465,26 @@ h3 {
     );
 
     transform: rotate(25deg) translateX(-180%);
-
     z-index: -1;
-
     animation: navbarCtaShine 3.8s ease-in-out infinite;
-
     pointer-events: none;
 }
 
-
 /* ============================================================ */
-/* OUTER GLOW                                                     */
+/* OUTER GLOW                                                    */
 /* ============================================================ */
 
 .login-cta::after {
     content: "";
-
     position: absolute;
     inset: -4px;
-
     border-radius: inherit;
-
     border: 1px solid rgba(214, 40, 40, 0.45);
-
     opacity: 0;
-
     z-index: -2;
-
     animation: navbarCtaPulse 2.8s ease-out infinite;
-
     pointer-events: none;
 }
-
 
 /* ============================================================ */
 /* HOVER                                                         */
@@ -506,7 +492,6 @@ h3 {
 
 .login-cta:hover {
     transform: translateY(-3px) scale(1.06) !important;
-
     border-color: rgba(255,255,255,0.7) !important;
 
     box-shadow:
@@ -518,9 +503,8 @@ h3 {
     animation-play-state: paused;
 }
 
-
 /* ============================================================ */
-/* CLICK                                                          */
+/* CLICK                                                         */
 /* ============================================================ */
 
 .login-cta:active {
@@ -531,15 +515,12 @@ h3 {
         inset 0 2px 5px rgba(0,0,0,0.18);
 }
 
-
 /* ============================================================ */
 /* FLOATING ATTENTION ANIMATION                                  */
 /* ============================================================ */
 
 @keyframes navbarCtaFloat {
-
-    0%,
-    100% {
+    0%, 100% {
         transform: translateY(0);
     }
 
@@ -548,30 +529,25 @@ h3 {
     }
 }
 
-
 /* ============================================================ */
 /* LIGHT SWEEP                                                   */
 /* ============================================================ */
 
 @keyframes navbarCtaShine {
-
     0% {
         transform: rotate(25deg) translateX(-180%);
     }
 
-    45%,
-    100% {
+    45%, 100% {
         transform: rotate(25deg) translateX(500%);
     }
 }
-
 
 /* ============================================================ */
 /* EXPANDING RED RING                                            */
 /* ============================================================ */
 
 @keyframes navbarCtaPulse {
-
     0% {
         opacity: 0;
         transform: scale(0.95);
@@ -592,31 +568,136 @@ h3 {
     }
 }
 
-
 /* ============================================================ */
 /* MOBILE                                                        */
 /* ============================================================ */
 
 @media (max-width: 640px) {
-
     .login-cta {
         padding: 9px 16px !important;
         min-height: 39px;
-
         font-size: 0.72rem;
     }
 }
-
 
 /* ============================================================ */
 /* REDUCED MOTION                                                */
 /* ============================================================ */
 
 @media (prefers-reduced-motion: reduce) {
-
     .login-cta,
     .login-cta::before,
     .login-cta::after {
         animation: none !important;
     }
+}
+
+/* ============================================================ */
+/* BRAND TAGLINE                                                 */
+/* ============================================================ */
+
+.brand-tagline {
+    display: block;
+    width: 100%;
+    margin-top: -33px;
+    padding: 5px;
+
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 12px;
+    font-weight: 800 !important;
+    letter-spacing: 0.11em;
+    line-height: 1.5;
+
+    text-align: center;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    background-image: linear-gradient(
+        105deg,
+        #D6A64F 0%,
+        #E5B86B 25%,
+        #FFECC2 38%,
+        #FFFFFF 48%,
+        #FFF8E8 53%,
+        #FFECC2 63%,
+        #E5B86B 75%,
+        #D6A64F 100%
+    ) !important;
+
+    background-size: 250% 100% !important;
+
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+
+    animation: taglineShine 2.5s ease-in-out infinite !important;
+
+    filter: drop-shadow(0 0 1px rgba(229, 184, 107, 0.7));
+}
+
+@keyframes taglineShine {
+    0% {
+        background-position: 120% center;
+    }
+
+    100% {
+        background-position: -120% center;
+    }
+}
+
+
+/* ============================================================ */
+/* NAVBAR FONT FIX - PLUS JAKARTA SANS                           */
+/* ============================================================ */
+
+/* Navbar text */
+nav.navbar-font,
+nav.navbar-font a,
+nav.navbar-font span,
+nav.navbar-font button,
+nav.navbar-font input,
+#mobileMenu.navbar-font,
+#mobileMenu.navbar-font a,
+#mobileMenu.navbar-font span {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+/* Font Awesome icons - preserve original icon fonts */
+nav.navbar-font i.fa-solid,
+nav.navbar-font i.fa-regular,
+nav.navbar-font i.fa-brands,
+#mobileMenu.navbar-font i.fa-solid,
+#mobileMenu.navbar-font i.fa-regular,
+#mobileMenu.navbar-font i.fa-brands {
+    font-family: "Font Awesome 6 Free" !important;
+}
+
+nav.navbar-font i.fa-solid,
+#mobileMenu.navbar-font i.fa-solid {
+    font-weight: 900 !important;
+}
+
+nav.navbar-font i.fa-regular,
+#mobileMenu.navbar-font i.fa-regular {
+    font-weight: 400 !important;
+}
+
+nav.navbar-font i.fa-brands,
+#mobileMenu.navbar-font i.fa-brands {
+    font-family: "Font Awesome 6 Brands" !important;
+    font-weight: 400 !important;
+}
+/* Navbar link colors */
+nav.navbar-font ul li a {
+    color: #1C2541 !important;
+}
+
+/* Active page */
+nav.navbar-font ul li a.text-brand-red {
+    color: #D62828 !important;
+}
+
+/* Hover */
+nav.navbar-font ul li a:hover {
+    color: #D62828 !important;
 }

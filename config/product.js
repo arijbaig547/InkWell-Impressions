@@ -11741,10 +11741,9 @@ const products = [{
         { name: "Sports Grey", hex: "#B0B0B0", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-sports-grey-01.webp" },
         { name: "Dust", hex: "#E8DCC4", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-dust-01.webp" },
         { name: "Red", hex: "#D42B2B", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-red-01.webp" },
-        { name: "Royal Blue", hex: "#1E3FBF", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-royal-blue-01.webp" },
+        { name: "Royal Blue", hex: "#1E3FBF", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-royal-01.webp" },
         { name: "Navy", hex: "#1B2A4A", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-navy-01.webp" },
-        { name: "Moss Green", hex: "#5A6242", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-moss-green-01.webp" },
-        { name: "Maroon", hex: "#5A1A2B", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-maroon-01.webp" }
+        { name: "Moss Green", hex: "#5A6242", image: "assets/assets/images/products/sweatshirts/IA2013/IA2013-irish-green-01.webp" },
     ],
 
     images: [
@@ -11754,9 +11753,9 @@ const products = [{
         "assets/assets/images/products/sweatshirts/IA2013/IA2013-sports-grey-01.webp",
         "assets/assets/images/products/sweatshirts/IA2013/IA2013-dust-01.webp",
         "assets/assets/images/products/sweatshirts/IA2013/IA2013-red-01.webp",
-        "assets/assets/images/products/sweatshirts/IA2013/IA2013-royal-blue-01.webp",
+        "assets/assets/images/products/sweatshirts/IA2013/IA2013-royal-01.webp",
         "assets/assets/images/products/sweatshirts/IA2013/IA2013-navy-01.webp",
-        "assets/assets/images/products/sweatshirts/IA2013/IA2013-moss-green-01.webp",
+        "assets/assets/images/products/sweatshirts/IA2013/IA2013-irish-green-01.webp",
         "assets/assets/images/products/sweatshirts/IA2013/IA2013-maroon-01.webp"
     ],
 
@@ -15539,7 +15538,7 @@ const products = [{
     imprint: '4"W x 2"H',
     price: 2.31,
     originalPrice: 50.00,
-    image: "assets/assets/images/products/polyester-bags/IS290/IS290-purple.webp",
+    image: "assets/assets/images/products/polyester-bags/IS290/IS290-Purple.webp",
     description: "Compact, colorful, and ready to chill — this 210D polyester cooler holds up to 6 cans inside a thermal food-safe foil lining that keeps drinks and snacks cold. A zippered main closure and front pocket keep your essentials secure, while 24-inch black web handles make it easy to grab and go. Great for lunches, picnics, beach days, and event giveaways.",
 
     popular: false,
@@ -28012,7 +28011,7 @@ pricing: {
 
     colors: [
         { name: "Cobalt Blue", hex: "#0047AB", image: "assets/assets/images/products/ceramic mugs/IBCM1034/IBCM1034-Cobalt Blue.webp" },
-        { name: "Black", hex: "#00000", image: "assets/assets/images/products/ceramic mugs/IBCM1034/IBCM1034-Black.webp" },
+        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/ceramic mugs/IBCM1034/IBCM1034-Black.webp" },
         { name: "Grey", hex: "#808080", image: "assets/assets/images/products/ceramic mugs/IBCM1034/IBCM1034-Grey.webp" },
         { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/ceramic mugs/IBCM1034/IBCM1034-White.webp" }
     ],
@@ -28094,6 +28093,453 @@ pricing: {
         sampleProof: "Contact for pricing",
         artworkCharges: "$75.00 (V) / Hour"
     }
+},
+{
+  id: "ibccp002",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Neoprene Water Bottle Drawstring Insulator",
+  code: "IBCCP002",
+  slug: "neoprene-water-bottle-drawstring-insulator",
+  category: "Can Coolers",
+  material: "3mm Neoprene",
+  size: 'Fits 12 oz. Longneck Bottles',
+  imprint: '3”W x 3”H',
+  hideGusset: true,
+  price: 1.65,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCP002/IBCCP002-Neon Orange.webp",
+  description: "3mm neoprene water bottle drawstring insulator, fits 12 oz longneck bottles, perfect for events and promotions.",
+  popular: false,
+
+  colors: [
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCP002/IBCCP002-Neon Orange.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCP002/IBCCP002-Neon Orange.webp"
+  ],
+
+  specs: {
+    weight: "3mm Neoprene",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCP002",
+    material: "3mm Neoprene",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "5.9 lbs",
+        boxDims: '71.5" L x 37.5" W x 34.5" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.44", "$6.49", "$5.05", "$3.78", "$3.68", "$3.59", "$3.54", "$3.46"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$4.01", "$3.09", "$2.40", "$1.80", "$1.75", "$1.71", "$1.69", "$1.65"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccpuf",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Budget Collapsible Can Cooler",
+  code: "IBCCPUF",
+  slug: "full-color-budget-collapsible-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Holds most 12-16 oz. Cans, Longnecks, and Water Bottles',
+  imprint: '2.75”W x 3”H',
+  hideGusset: true,
+  price: 2.51,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Yellow.webp", // Colorful default
+  description: "Full color budget collapsible polyurethane foam can cooler, fits most 12-16 oz cans, longnecks, and water bottles.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle (folder me jo images hain wo default me)
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Yellow.webp" },
+    { name: "Fuchsia", hex: "#FF00FF", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Fuchsia.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Neon Pink.webp" },
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Neon Orange.webp" },
+    { name: "Texas Orange", hex: "#FF4500", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Texas Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Red.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Lime Green.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Kelly Green.webp" },
+    { name: "Forest Green", hex: "#228B22", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Forest Green.webp" },
+    { name: "Turquoise", hex: "#40E0D0", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Turquoise.webp" },
+    { name: "Neon Blue", hex: "#00BFFF", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Neon Blue.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Royal Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Navy Blue.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Purple.webp" },
+    { name: "Burgundy", hex: "#800020", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Burgundy.webp" },
+    // Neutral/Dark baad me
+    { name: "Khaki", hex: "#C3B091", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Khaki.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Grey.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Yellow.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Fuchsia.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Neon Pink.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Neon Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Texas Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Lime Green.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Kelly Green.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Forest Green.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Turquoise.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Neon Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Royal Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Navy Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Purple.webp",
+   
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Khaki.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Grey.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-Black.webp",
+    "assets/assets/images/products/can coolers/IBCCPUF/IBCCPUF-White.webp"
+  ],
+
+  specs: {
+    weight: "Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCPUF",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '14.96" L x 11.02" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$4.00", "$3.49", "$3.10", "$2.75", "$2.68", "$2.61", "$2.58", "$2.51"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibcclim01",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Collapsible Slim Can Cooler",
+  code: "IBCCLIM01",
+  slug: "collapsible-slim-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: '3.54"W x 4.84"H',
+  imprint: '2.50" W x 3.50" H',
+  hideGusset: true,
+  price: 0.94,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Lime Green.webp", // Colorful default
+  description: "Collapsible slim can cooler made from polyurethane foam, perfect for slim cans, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Lime Green.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Kelly Green.webp" },
+    { name: "Neon Blue", hex: "#00BFFF", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Neon Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Red.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Royal Blue.webp" },
+    // Camo/Neutral/Dark baad me
+    { name: "Camo", hex: "#6B8E23", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Camo.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Grey.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Navy Blue.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Lime Green.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Kelly Green.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Neon Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Royal Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Camo.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Grey.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Navy Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Black.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-White.webp",
+    "assets/assets/images/products/can coolers/IBCCLIM01/IBCCLIM01-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCLIM01",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "5 lbs",
+        boxDims: 'N/A'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.91", "$2.30", "$1.79", "$1.09", "$1.06", "$1.04", "$1.02", "$1.00"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.77", "$2.19", "$1.70", "$1.03", "$1.01", "$0.98", "$0.97", "$0.94"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccp004",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Neoprene Zippered Beer Bottle Coolie",
+  code: "IBCCP004",
+  slug: "neoprene-zippered-beer-bottle-coolie",
+  category: "Can Coolers",
+  material: "Neoprene | Rubber bottom",
+  size: '7.5" H',
+  imprint: '2.00" W x 2.50" H',
+  hideGusset: true,
+  price: 1.11,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Neon Orange.webp", // Colorful default
+  description: "Neoprene zippered beer bottle coolie with rubber bottom, perfect for keeping bottles cold at events and promotions.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Neon Orange.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Neon Pink.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Lime Green.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Purple.webp" },
+    { name: "Camo3", hex: "#6B8E23", image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Camo3.webp" },
+    { name: "Camo4", hex: "#8B7355", image: "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Camo4.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Neon Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Neon Pink.webp",
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Lime Green.webp",
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Purple.webp",
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Camo3.webp",
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Camo4.webp",
+    "assets/assets/images/products/can coolers/IBCCP004/IBCCP004-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Neoprene | Rubber bottom",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCP004",
+    material: "Neoprene | Rubber bottom",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "8 lbs",
+        boxDims: '22" x 16" x 9"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.36", "$7.21", "$5.65", "$2.56", "$2.49", "$2.43", "$2.40", "$2.34"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$4.45", "$3.43", "$2.68", "$1.21", "$1.18", "$1.15", "$1.14", "$1.11"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibcczpu",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Economy Collapsible Can Cooler",
+  code: "IBCCZPU",
+  slug: "full-color-economy-collapsible-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Fits 12oz Cans',
+  imprint: '2.75”W x 3”H',
+  hideGusset: true,
+  price: 1.59,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCZPU/IBCCZPU-Promo1.webp", // Colorful/lively default
+  description: "Full color economy collapsible polyurethane foam can cooler, fits 12oz cans, perfect for promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/can coolers/IBCCZPU/IBCCZPU-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCZPU/IBCCZPU-Promo1.webp",
+    "assets/assets/images/products/can coolers/IBCCZPU/IBCCZPU-White.webp"
+  ],
+
+  specs: {
+    weight: "Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCZPU",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "3.9 lbs",
+        boxDims: 'N/A'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$5.01", "$4.39", "$3.88", "$1.74", "$1.69", "$1.65", "$1.63", "$1.59"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
 },
 {
     id: "ibcm1033",
@@ -37410,6 +37856,95 @@ pricing: {
   }
 },
 {
+  id: "ibsb150",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Solid Clear Orbit Acrylic Tumbler - 24 oz",
+  code: "IBSB150",
+  slug: "double-wall-solid-clear-orbit-acrylic-tumbler-24-oz",
+  category: "Travel Mugs",
+  material: "AS Double Wall Acrylic",
+  size: '8.25" H x 3.85" W',
+  imprint: '3.00" W x 2.25" H',
+  hideGusset: true,
+  price: 5.95,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp",
+  description: "24 oz double wall solid clear orbit acrylic tumbler, perfect for keeping your drinks cold and refreshing.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Red.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Black.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Blue.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Promo1.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Promo2.webp",
+    "assets/assets/images/products/travel mugs/IBTM150/IBTM150-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBTM150",
+    material: "AS Double Wall Acrylic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "15.5 lbs",
+        boxDims: '21.06" L x 21.06" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.70", "$12.12", "$9.45", "$6.85", "$6.67", "$6.51", "$6.42", "$6.27"] },
+        { label: "2 Color Imprint", prices: ["$16.31", "$12.73", "$10.05", "$7.57", "$7.38", "$7.19", "$7.10", "$6.93"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.49", "$13.91", "$11.20", "$8.95", "$8.72", "$8.50", "$8.39", "$8.19"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$14.91", "$11.52", "$8.98", "$6.50", "$6.34", "$6.17", "$6.10", "$5.95"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
   id: "ibtm150",
   isBelpromo: true,
   templatesAvailable: false,
@@ -37915,7 +38450,7 @@ pricing: {
     },
     blank: {
       label: "BLANK PRICING (USD)",
-      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
         { label: "Blank", prices: ["$14.02", "$12.79", "$12.18", "$10.85", "$10.57", "$10.30", "$9.25", "$9.04"] }
       ],
@@ -38506,7 +39041,7 @@ pricing: {
         { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Kelly Green.webp" },
         { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Navy Blue.webp" },
         { name: "Neon Green", hex: "#39FF14", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Neon Green.webp" },
-        { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-NEON PINK.webp" },
+        { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Neon Pink.webp" },
         { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Orange.webp" },
         { name: "Purple", hex: "#800080", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Purple.webp" },
         { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Red.webp" },
@@ -38524,7 +39059,7 @@ pricing: {
         "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Kelly Green.webp",
         "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Navy Blue.webp",
         "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Neon Green.webp",
-        "assets/assets/images/products/sports bottles/IBSB20/IBSB20-NEON PINK.webp",
+        "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Neon Pink.webp",
         "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Orange.webp",
         "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Purple.webp",
         "assets/assets/images/products/sports bottles/IBSB20/IBSB20-Red.webp",
@@ -38955,91 +39490,7 @@ pricing: {
         secondSideImprint: "$1.00 (G) for Any Amount of Colors"
     }
 },
-{
-    id: "ibsb117",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Bullet Sports Water Bottle - 26 oz",
-    code: "IBSB117",
-    featureImage: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Featured.webp",
-    slug: "bullet-sports-water-bottle-26-oz",
-    category: "Sports Bottles",
-    material: "Stainless Steel",
-    size: '2.75" W x 10.25" H',
-    imprint: '2" W x 3.5" H',
-    hideGusset: true,
-    price: 11.29,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp",
-    description: "26 oz single-wall stainless steel water bottle with silicone ring and carabiner. Features a twist cap for a water-tight seal. BPA free.",
-    popular: false,
 
-    colors: [
-        { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp",
-        "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Promo2.webp"
-    ],
-
-    specs: {
-        weight: "26 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB117",
-        material: "Stainless Steel",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "25 pcs",
-                boxWeight: "12.8 lbs",
-                boxDims: '15.35" L x 15.35" W x 11.02" H'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$16.27", "$16.59", "$15.05", "$14.30", "$13.85", "$11.88"] },
-                { label: "2 Color Imprint", prices: ["$16.93", "$17.43", "$15.86", "$15.10", "$14.63", "$12.65"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$18.19", "$19.04", "$17.42", "$16.63", "$16.12", "$14.12"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$15.46", "$15.76", "$14.30", "$13.58", "$13.16", "$11.29"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
 {
     id: "ibsbrsb35",
     isBelpromo: true,
@@ -39134,91 +39585,7 @@ pricing: {
         secondSideImprint: "$1.00 (G) for Any Amount of Colors"
     }
 },
-{
-    id: "ibsb351",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Yutan Wide Mouth Plastic Water Bottle - 40 oz",
-    code: "IBSB351",
-    slug: "yutan-wide-mouth-plastic-water-bottle-40-oz",
-    category: "Sports Bottles",
-    material: "PCTG Plastic",
-    size: '3" W x 9.25" H x 3.5" B',
-    imprint: '3" W x 3" H',
-    hideGusset: true,
-    price: 10.09,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Black.webp",
-    description: "40 oz plastic water bottle with a wide mouth opening, leak-proof screw-on cap, and a carrying handle.",
-    popular: false,
 
-    colors: [
-        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Black.webp" },
-        { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-White.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Black.webp",
-        "assets/assets/images/products/sports bottles/IBSB351/IBSB351-White.webp",
-        "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Promo1.webp"
-    ],
-
-    specs: {
-        weight: "40 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB351",
-        material: "PCTG Plastic",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "20 pcs",
-                boxWeight: "12.3 lbs",
-                boxDims: '18.78" x 14.96" x 12.6"'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$13.81", "$14.13", "$12.49", "$11.64", "$11.04", "$10.61"] },
-                { label: "2 Color Imprint", prices: ["$14.47", "$14.97", "$13.30", "$12.44", "$11.82", "$11.38"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$15.73", "$16.58", "$14.85", "$13.97", "$13.31", "$12.85"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$13.11", "$13.43", "$11.87", "$11.05", "$10.49", "$10.09"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
 {
     id: "ibsb1663",
     isBelpromo: true,
@@ -39325,305 +39692,9 @@ pricing: {
         secondSideImprint: "$1.00 (G) for Any Amount of Colors"
     }
 },
-{
-    id: "ibsb271",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Posh Stainless Steel Water Bottle - 20 oz",
-    code: "IBSB271",
-    featureImage: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Featured.webp",
-    slug: "posh-stainless-steel-water-bottle-20-oz",
-    category: "Sports Bottles",
-    material: "Stainless Steel",
-    size: '2.75”W x 10”H',
-    imprint: '2.75"w x 3.00"h',
-    hideGusset: true,
-    price: 17.24,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp",
-    description: "20 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap and matte color finish.",
-    popular: false,
 
-    colors: [
-        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Black.webp" },
-        { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Charcoal.webp" },
-        { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Blue.webp" },
-        { name: "Light Pink", hex: "#FFB6C1", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp" },
-        { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Navy Blue.webp" },
-        { name: "Saige", hex: "#8A9A5B", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Saige.webp" },
-        { name: "Slate", hex: "#6A5ACD", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Slate.webp" },
-        { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-White.webp" }
-    ],
 
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Black.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Charcoal.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Navy Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Saige.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Slate.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-White.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Promo2.webp"
-    ],
 
-    specs: {
-        weight: "20 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB271",
-        material: "Stainless Steel",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "25 pcs",
-                boxWeight: "16.53 lbs",
-                boxDims: '15.35" L x 15.35" W x 11.42" H'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$16.48", "$20.54", "$19.26", "$18.94", "$18.47", "$18.15"] },
-                { label: "2 Color Imprint", prices: ["$17.14", "$21.38", "$20.07", "$19.74", "$19.25", "$18.92"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$18.40", "$22.99", "$21.63", "$21.27", "$20.75", "$20.39"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$15.65", "$19.52", "$18.31", "$18.00", "$17.55", "$17.24"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
-{
-    id: "ibsb28",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Push Cap Plastic Water Bottle - 28 oz",
-    code: "IBSB28",
-    featureImage: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Featured.webp",
-    slug: "push-cap-plastic-water-bottle-28-oz",
-    category: "Sports Bottles",
-    material: "Plastic",
-    size: '9.8" H x 2.8" W x 2.25"Brim',
-    imprint: '3.00”W x 3.00”H',
-    hideGusset: true,
-    price: 1.93,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp",
-    description: "28 oz high-density polyethylene water bottle with a ridged cap and easy-flow colored drinking push cap.",
-    popular: false,
-
-    colors: [
-        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Black.webp" },
-        { name: "Frosted", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Frosted.webp" },
-        { name: "Granite", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Granite.webp" },
-        { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Light Blue.webp" },
-        { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Navy Blue.webp" },
-        { name: "Neon Green", hex: "#39FF14", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp" },
-        { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Pink.webp" },
-        { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Orange.webp" },
-        { name: "Purple", hex: "#800080", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Purple.webp" },
-        { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Red.webp" },
-        { name: "Reflex Blue", hex: "#4169E1", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Reflex Blue.webp" },
-        { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Silver.webp" },
-        { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-White.webp" },
-        { name: "Yellow", hex: "#FFD700", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Yellow.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Black.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Frosted.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Granite.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Light Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Navy Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Pink.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Orange.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Purple.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Red.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Reflex Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Silver.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-White.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Yellow.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Promo2.webp"
-    ],
-
-    specs: {
-        weight: "28 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB28",
-        material: "Plastic",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "100 pcs",
-                boxWeight: "14 lbs",
-                boxDims: '24" x 18" x 20"'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$4.63", "$4.26", "$2.77", "$2.62", "$2.44", "$2.04"] },
-                { label: "2 Color Imprint", prices: ["$5.29", "$5.10", "$3.58", "$3.42", "$3.22", "$2.80"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$6.56", "$6.71", "$5.13", "$4.95", "$4.72", "$4.28"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$4.40", "$4.05", "$2.63", "$2.49", "$2.33", "$1.93"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
-{
-    id: "ibsg257",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Sheridan Recycled Plastic Bottle - 26 oz",
-    code: "IBSG257",
-    slug: "sheridan-recycled-plastic-bottle-26-oz",
-    category: "Sports Bottles",
-    material: "Recycled PET",
-    size: '2.25" W x 8.15" H x 3" B',
-    imprint: '3" W x 3" H',
-    hideGusset: true,
-    price: 4.80,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Red.webp",
-    description: "26 oz sports water bottle made from 100% recycled PET material. Features a wide mouth, flap opener lid, and carrying handle.",
-    popular: false,
-
-    colors: [
-        { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Blue.webp" },
-        { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Clear.webp" },
-        { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Red.webp" },
-        { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Smoke.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Red.webp",
-        "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Clear.webp",
-        "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Smoke.webp",
-        "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSG257/IBSG257-Promo2.webp"
-    ],
-
-    specs: {
-        weight: "26 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSG257",
-        material: "Recycled PET",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "100 pcs",
-                boxWeight: "15.2 lbs",
-                boxDims: '25.3" x 19.3" x 20.6"'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$6.55", "$7.83", "$7.36", "$6.85", "$6.31", "$5.06"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$8.47", "$10.28", "$9.72", "$9.18", "$8.58", "$7.30"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$6.22", "$7.43", "$6.99", "$6.50", "$5.99", "$4.80"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
 {
     id: "ibsb329",
     isBelpromo: true,
@@ -39732,265 +39803,7 @@ pricing: {
         secondSideImprint: "$1.00 (G) for Any Amount of Colors"
     }
 },
-{
-    id: "ibsg119",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Plastic Water Bottle - 24 oz",
-    code: "IBSG119",
-    slug: "plastic-water-bottle-24-oz",
-    category: "Sports Bottles",
-    material: "Plastic PETG",
-    size: '9" H x 2.5" Diameter',
-    imprint: '2.50" W x 4.00" H',
-    hideGusset: true,
-    price: 3.98,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Green.webp",
-    description: "24 oz slim translucent plastic water bottle with a screw-on lid, flip-top mechanism, and inside straw. BPA free.",
-    popular: false,
 
-    colors: [
-        { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Blue.webp" },
-        { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Charcoal.webp" },
-        { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Clear.webp" },
-        { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Green.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Green.webp",
-        "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Charcoal.webp",
-        "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Clear.webp",
-        "assets/assets/images/products/sports bottles/IBSG119/IBSG119-Promo1.webp"
-    ],
-
-    specs: {
-        weight: "24 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSG119",
-        material: "Plastic PETG",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "25 pcs",
-                boxWeight: "8.7 lbs",
-                boxDims: '14.96" L x 14.96" W x 10.63" H'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$8.47", "$8.96", "$8.22", "$7.53", "$6.41", "$4.43"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$10.40", "$11.41", "$10.58", "$9.86", "$8.68", "$6.67"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$7.62", "$8.06", "$7.40", "$6.77", "$5.77", "$3.98"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
-{
-    id: "ibsrpm016",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Summit Black Bottle - 32 oz",
-    code: "IBSRPM016",
-    slug: "summit-black-bottle-32-oz",
-    category: "Sports Bottles",
-    material: "304 Stainless Steel",
-    size: '7.48"w x 3.54"h',
-    imprint: '10.3"w x 2.8"h',
-    hideGusset: true,
-    price: 21.36,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSRPM016/IBSRPM016-Black.webp",
-    description: "32 oz double-walled stainless steel bottle with a powder-coated finish, white sublimation patch, and secure handle lid. Keeps drinks hot for 12 hours or cold for 24.",
-    popular: false,
-
-    colors: [
-        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSRPM016/IBSRPM016-Black.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSRPM016/IBSRPM016-Black.webp",
-        "assets/assets/images/products/sports bottles/IBSRPM016/IBSRPM016-Promo1.webp"
-    ],
-
-    specs: {
-        weight: "32 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSRPM016",
-        material: "304 Stainless Steel",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "25 pcs",
-                boxWeight: "Call for details",
-                boxDims: "Call for details"
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Colors - Full Color - 1 Location", prices: ["$26.24", "$30.93", "$27.61", "$25.20", "$22.82", "$21.36"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
-{
-    id: "ibsb135",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Slim Stainless Steel Water Bottle - 25 oz",
-    code: "IBSB135",
-    featureImage: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Featured.webp",
-    slug: "slim-stainless-steel-water-bottle-25-oz",
-    category: "Sports Bottles",
-    material: "Stainless Steel",
-    size: '10" H x 2.75" W',
-    imprint: '2.50"W x 2.50"H',
-    hideGusset: true,
-    price: 8.49,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp",
-    description: "25 oz slim stainless steel water bottle with a metallic matte finish and flip-top lid with inside straw.",
-    popular: false,
-
-    colors: [
-        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Black.webp" },
-        { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp" },
-        { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Silver.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Black.webp",
-        "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Silver.webp",
-        "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Promo2.webp"
-    ],
-
-    specs: {
-        weight: "25 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB135",
-        material: "Stainless Steel",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "25 pcs",
-                boxWeight: "12.9 lbs",
-                boxDims: '15.94" L x 15.94" W x 11.42" H'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$13.59", "$15.47", "$14.65", "$14.16", "$13.20", "$8.93"] },
-                { label: "2 Color Imprint", prices: ["$14.25", "$16.31", "$15.46", "$14.96", "$13.98", "$9.70"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        laserEngraving: {
-            label: "LASER ENGRAVING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Laser Engraving", prices: ["$15.51", "$17.92", "$17.01", "$16.49", "$15.47", "$11.17"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$12.90", "$14.70", "$13.92", "$13.46", "$12.53", "$8.49"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
 {
     id: "ibsb350",
     isBelpromo: true,
@@ -40166,6 +39979,2047 @@ pricing: {
       quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
         { label: "Blank", prices: ["$25.21", "$19.42", "$15.15", "$11.51", "$11.21", "$10.93", "$10.79", "$10.53"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb02",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Shaker Bottle - 25 oz",
+  code: "IBSB02",
+  slug: "plastic-shaker-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '8" H',
+  imprint: '2.00" W x 2.25" H',
+  hideGusset: true,
+  price: 2.23,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Red.webp",
+  description: "25 oz plastic shaker bottle, perfect for mixing protein shakes or other drinks on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Lime Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB02/IBSB02-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB02",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "16.1 lbs",
+        boxDims: '18.11" L x 18.11" W x 17.72" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.93", "$9.17", "$7.18", "$5.14", "$5.00", "$4.88", "$4.82", "$4.70"] },
+        { label: "2 Color Imprint", prices: ["$12.54", "$9.79", "$7.78", "$5.86", "$5.70", "$5.56", "$5.49", "$5.36"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.67", "$4.36", "$3.41", "$2.44", "$2.37", "$2.31", "$2.28", "$2.23"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb151",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Aluminum Water Bottle - 25 oz",
+  code: "IBSB151",
+  slug: "aluminum-water-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Aluminum",
+  size: '10" H x 2.75" W',
+  imprint: '1 Color Imprint Area: 2.50" W x 4.00" H',
+  hideGusset: true,
+  price: 7.55,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Red.webp",
+  description: "25 oz aluminum water bottle with a smooth metallic finish, black flip-top lid, push-release cap, and carabiner.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Blue.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB151/IBSB151-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB151",
+    material: "Aluminum",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "11 lbs",
+        boxDims: '15.75" L x 15.75" W x 11.42" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$17.64", "$13.55", "$10.65", "$8.69", "$8.46", "$8.25", "$8.15", "$7.95"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    laserEngraving: {
+      label: "LASER ENGRAVING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$19.43", "$15.34", "$12.40", "$10.79", "$10.51", "$10.24", "$10.11", "$9.87"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$16.76", "$12.88", "$10.12", "$8.26", "$8.04", "$7.84", "$7.74", "$7.55"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb3263",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Poly-Clear Plastic Water Bottle - 32 oz",
+  code: "IBSB3263",
+  slug: "poly-clear-plastic-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "PET Plastic",
+  size: '3.25" W X 8.75" H',
+  imprint: '2.5"w x 4"h',
+  hideGusset: true,
+  price: 2.74,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Red.webp",
+  description: "32 oz poly-clear plastic water bottle, perfect for staying hydrated.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Clear.webp" },
+    { name: "Trans Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Blue.webp" },
+    { name: "Trans Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Red.webp" },
+    { name: "Trans Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Trans Smoke.webp",
+    "assets/assets/images/products/sports bottles/IBSB3263/IBSB3263-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB3263",
+    material: "PET Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "15 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.63", "$6.64", "$5.18", "$3.16", "$3.07", "$3.00", "$2.96", "$2.89"] },
+        { label: "2 Color Imprint", prices: ["$9.25", "$7.25", "$5.78", "$3.88", "$3.78", "$3.68", "$3.63", "$3.55"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.42", "$8.43", "$6.93", "$5.26", "$5.12", "$4.99", "$4.93", "$4.81"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.20", "$6.31", "$4.92", "$3.00", "$2.92", "$2.85", "$2.81", "$2.74"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb03",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Shaker Bottle with Mixer - 24 oz",
+  code: "IBSB03",
+  slug: "plastic-shaker-bottle-with-mixer-24-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '9.2"H x 3.3"W',
+  imprint: '2.00"W x 2.25"H',
+  hideGusset: true,
+  price: 5.73,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Bright Pink.webp",
+  description: "24 oz plastic shaker bottle with a mixer, perfect for protein shakes and smoothies.",
+  popular: false,
+
+  colors: [
+    { name: "Bright Pink", hex: "#FF69B4", image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Bright Pink.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Lime Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Red.webp" },
+    { name: "Reflex Blue", hex: "#4169E1", image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Reflex Blue.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB03/IBSB03-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Bright Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Reflex Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB03/IBSB03-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB03/IBSB03-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB03",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "11.9 lbs",
+        boxDims: '24.02" L x 18.9" W x 10.43" H'
+      }
+    ]
+  },
+
+    pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.15", "$7.75", "$6.79", "$6.59", "$6.42", "$6.25", "$6.18", "$6.03"] },
+        { label: "2 Color Imprint", prices: ["$10.76", "$8.37", "$7.42", "$7.31", "$7.12", "$6.94", "$6.85", "$6.68"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$9.63", "$7.36", "$6.45", "$6.26", "$6.10", "$5.95", "$5.87", "$5.73"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb338577",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Clear Plastic Carafe with Lid - 34 oz",
+  code: "IBSB338577",
+  slug: "clear-plastic-carafe-with-lid-34-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '9.5" H x 4" W (Base)',
+  imprint: '3.00"W x 2.00"H',
+  hideGusset: true,
+  price: 2.77,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB338577/IBSB338577-Smoke.webp",
+  description: "34 oz clear plastic carafe with a lid, perfect for serving water or other beverages.",
+  popular: false,
+
+  colors: [
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB338577/IBSB338577-Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB338577/IBSB338577-Smoke.webp"
+  ],
+
+  specs: {
+    weight: "34 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB338577",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "4.4 lbs",
+        boxDims: '16.73" L x 12.8" W x 11.22" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$12.77", "$9.77", "$7.65", "$6.36", "$6.19", "$6.04", "$5.96", "$5.82"] },
+        { label: "2 Color Imprint", prices: ["$13.39", "$10.38", "$8.25", "$7.08", "$6.90", "$6.72", "$6.64", "$6.48"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$14.56", "$11.56", "$9.40", "$8.46", "$8.24", "$8.03", "$7.93", "$7.74"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.06", "$4.64", "$3.63", "$3.02", "$2.95", "$2.87", "$2.84", "$2.77"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb2465",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bike Water Bottle with Flip Top - 24 oz",
+  code: "IBSB2465",
+  slug: "bike-water-bottle-with-flip-top-24-oz",
+  category: "Sports Bottles",
+  material: "PET Plastic",
+  size: '3" W x 7" H',
+  imprint: '2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 1.44,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Trans Red.webp",
+  description: "24 oz bike water bottle with a flip top, perfect for staying hydrated while cycling.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Black.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Clear.webp" },
+    { name: "Trans Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Trans Blue.webp" },
+    { name: "Trans Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Trans Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Trans Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Trans Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB2465/IBSB2465-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB2465",
+    material: "PET Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "12 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$4.93", "$3.79", "$2.96", "$2.08", "$2.02", "$1.97", "$1.95", "$1.90"] },
+        { label: "2 Color Imprint", prices: ["$5.54", "$4.41", "$3.56", "$2.80", "$2.72", "$2.65", "$2.62", "$2.56"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$6.72", "$5.58", "$4.71", "$4.18", "$4.07", "$3.96", "$3.92", "$3.82"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$3.74", "$2.88", "$2.25", "$1.57", "$1.53", "$1.49", "$1.47", "$1.44"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb001",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Insulated Water Bottle - 17 oz",
+  code: "IBSB001",
+  slug: "stainless-steel-insulated-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10.50"H x 2.85"D (tapers to 1.55")',
+  imprint: '8.43″W x 3.82″H',
+  hideGusset: true,
+  price: 15.42,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB001/IBSB001-White.webp",
+  description: "17 oz stainless steel insulated water bottle, perfect for keeping your drinks hot or cold.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB001/IBSB001-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB001/IBSB001-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB001/IBSB001-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB001",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "35 lbs",
+        boxDims: '16.50"H x 11.50"D x 12.50"L'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$24.74", "$23.57", "$20.05", "$16.86", "$16.42", "$16.01", "$15.81", "$15.42"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb004",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Orca SS Sports Bottle - 20 oz",
+  code: "IBSB004",
+  slug: "orca-ss-sports-bottle-20-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '8.5"h x 1.3"d',
+  imprint: 'Wrap: 8.7"W x 4.5"H | Front & Back: 3.66"W 3.66"H',
+  hideGusset: true,
+  price: 9.87,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB004/IBSB004-White.webp",
+  description: "20 oz Orca stainless steel sports bottle, perfect for full-color sublimation designs.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB004/IBSB004-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB004/IBSB004-White.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB004",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "23 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$15.90", "$15.13", "$12.85", "$10.79", "$10.51", "$10.24", "$10.11", "$9.87"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb072",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Parvo Soft Plastic Water Bottle - 25 oz",
+  code: "IBSB072",
+  slug: "parvo-soft-plastic-water-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "PETE Plastic",
+  size: '2" W x 9" H x 3" B',
+  imprint: '3" W x 3" H',
+  hideGusset: true,
+  price: 3.02,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Pink.webp",
+  description: "25 oz Parvo soft plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Blue.webp" },
+    { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Light Blue.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Pink.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Red.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB072/IBSB072-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Light Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB072/IBSB072-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB072",
+    material: "PETE Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "168 pcs",
+        boxWeight: "25.9 lbs",
+        boxDims: '54.7" x 64.7" x 70.2"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.64", "$5.21", "$4.19", "$3.47", "$3.38", "$3.29", "$3.25", "$3.17"] },
+        { label: "2 Color Imprint", prices: ["$7.25", "$5.82", "$4.79", "$4.19", "$4.08", "$3.98", "$3.93", "$3.83"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.43", "$7.00", "$5.94", "$5.57", "$5.42", "$5.29", "$5.22", "$5.09"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.31", "$4.95", "$3.98", "$3.30", "$3.21", "$3.13", "$3.09", "$3.02"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb257",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Sheridan Recycled Plastic Bottle - 26 oz",
+  code: "IBSB257",
+  slug: "sheridan-recycled-plastic-bottle-26-oz",
+  category: "Sports Bottles",
+  material: "Recycled PET",
+  size: '2.25" W x 8.15" H x 3" B',
+  imprint: '3" W x 3" H',
+  hideGusset: true,
+  price: 4.12,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Red.webp",
+  description: "26 oz sports water bottle made from 100% recycled PET material. Features a wide mouth, flap opener lid, and carrying handle.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Clear.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Red.webp" },
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Smoke.webp",
+    "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB257/IBSB257-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "26 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB257",
+    material: "Recycled PET",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "15.2 lbs",
+        boxDims: '25.3" x 19.3" x 20.6"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.36", "$7.21", "$5.95", "$4.74", "$4.62", "$4.50", "$4.44", "$4.34"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.15", "$9.00", "$7.70", "$6.84", "$6.66", "$6.49", "$6.41", "$6.26"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.89", "$6.85", "$5.65", "$4.50", "$4.38", "$4.27", "$4.22", "$4.12"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb351",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Yutan Wide Mouth Plastic Water Bottle - 40 oz",
+  code: "IBSB351",
+  slug: "yutan-wide-mouth-plastic-water-bottle-40-oz",
+  category: "Sports Bottles",
+  material: "PCTG Plastic",
+  size: '3" W x 9.25" H x 3.5" B',
+  imprint: '3" W x 3" H',
+  hideGusset: true,
+  price: 8.65,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-White.webp",
+  description: "40 oz Yutan wide mouth plastic water bottle, perfect for staying hydrated all day.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB351/IBSB351-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB351/IBSB351-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB351/IBSB351-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "40 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB351",
+    material: "PCTG Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "20 pcs",
+        boxWeight: "12.3 lbs",
+        boxDims: '18.78" x 14.96" x 12.6"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$20.14", "$16.11", "$12.55", "$9.95", "$9.69", "$9.44", "$9.33", "$9.10"] },
+        { label: "2 Color Imprint", prices: ["$20.75", "$16.72", "$13.15", "$10.67", "$10.39", "$10.13", "$10.00", "$9.76"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$21.93", "$17.90", "$14.30", "$12.05", "$11.74", "$11.44", "$11.30", "$11.02"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$19.14", "$15.30", "$11.92", "$9.46", "$9.21", "$8.98", "$8.87", "$8.65"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb301",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Levian Cola Shaped Bottle - 17 oz",
+  code: "IBSB301",
+  slug: "levian-cola-shaped-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Interior / Exterior",
+  size: '3.42" W x 10" H',
+  imprint: '2.5"W X 3"H',
+  hideGusset: true,
+  price: 12.21,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Red.webp",
+  description: "17 oz Levian cola-shaped vacuum bottle with double-wall insulation, a screw-on spill-resistant lid, and a wide mouth opening. BPA free.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB301/IBSB301-Silver.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB301",
+    material: "Stainless Interior / Exterior",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "18.3 lbs",
+        boxDims: '15.94" L x 16.14" W x 11.42" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$22.78", "$18.62", "$17.16", "$15.42", "$15.02", "$14.64", "$13.14", "$12.85"] },
+        { label: "2 Color Imprint", prices: ["$23.46", "$19.29", "$17.83", "$16.14", "$15.72", "$15.32", "$13.76", "$13.45"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$24.75", "$20.59", "$19.13", "$17.52", "$17.06", "$16.63", "$14.93", "$14.60"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$21.65", "$17.69", "$16.30", "$14.65", "$14.27", "$13.91", "$12.49", "$12.21"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb225",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Vacuum Stainless Steel Water Bottle - 27 oz",
+  code: "IBSB225",
+  slug: "vacuum-stainless-steel-water-bottle-27-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '3.5"W x 8.5"H',
+  imprint: '1 Color to Full Color Imprint Area: 3.50" W x 4.00" H',
+  hideGusset: true,
+  price: 15.70,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB225/IBSB225-Silver.webp",
+  description: "27 oz vacuum insulated stainless steel water bottle, perfect for keeping drinks hot or cold on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB225/IBSB225-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB225/IBSB225-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB225/IBSB225-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "27 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB225",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "20 pcs",
+        boxWeight: "22.3 lbs",
+        boxDims: '19.49" L x 16.34" W x 10.24" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$32.57", "$25.01", "$22.39", "$19.84", "$19.32", "$18.83", "$16.91", "$16.53"] },
+        { label: "2 Color Imprint", prices: ["$33.19", "$25.62", "$22.99", "$20.56", "$20.02", "$19.52", "$17.52", "$17.13"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$34.36", "$26.80", "$24.14", "$21.94", "$21.37", "$20.83", "$18.70", "$18.28"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$30.95", "$23.76", "$21.27", "$18.84", "$18.35", "$17.89", "$16.06", "$15.70"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb1055037",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bordeaux Glass Wine Bottle - 25 oz",
+  code: "IBSB1055037",
+  slug: "bordeaux-glass-wine-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Glass",
+  size: '2.75"W X 11.50"H X 1"D',
+  imprint: '2.25"W X 2.5"H',
+  hideGusset: true,
+  price: 2.25,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB1055037/IBSB1055037-Clear.webp",
+  description: "25 oz Bordeaux glass wine bottle, perfect for custom branding or gifting.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB1055037/IBSB1055037-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB1055037/IBSB1055037-Clear.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB1055037",
+    material: "Glass",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "20.67 lbs",
+        boxDims: '12.69”L x 9.63”W x 12.06”H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.73", "$7.29", "$6.40", "$5.75", "$5.60", "$5.46", "$4.90", "$4.79"] },
+        { label: "2 Color Imprint", prices: ["$9.35", "$7.91", "$7.00", "$6.47", "$6.30", "$6.14", "$5.51", "$5.39"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.52", "$9.08", "$8.15", "$7.85", "$7.64", "$7.45", "$6.69", "$6.54"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$4.10", "$3.43", "$3.01", "$2.70", "$2.63", "$2.56", "$2.30", "$2.25"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb105",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Sports Water Bottle - 26 oz",
+  code: "IBSB105",
+  featureImage: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Featured.webp",
+  slug: "stainless-sports-water-bottle-26-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10.75" H x 2.75" W',
+  imprint: '2.5" W x 4" H',
+  hideGusset: true,
+  price: 8.71,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-MetBlue.webp",
+  description: "26 oz stainless steel sports water bottle with a unique twist cap design. BPA free and single insulated.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Black.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Green.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Grey.webp" },
+    { name: "MetBlue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-MetBlue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Silver.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB105/IBSB105-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-MetBlue.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Grey.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB105/IBSB105-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "26 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB105",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "10.8 lbs",
+        boxDims: '15.35" L x 15.35" W x 12.2" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$21.73", "$16.72", "$13.09", "$10.03", "$9.77", "$9.52", "$9.41", "$9.18"] },
+        { label: "2 Color Imprint", prices: ["$22.35", "$17.34", "$13.69", "$10.75", "$10.47", "$10.21", "$10.08", "$9.83"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$23.52", "$18.51", "$14.84", "$12.13", "$11.82", "$11.52", "$11.37", "$11.10"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] },
+        { label: "Optional Carabiner", prices: ["$1.80", "$1.80", "$1.76", "$2.11", "$2.06", "$2.01", "$1.98", "$1.93"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$20.65", "$15.88", "$12.44", "$9.53", "$9.28", "$9.05", "$8.93", "$8.71"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+
+{
+  id: "ibsb237",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Vacuum Stainless Steel Water Bottle - 17 oz",
+  code: "IBSB237",
+  slug: "vacuum-stainless-steel-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '1.60"R X 2.80" W X 8.80"H',
+  imprint: '2.25" W x 2.25" H',
+  hideGusset: true,
+  price: 5.91,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp",
+  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap. BPA free, keeps drinks hot for 6 hours and cold for 12.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Black.webp" },
+    { name: "Mint", hex: "#98FF98", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Mint.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Silver.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Mint.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB237",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "17 lbs",
+        boxDims: '17.32" L x 17.32" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$22.97", "$17.67", "$15.65", "$14.94", "$14.55", "$14.18", "$12.73", "$12.45"] },
+        { label: "2 Color Imprint", prices: ["$23.58", "$18.29", "$16.25", "$15.66", "$15.25", "$14.87", "$13.35", "$13.05"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$24.76", "$19.46", "$17.40", "$17.04", "$16.60", "$16.18", "$14.52", "$14.20"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$10.91", "$8.40", "$7.43", "$7.09", "$6.91", "$6.73", "$6.04", "$5.91"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb237",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Vacuum Stainless Steel Water Bottle - 17 oz",
+  code: "IBSB237",
+  slug: "vacuum-stainless-steel-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '1.60"R X 2.80" W X 8.80"H',
+  imprint: '2.25" W x 2.25" H',
+  hideGusset: true,
+  price: 5.91,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp",
+  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap. BPA free, keeps drinks hot for 6 hours and cold for 12.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Black.webp" },
+    { name: "Mint", hex: "#98FF98", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Mint.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Silver.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB237/IBSB237-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Mint.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB237/IBSB237-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB237",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "17 lbs",
+        boxDims: '17.32" L x 17.32" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$22.97", "$17.67", "$15.65", "$14.94", "$14.55", "$14.18", "$12.73", "$12.45"] },
+        { label: "2 Color Imprint", prices: ["$23.58", "$18.29", "$16.25", "$15.66", "$15.25", "$14.87", "$13.35", "$13.05"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$24.76", "$19.46", "$17.40", "$17.04", "$16.60", "$16.18", "$14.52", "$14.20"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$10.91", "$8.40", "$7.43", "$7.09", "$6.91", "$6.73", "$6.04", "$5.91"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb227",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Vacuum Stainless Steel Water Bottle - 32 oz",
+  code: "IBSB227",
+  slug: "vacuum-stainless-steel-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10" H x 3.5" W',
+  imprint: '1+ Full Color Imprint Area: 3.5"W x 4"H',
+  hideGusset: true,
+  price: 16.48,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB227/IBSB227-Silver.webp",
+  description: "32 oz vacuum insulated stainless steel water bottle, designed to keep your drinks hot or cold during long adventures.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB227/IBSB227-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB227/IBSB227-Silver.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB227",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "20 pcs",
+        boxWeight: "20.5 lbs",
+        boxDims: '18.9" L x 15.75" W x 11.02" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$34.21", "$26.38", "$23.55", "$20.82", "$20.28", "$19.77", "$17.74", "$17.35"] },
+        { label: "2 Color Imprint", prices: ["$34.82", "$26.99", "$24.15", "$21.54", "$20.98", "$20.45", "$18.36", "$17.95"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$36.00", "$28.17", "$25.30", "$22.92", "$22.32", "$21.76", "$19.53", "$19.10"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$32.50", "$25.06", "$22.37", "$19.78", "$19.26", "$18.77", "$16.85", "$16.48"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb018",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Summit SS Water Bottle - 32 oz",
+  code: "IBSB018",
+  slug: "summit-ss-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "304 stainless steel",
+  size: '3.25"W x 9"H x 3.25"Dia',
+  imprint: '3.56"w x 5.34"h',
+  hideGusset: true,
+  price: 15.45,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB018/IBSB018-White.webp",
+  description: "32 oz Summit stainless steel water bottle, perfect for full-color sublimation designs.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB018/IBSB018-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB018/IBSB018-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB018/IBSB018-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB018",
+    material: "304 stainless steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "25.35 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$27.19", "$25.93", "$22.05", "$18.54", "$18.06", "$17.60", "$15.80", "$15.45"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb016",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Summit Black Bottle - 32 oz",
+  code: "IBSB016",
+  slug: "summit-black-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "304 Stainless Steel",
+  size: '7.48"w x 3.54"h',
+  imprint: '10.3"w x 2.8"h',
+  hideGusset: true,
+  price: 18.32,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB016/IBSB016-Black.webp",
+  description: "32 oz Summit black bottle, perfect for full-color sublimation designs.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB016/IBSB016-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB016/IBSB016-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB016/IBSB016-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB016",
+    material: "304 Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "Call for details",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008],
+      rows: [
+        { label: "Full Color 1 Location", prices: ["$29.44", "$28.07", "$23.85", "$20.03", "$19.51", "$19.01", "$18.78", "$18.32"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb148",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Sports Water Bottle with Drink Spout - 22 oz",
+  code: "IBSB148",
+  slug: "plastic-sports-water-bottle-with-drink-spout-22-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '3"w x 8"h',
+  imprint: '1 Color Imprint Area: 2.25"W x 4.00"H | 2 Color Imprint Area: 2.00" W x 2.50" H | 3+ Colors Imprint Area:2.50" W x 4.00"H',
+  hideGusset: true,
+  price: 5.63,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Lime Green.webp",
+  description: "22 oz plastic sports water bottle with a drink spout, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Blue.webp" },
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Charcoal.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Lime Green.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB148/IBSB148-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Charcoal.webp",
+    "assets/assets/images/products/sports bottles/IBSB148/IBSB148-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB148/IBSB148-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "22 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB148",
+    material: "Plastic PETG",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "9 lbs",
+        boxDims: '16.14" L x 16.14" W x 10.43" H'
+      }
+    ]
+  },
+
+ pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$16.46", "$12.63", "$9.89", "$6.48", "$6.31", "$6.15", "$6.08", "$5.93"] },
+            { label: "2 Color Imprint", prices: ["$17.07", "$13.24", "$10.49", "$7.20", "$7.01", "$6.84", "$6.75", "$6.59"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$18.25", "$14.42", "$11.64", "$8.58", "$8.36", "$8.15", "$8.04", "$7.85"] },
+            { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$15.64", "$12.00", "$9.40", "$6.16", "$6.00", "$5.84", "$5.77", "$5.63"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb301s",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Speckle Finish Water Bottle - 17 oz",
+  code: "IBSB301S",
+  slug: "speckle-finish-water-bottle-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '3.42" W x 10" H',
+  imprint: '2.5"W X 3"H',
+  hideGusset: true,
+  price: 5.32,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB301S/IBSB301S-Red.webp",
+  description: "17 oz stainless steel water bottle with a speckle finish, perfect for on-the-go hydration.",
+  popular: false,
+
+  colors: [
+    { name: "BLK/RD/WHT", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB301S/IBSB301S-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB301S/IBSB301S-Red.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB301S",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "16 lbs",
+        boxDims: '23.62" L x 18.9" W x 9.45" H'
+      }
+    ]
+  },
+
+    pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$16.48", "$13.56", "$12.25", "$12.24", "$11.92", "$11.62", "$11.48", "$11.20"] },
+            { label: "2 Color Imprint", prices: ["$17.09", "$14.18", "$13.14", "$12.96", "$12.62", "$12.30", "$12.15", "$11.85"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$18.27", "$15.35", "$14.48", "$14.34", "$13.97", "$13.61", "$13.44", "$13.12"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$7.82", "$6.44", "$5.95", "$5.82", "$5.67", "$5.53", "$5.46", "$5.32"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb55",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Sports Bottle with Twist Lid - 23 oz",
+  code: "IBSB55",
+  slug: "sports-bottle-with-twist-lid-23-oz",
+  category: "Sports Bottles",
+  material: "Recyclable Hard Plastic / Stainless Steel",
+  size: '9.25" Height x 2.75 " Width',
+  imprint: '1 Color Imprint Area: 2.5 Width x 1.75 " Height | 2+ Colors Imprint Area: 2.5" Width x 1.75" Height',
+  hideGusset: true,
+  price: 2.55,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Orange.webp",
+  description: "23 oz sports bottle with a twist lid, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Clear.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Grey.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Orange.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Orange.webp",
+    "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Grey.webp",
+    "assets/assets/images/products/sports bottles/IBSB55/IBSB55-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "23 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB55",
+    material: "Recyclable Hard Plastic / Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "16 lbs",
+        boxDims: '14.96" L x 14.96" W x 19.29" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.03", "$11.56", "$9.05", "$5.87", "$5.72", "$5.57", "$5.50", "$5.37"] },
+        { label: "2 Color Imprint", prices: ["$15.65", "$12.17", "$9.65", "$6.59", "$6.42", "$6.25", "$6.18", "$6.03"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$16.82", "$13.35", "$10.80", "$7.97", "$7.76", "$7.56", "$7.47", "$7.29"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.14", "$5.49", "$4.30", "$2.78", "$2.71", "$2.64", "$2.61", "$2.55"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb01",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Shaker Bottle - 16 oz",
+  code: "IBSB01",
+  slug: "shaker-bottle-16-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '6" H x 3" Base',
+  imprint: '2.00" W x 2.00" H',
+  hideGusset: true,
+  price: 2.10,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Red.webp",
+  description: "16 oz plastic shaker bottle, perfect for mixing protein shakes or other drinks on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Blue.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Lime Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB01/IBSB01-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB01",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "13.2 lbs",
+        boxDims: '18.11" L x 18.11" W x 13.98" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.63", "$8.95", "$7.00", "$4.82", "$4.70", "$4.58", "$4.52", "$4.41"] },
+        { label: "2 Color Imprint", prices: ["$12.24", "$9.56", "$7.60", "$5.54", "$5.40", "$5.26", "$5.20", "$5.07"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.52", "$4.25", "$3.33", "$2.29", "$2.23", "$2.18", "$2.15", "$2.10"] }
       ],
       priceIncludes: "Blank",
       leadTime: "Within 2 to 3 Business Days",
@@ -40573,16 +42427,16 @@ pricing: {
   popular: false,
 
   colors: [
-    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Black.webp" },
+    { name: "Teal", hex: "#008080", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Teal.webp" },
     { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Blue.webp" },
-    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Clear.webp" },
-    { name: "Teal", hex: "#008080", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Teal.webp" }
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Black.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Clear.webp" }
   ],
 
   images: [
     "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Teal.webp",
-    "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Black.webp",
     "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Black.webp",
     "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Clear.webp",
     "assets/assets/images/products/sports bottles/IBSB68/IBSB68-Promo1.webp"
   ],
@@ -40593,7 +42447,7 @@ pricing: {
     specSample: "Free Spec Sample with Free Ground Shipping",
     itemNo: "IBSB68",
     material: "PCTG Plastic",
-    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
     packagingOptions: [
       {
         type: "Case",
@@ -40609,9 +42463,9 @@ pricing: {
       label: "PRICING (USD)",
       quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
-        { label: "1 Color Imprint", prices: ["$12.26", "$10.22", "$9.02", "$10.64", "$10.37", "$10.11", "$9.98", "$9.74"] },
-        { label: "2 Color Imprint", prices: ["$12.88", "$10.83", "$9.62", "$11.36", "$11.07", "$10.79", "$10.65", "$10.39"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$14.05", "$12.01", "$10.77", "$12.74", "$12.41", "$12.10", "$11.95", "$11.66"] },
+        { label: "1 Color Imprint", prices: ["$12.26", "$10.22", "$10.15", "$9.86", "$9.74", "$9.62", "$9.50", "$9.39"] },
+        { label: "2 Color Imprint", prices: ["$12.88", "$10.83", "$10.82", "$10.52", "$10.39", "$10.27", "$10.15", "$10.03"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$14.05", "$12.43", "$12.27", "$11.80", "$11.66", "$11.52", "$11.38", "$11.24"] },
         { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
       ],
       priceIncludes: "1 Location",
@@ -40624,7 +42478,7 @@ pricing: {
       label: "BLANK PRICING (USD)",
       quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
-        { label: "Blank", prices: ["$11.65", "$9.71", "$8.57", "$10.12", "$9.85", "$9.60", "$9.48", "$9.25"] }
+        { label: "Blank", prices: ["$11.65", "$9.71", "$9.64", "$9.37", "$9.25", "$9.14", "$9.03", "$8.93"] }
       ],
       priceIncludes: "Blank",
       leadTime: "Within 2 to 3 Business Days",
@@ -40643,204 +42497,7 @@ pricing: {
     secondSideImprint: "$1.00 (G) for Any Amount of Colors"
   }
 },
-{
-    id: "ibsb28usa",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "28 oz. Plastic Water Bottles with Push Cap",
-    code: "IBSB28USA",
-    slug: "plastic-water-bottles-with-push-cap-28-oz",
-    category: "Sports Bottles",
-    material: "HDPE Plastic",
-    size: '9.8" H x 2.8" W x 2.25" Brim',
-    imprint: '3.00”W x 3.50”H',
-    hideGusset: true,
-    price: 3.04,
-    originalPrice: 6.85,
-    image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-Promo1.webp",
-    description: "High density white polyethylene water bottle featuring ridged lids with easy-flow push caps. Designed for good grip action, making it perfect for sports and outdoor hydration.",
-    popular: false,
 
-    colors: [
-        { name: "White/Black", hex: "#000000", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlack.webp" },
-        { name: "White/Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlue.webp" },
-        { name: "White/Clear", hex: "#E0E0E0", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteClear.webp" },
-        { name: "White/Green", hex: "#008000", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteGreen.webp" },
-        { name: "White/Neon Green", hex: "#39FF14", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteNeonGreen.webp" },
-        { name: "White/Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteOrange.webp" },
-        { name: "White/Purple", hex: "#800080", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhitePurple.webp" },
-        { name: "White/Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteRed.webp" },
-        { name: "White/Teal", hex: "#008080", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteTeal.webp" },
-        { name: "White/White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteWhite.webp" },
-        { name: "White/Yellow", hex: "#FFFF00", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteYellow.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlack.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlue.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteClear.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteGreen.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteNeonGreen.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteOrange.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhitePurple.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteRed.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteTeal.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteWhite.webp",
-        "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteYellow.webp"
-    ],
-
-    specs: {
-        weight: "28 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB28USA",
-        material: "HDPE Plastic",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "50 per box",
-                boxWeight: "14 lbs",
-                boxDims: "N/A"
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$4.63", "$4.26", "$2.77", "$2.62", "$2.44", "$2.20"] },
-                { label: "2 Color Imprint", prices: ["$5.29", "$5.10", "$3.58", "$3.42", "$3.22", "$2.97"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$6.56", "$6.71", "$5.13", "$4.95", "$4.72", "$4.44"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$4.40", "$4.05", "$2.64", "$2.49", "$2.33", "$2.09"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
-{
-    id: "ibsg147",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Plastic Sports Water Bottle with Flip Lid - 22 oz",
-    code: "IBSG147",
-    featureImage: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Featured.webp",
-    slug: "plastic-sports-water-bottle-with-flip-lid-22-oz",
-    category: "Sports Bottles",
-    material: "Plastic",
-    size: '9.5" H x 2.6" W',
-    imprint: '2.25"w x 4"h',
-    hideGusset: true,
-    price: 6.20,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Lime Green.webp",
-    description: "22 oz BPA-free plastic sports water bottle with a flip-top lid, screw-on cap, and easy carry handle.",
-    popular: false,
-
-    colors: [
-        { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Blue.webp" },
-        { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Charcoal.webp" },
-        { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Clear.webp" },
-        { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Lime Green.webp" },
-        { name: "Orange", hex: "#F97316", image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Orange.webp" },
-        { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Red.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Lime Green.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Blue.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Charcoal.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Clear.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Orange.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Red.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Promo1.webp",
-        "assets/assets/images/products/sports bottles/IBSG147/IBSG147-Promo2.webp"
-    ],
-
-    specs: {
-        weight: "22 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSG147",
-        material: "Plastic",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "25 pcs",
-                boxWeight: "7.9 lbs",
-                boxDims: '16.93" L x 14.17" W x 10.43" H'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$9.78", "$11.19", "$9.65", "$8.98", "$8.13", "$6.52"] },
-                { label: "2 Color Imprint", prices: ["$10.44", "$12.03", "$10.46", "$9.78", "$8.91", "$7.28"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$11.70", "$13.64", "$12.02", "$11.31", "$10.40", "$8.76"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$9.30", "$10.63", "$9.17", "$8.53", "$7.72", "$6.20"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
-        setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
-    }
-},
 {
     id: "ibsb334",
     isBelpromo: true,
@@ -40891,33 +42548,32 @@ pricing: {
         ]
     },
 
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$17.92", "$22.19", "$21.13", "$20.28", "$19.62", "$17.63"] },
-                { label: "2 Color Imprint", prices: ["$18.58", "$23.03", "$21.94", "$21.08", "$20.40", "$18.39"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$19.84", "$24.64", "$23.49", "$22.61", "$21.89", "$19.87"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$17.03", "$21.08", "$20.07", "$19.27", "$18.64", "$16.74"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
+        pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$19.38", "$18.46", "$16.66", "$16.52", "$16.09", "$15.69", "$15.49", "$15.11"] },
+        { label: "2 Color Imprint", prices: ["$19.99", "$19.07", "$17.27", "$17.24", "$16.80", "$16.37", "$16.17", "$15.77"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$21.17", "$20.25", "$19.10", "$18.62", "$18.14", "$17.68", "$17.46", "$17.03"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
     },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$18.41", "$17.54", "$15.83", "$15.70", "$15.29", "$14.90", "$14.72", "$14.36"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
 
     additionalCharges: {
         setupCharge: "$56.25 (V)",
@@ -41023,6 +42679,1211 @@ pricing: {
         artworkCharges: "$75.00 (V) / Hour",
         secondSideImprint: "$1.00 (G) for Any Amount of Colors"
     }
+},
+{
+  id: "ibsb251",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Gridiron Infuser Water Bottle - 27 oz",
+  code: "IBSB251",
+  slug: "gridiron-infuser-water-bottle-27-oz",
+  category: "Sports Bottles",
+  material: "Tritan Plastic",
+  size: '2.50"W X 10.50"H X 2.25"B',
+  imprint: '3"W X 4"H',
+  hideGusset: true,
+  price: 6.25,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Lime Green.webp",
+  description: "27 oz Tritan plastic infuser water bottle, perfect for adding fruit or herbs to your drink.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Blue.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Lime Green.webp" },
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Smoke.webp",
+    "assets/assets/images/products/sports bottles/IBSB251/IBSB251-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "27 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB251",
+    material: "Tritan Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "7.50 lbs",
+        boxDims: '16.14" L x 16.14" W x 9.65" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$11.81", "$8.85", "$7.35", "$7.19", "$7.00", "$6.82", "$6.74", "$6.57"] },
+            { label: "2 Color Imprint", prices: ["$12.43", "$9.46", "$7.97", "$7.91", "$7.70", "$7.51", "$7.41", "$7.23"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$13.60", "$10.64", "$9.14", "$9.05", "$8.93", "$8.82", "$8.71", "$8.50"] },
+            { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$11.22", "$8.41", "$6.99", "$6.83", "$6.65", "$6.48", "$6.40", "$6.25"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb249",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Chenab Plastic Water Bottle - 23 oz",
+  code: "IBSB249",
+  slug: "chenab-plastic-water-bottle-23-oz",
+  category: "Sports Bottles",
+  material: "Tritan™ Material",
+  size: '2.65"w x 7.65"h',
+  imprint: '3"W X 3"H',
+  hideGusset: true,
+  price: 5.20,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Light Blue.webp",
+  description: "23 oz Tritan plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Blue.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Grey.webp" },
+    { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Light Blue.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB249/IBSB249-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Light Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB249/IBSB249-Grey.webp",
+    "assets/assets/images/products/sports bottles/IBSB249/IBSB249-White.webp"
+  ],
+
+  specs: {
+    weight: "23 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB249",
+    material: "Tritan™ Material",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "6.61 lbs",
+        boxDims: '21.65" L x 15.75" W x 11.42" H'
+      }
+    ]
+  },
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.28", "$7.35", "$6.15", "$5.99", "$5.83", "$5.68", "$5.61", "$5.48"] },
+        { label: "2 Color Imprint", prices: ["$10.89", "$7.97", "$6.75", "$6.71", "$6.53", "$6.37", "$6.29", "$6.14"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$12.07", "$9.14", "$8.08", "$7.78", "$7.68", "$7.58", "$7.49", "$7.40"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$9.77", "$6.99", "$5.84", "$5.69", "$5.54", "$5.40", "$5.33", "$5.20"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb335",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Kangaroo Glass Bottle in Neoprene Pouch - 25 oz",
+  code: "IBSB335",
+  slug: "kangaroo-glass-bottle-in-neoprene-pouch-25-oz",
+  category: "Sports Bottles",
+  material: "Glass",
+  size: '3”W x 9”H',
+  imprint: '3.25"W x 3.5\'H',
+  hideGusset: true,
+  price: 9.36,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB335/IBSB335-Navy Blue.webp",
+  description: "25 oz Kangaroo glass bottle in a neoprene pouch, perfect for a stylish and protective hydration option.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB335/IBSB335-Black.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/sports bottles/IBSB335/IBSB335-Navy Blue.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB335/IBSB335-Navy Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB335/IBSB335-Black.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB335",
+    material: "Glass",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "20 pcs",
+        boxWeight: "17.64 lbs",
+        boxDims: '15.94" L x 15.94" W x 11.42" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$14.21", "$12.63", "$11.25", "$10.78", "$10.50", "$10.23", "$10.10", "$9.86"] },
+        { label: "2 Color Imprint", prices: ["$14.82", "$13.24", "$11.85", "$11.50", "$11.20", "$10.91", "$10.78", "$10.51"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$16.00", "$14.42", "$13.00", "$12.88", "$12.54", "$12.22", "$12.07", "$11.78"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$13.50", "$12.00", "$10.69", "$10.24", "$9.97", "$9.72", "$9.60", "$9.36"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb34",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "HDPE Plastic Sports Water Bottle - 32 oz",
+  code: "IBSB34",
+  slug: "hdpe-plastic-sports-water-bottle-32-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '7.75" H x 3" W x 2" Brim',
+  imprint: '1 Color Imprint Area: 2.50" W x 4.00" H | 2+ Colors Imprint Area: 2.50" W x 4.00" H',
+  hideGusset: true,
+  price: 2.44,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Pink.webp",
+  description: "32 oz HDPE plastic sports water bottle, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Clear.webp" },
+    { name: "Neon Lime Green", hex: "#39FF14", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Lime Green.webp" },
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Orange.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Pink.webp" },
+    { name: "Trans Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Blue.webp" },
+    { name: "Trans Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Green.webp" },
+    { name: "Trans Purple", hex: "#800080", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Purple.webp" },
+    { name: "Trans Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Red.webp" },
+    { name: "Trans Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Neon Orange.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Purple.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Trans Smoke.webp",
+    "assets/assets/images/products/sports bottles/IBSB34/IBSB34-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB34",
+    material: "HDPE Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "14 lbs",
+        boxDims: '29” x 19” x 19”'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.26", "$5.56", "$4.37", "$2.81", "$2.74", "$2.67", "$2.63", "$2.57"] },
+        { label: "2 Color Imprint", prices: ["$7.88", "$6.18", "$4.97", "$3.53", "$3.44", "$3.35", "$3.31", "$3.23"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.05", "$7.35", "$6.12", "$4.91", "$4.78", "$4.66", "$4.60", "$4.49"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.90", "$5.29", "$4.15", "$2.66", "$2.59", "$2.53", "$2.50", "$2.44"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},  
+{
+  id: "ibsb135",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Slim Stainless Steel Water Bottle - 25 oz",
+  code: "IBSB135",
+  featureImage: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Featured.webp",
+  slug: "slim-stainless-steel-water-bottle-25-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10" H x 2.75" W',
+  imprint: '2.50"W x 2.50"H',
+  hideGusset: true,
+  price: 7.66,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp",
+  description: "25 oz slim stainless steel water bottle with a metallic matte finish and flip-top lid with inside straw.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB135/IBSB135-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB135",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "12.9 lbs",
+        boxDims: '15.94" L x 15.94" W x 11.42" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$20.51", "$15.80", "$12.35", "$8.38", "$8.16", "$7.95", "$7.85", "$7.66"] },
+            { label: "2 Color Imprint", prices: ["$21.12", "$16.41", "$12.95", "$9.10", "$8.86", "$8.64", "$8.53", "$8.32"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    laserEngraving: {
+        label: "LASER ENGRAVING PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Laser Engraving", prices: ["$22.30", "$17.59", "$14.10", "$10.48", "$10.20", "$9.95", "$9.82", "$9.58"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$19.48", "$15.01", "$11.73", "$7.96", "$7.75", "$7.55", "$7.46", "$7.28"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb35",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "HDPE Plastic Water Bottle with Quick Shot Lid - 32 oz",
+  code: "IBSB35",
+  slug: "hdpe-plastic-water-bottle-with-quick-shot-lid-32-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '2.25"RIM X 3.25"W X 8.75"H',
+  imprint: '3”W x 3.50”H',
+  hideGusset: true,
+  price: 2.75,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Neon Pink.webp",
+  description: "32 oz HDPE plastic water bottle with a quick shot lid, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Clear.webp" },
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Neon Orange.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Neon Pink.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Neon Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Neon Orange.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB35/IBSB35-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB35",
+    material: "HDPE Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "20 pcs",
+        boxWeight: "13.9 lbs",
+        boxDims: '18.9" L x 15.75" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.29", "$5.70", "$4.26", "$3.17", "$3.09", "$3.01", "$2.97", "$2.90"] },
+        { label: "2 Color Imprint", prices: ["$7.91", "$6.31", "$4.86", "$3.89", "$3.79", "$3.69", "$3.65", "$3.56"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.08", "$7.49", "$6.01", "$5.27", "$5.13", "$5.00", "$4.94", "$4.82"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.92", "$5.41", "$4.05", "$3.01", "$2.93", "$2.86", "$2.82", "$2.75"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb28usa",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Water Bottle with Push Cap - 28 oz",
+  code: "IBSB28USA",
+  slug: "plastic-water-bottle-with-push-cap-28-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '9.8" H x 2.8" W x 2.25"Brim',
+  imprint: '3.00”W x 3.50”H',
+  hideGusset: true,
+  price: 1.79,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteGreen.webp",
+  description: "28 oz HDPE plastic water bottle with a push cap, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "WhiteBlack", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlack.webp" },
+    { name: "WhiteBlue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlue.webp" },
+    { name: "WhiteClear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteClear.webp" },
+    { name: "WhiteGreen", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteGreen.webp" },
+    { name: "WhiteNeonGreen", hex: "#39FF14", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteNeonGreen.webp" },
+    { name: "WhiteOrange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteOrange.webp" },
+    { name: "WhitePurple", hex: "#800080", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhitePurple.webp" },
+    { name: "WhiteRed", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteRed.webp" },
+    { name: "WhiteTeal", hex: "#008080", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteTeal.webp" },
+    { name: "WhiteWhite", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteWhite.webp" },
+    { name: "WhiteYellow", hex: "#FFD700", image: "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteYellow.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteGreen.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlack.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteBlue.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteClear.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteNeonGreen.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteOrange.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhitePurple.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteRed.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteTeal.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteWhite.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-WhiteYellow.webp",
+    "assets/assets/images/products/sports bottles/IBSB28USA/IBSB28USA-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "28 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB28USA",
+    material: "HDPE Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "14 lbs",
+        boxDims: "Call for details"
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.01", "$5.39", "$4.21", "$2.06", "$2.01", "$1.96", "$1.94", "$1.89"] },
+        { label: "2 Color Imprint", prices: ["$7.62", "$6.00", "$4.81", "$2.78", "$2.71", "$2.64", "$2.61", "$2.55"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.80", "$7.18", "$5.96", "$4.16", "$4.06", "$3.95", "$3.90", "$3.81"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.66", "$5.12", "$4.00", "$1.96", "$1.91", "$1.86", "$1.83", "$1.79"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb117",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bullet Sports Water Bottle - 26 oz",
+  code: "IBSB117",
+  featureImage: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Featured.webp",
+  slug: "bullet-sports-water-bottle-26-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '2.75" W x 10.25" H',
+  imprint: '2" W x 3.5" H',
+  hideGusset: true,
+  price: 9.68,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp",
+  description: "26 oz single-wall stainless steel water bottle with silicone ring and carabiner. Features a twist cap for a water-tight seal. BPA free.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Featured.webp",
+    "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB117/IBSB117-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "26 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB117",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "12.8 lbs",
+        boxDims: '15.35" L x 15.35" W x 11.02" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$24.60", "$18.91", "$14.79", "$11.14", "$10.85", "$10.57", "$10.44", "$10.19"] },
+        { label: "2 Color Imprint", prices: ["$25.21", "$19.52", "$15.39", "$11.86", "$11.55", "$11.26", "$11.12", "$10.84"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$26.39", "$20.70", "$16.54", "$13.24", "$12.89", "$12.57", "$12.41", "$12.11"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$23.37", "$17.97", "$14.05", "$10.58", "$10.31", "$10.05", "$9.92", "$9.68"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb291",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Beau Water Bottle with Handle - 20 oz",
+  code: "IBSB291",
+  slug: "beau-water-bottle-with-handle-20-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '8" H x 3" W',
+  imprint: '3" W x 3" H',
+  hideGusset: true,
+  price: 4.06,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Light Pink.webp",
+  description: "20 oz Beau water bottle with a handle, perfect for easy carrying and hydration on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Clear.webp" },
+    { name: "Light Pink", hex: "#FFB6C1", image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Light Pink.webp" },
+    { name: "Mint", hex: "#98FF98", image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Mint.webp" },
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Light Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Mint.webp",
+    "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Smoke.webp",
+    "assets/assets/images/products/sports bottles/IBSB291/IBSB291-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB291",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "4.41 lbs",
+        boxDims: '16.54" L x 16.54" W x 8.66" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.27", "$6.60", "$5.39", "$4.67", "$4.55", "$4.43", "$4.38", "$4.27"] },
+        { label: "2 Color Imprint", prices: ["$8.89", "$7.21", "$5.99", "$5.39", "$5.25", "$5.12", "$5.05", "$4.93"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.06", "$8.39", "$7.14", "$6.77", "$6.59", "$6.43", "$6.35", "$6.19"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.86", "$6.27", "$5.12", "$4.44", "$4.32", "$4.22", "$4.16", "$4.06"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb293",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Athlete Plastic Water Bottle - 60 oz",
+  code: "IBSB293",
+  slug: "athlete-plastic-water-bottle-60-oz",
+  category: "Sports Bottles",
+  material: "Polypropylene",
+  size: '4.25” W x 11.25” H',
+  imprint: '1 Color: 2.50"W x 4.00"H | 2+Full Color : 3.00"W x 4.00"H',
+  hideGusset: true,
+  price: 3.83,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Smoke.webp",
+  description: "60 oz Athlete plastic water bottle, perfect for staying hydrated during long workouts.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Clear.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Grey.webp" },
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Smoke.webp",
+    "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Grey.webp",
+    "assets/assets/images/products/sports bottles/IBSB293/IBSB293-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "60 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB293",
+    material: "Polypropylene",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "5.22 lbs",
+        boxDims: '29.53" L x 15.75" W x 8.27" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.66", "$10.22", "$9.26", "$8.81", "$8.58", "$8.36", "$8.26", "$8.06"] },
+        { label: "2 Color Imprint", prices: ["$12.27", "$10.83", "$9.86", "$9.53", "$9.28", "$9.05", "$8.93", "$8.71"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$13.45", "$12.01", "$11.01", "$10.91", "$10.62", "$10.36", "$10.23", "$9.98"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.54", "$4.86", "$4.40", "$4.19", "$4.08", "$3.98", "$3.93", "$3.83"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb28",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Push Cap Plastic Water Bottle - 28 oz",
+  code: "IBSB28",
+  featureImage: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Featured.webp",
+  slug: "push-cap-plastic-water-bottle-28-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '9.8" H x 2.8" W x 2.25"Brim',
+  imprint: 'Imprint Area (Bottom): 3.00”W x 3.00”H',
+  hideGusset: true,
+  price: 1.66,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp",
+  description: "28 oz plastic water bottle with a push cap and ridged cap design, perfect for on-the-go hydration.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Black.webp" },
+    { name: "Frosted", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Frosted.webp" },
+    { name: "Granite", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Granite.webp" },
+    { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Light Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Navy Blue.webp" },
+    { name: "Neon Green", hex: "#39FF14", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Pink.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Orange.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Red.webp" },
+    { name: "Reflex Blue", hex: "#4169E1", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Reflex Blue.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Silver.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-White.webp" },
+    { name: "Yellow", hex: "#FFD700", image: "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Yellow.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Frosted.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Granite.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Light Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Navy Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Neon Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Orange.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Purple.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Reflex Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Yellow.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB28/IBSB28-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "28 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB28",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "14 lbs",
+        boxDims: '24" x 18" x 20"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.01", "$5.39", "$4.21", "$1.91", "$1.86", "$1.81", "$1.79", "$1.75"] },
+        { label: "2 Color Imprint", prices: ["$7.62", "$6.00", "$4.81", "$2.63", "$2.56", "$2.49", "$2.46", "$2.40"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.80", "$7.18", "$5.96", "$4.01", "$3.90", "$3.81", "$3.76", "$3.67"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.66", "$5.12", "$4.00", "$1.81", "$1.76", "$1.72", "$1.70", "$1.66"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb600",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "2-in-1 Cool Down Sports Kit",
+  code: "IBSB600",
+  slug: "2-in-1-cool-down-sports-kit",
+  category: "Sports Bottles",
+  material: "Bottle: AS Plastic; Towel: Polyester",
+  size: '2.5” W x 6.75” H',
+  imprint: '2” W x 2” H',
+  hideGusset: true,
+  price: 5.31,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Blue.webp",
+  description: "Sports kit with a cooling towel and clear bottle holder, featuring a phone holder at the bottom. Bottle holds 350 ml (11.83 oz).",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Blue.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Grey.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB600/IBSB600-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Grey.webp",
+    "assets/assets/images/products/sports bottles/IBSB600/IBSB600-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB600/IBSB600-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "350 ml (11.83 oz)",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB600",
+    material: "Bottle: AS Plastic; Towel: Polyester",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "18.1 lbs",
+        boxDims: '15.16"L x 15.35"W x 15.16"H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.79", "$7.56", "$6.85", "$6.11", "$5.95", "$5.80", "$5.73", "$5.59"] },
+        { label: "2 Color Imprint", prices: ["$9.40", "$8.17", "$7.45", "$6.83", "$6.65", "$6.48", "$6.40", "$6.25"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.58", "$9.35", "$8.60", "$8.21", "$7.99", "$7.79", "$7.70", "$7.51"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.35", "$7.18", "$6.51", "$5.81", "$5.66", "$5.51", "$5.45", "$5.31"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb334",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Ransom Water Bottle with Strap - 17 oz",
+  code: "IBSB334",
+  slug: "ransom-water-bottle-with-strap-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '2.75”W x 7.80”H',
+  imprint: '2.5” W x 4” H',
+  hideGusset: true,
+  price: 14.36,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Blue.webp",
+  description: "17 oz double-wall vacuum insulated stainless steel water bottle with a plastic lid, stainless steel wrap, and carrying strap.",
+  popular: false,
+
+  colors: [
+    { name: "Army Green", hex: "#4B5320", image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Army Green.webp" },
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Black.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Blue.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Army Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB334/IBSB334-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB334",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "17.64 lbs",
+        boxDims: '16.54" L x 16.54" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$19.38", "$18.46", "$16.29", "$16.52", "$16.09", "$15.69", "$15.49", "$15.11"] },
+        { label: "2 Color Imprint", prices: ["$19.99", "$19.07", "$16.89", "$17.24", "$16.80", "$16.37", "$16.17", "$15.77"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$21.17", "$20.25", "$18.04", "$18.62", "$18.14", "$17.68", "$17.46", "$17.03"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$18.41", "$17.54", "$15.48", "$15.70", "$15.29", "$14.90", "$14.72", "$14.36"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
 },
 {
   id: "ibsb252",
@@ -41296,90 +44157,526 @@ pricing: {
         secondSideImprint: "$1.00 (G) for Any Amount of Colors"
     }
 },
+
 {
-    id: "ibsb57",
-    isBelpromo: true,
-    templatesAvailable: false,
-    name: "Winslow Stainless Steel Water Jug - 64 oz",
-    code: "IBSB57",
-    slug: "winslow-stainless-steel-water-jug-64-oz",
-    category: "Sports Bottles",
+  id: "ibsb57",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Winslow Stainless Steel Water Jug - 64 oz",
+  code: "IBSB57",
+  slug: "winslow-stainless-steel-water-jug-64-oz",
+  category: "Sports Bottles",
+  material: "Tritan Plastic / Stainless Steel",
+  size: '4.5" W x 8.25" H x 4.75" D',
+  imprint: '3" W x 3" H',
+  hideGusset: true,
+  price: 33.46,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp",
+  description: "64 oz double-wall stainless steel water jug with a Tritan screw-on lid, press-in button, flip lid lock, and carrying handle.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB57/IBSB57-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "64 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB57",
     material: "Tritan Plastic / Stainless Steel",
-    size: '4.5" W x 8.25" H x 4.75" D',
-    imprint: '3" W x 3" H',
-    hideGusset: true,
-    price: 39.03,
-    originalPrice: 50.00,
-    image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp",
-    description: "64 oz double-wall stainless steel water jug with a Tritan screw-on lid, press-in button, flip lid lock, and carrying handle.",
-    popular: false,
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "4 pcs",
+        boxWeight: "8.97 lbs",
+        boxDims: '12.60" x 11.02" x 11.81"'
+      }
+    ]
+  },
 
-    colors: [
-        { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp" },
-        { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB57/IBSB57-White.webp" }
-    ],
-
-    images: [
-        "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Black.webp",
-        "assets/assets/images/products/sports bottles/IBSB57/IBSB57-White.webp",
-        "assets/assets/images/products/sports bottles/IBSB57/IBSB57-Promo1.webp"
-    ],
-
-    specs: {
-        weight: "64 oz",
-        imprintPlacement: "Front Side, Back Side or Both Side",
-        specSample: "Free Spec Sample with Free Ground Shipping",
-        itemNo: "IBSB57",
-        material: "Tritan Plastic / Stainless Steel",
-        printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-        packagingOptions: [
-            {
-                type: "Case",
-                qtyPerBox: "4 pcs",
-                boxWeight: "8.97 lbs",
-                boxDims: '12.60" x 11.02" x 11.81"'
-            }
-        ]
-    },
-
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$41.09", "$50.53", "$46.97", "$44.67", "$41.93", "$41.08"] },
-                { label: "2 Color Imprint", prices: ["$41.75", "$51.37", "$47.78", "$45.47", "$42.71", "$41.84"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$43.01", "$52.98", "$49.33", "$47.00", "$44.20", "$43.32"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$39.03", "$48.01", "$44.62", "$42.44", "$39.83", "$39.03"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
-    },
-
-    additionalCharges: {
+  pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$42.19", "$39.53", "$39.09", "$38.51", "$37.51", "$36.56", "$36.10", "$35.22"] },
+            { label: "2 Color Imprint", prices: ["$42.80", "$40.14", "$39.72", "$39.23", "$38.21", "$37.24", "$36.78", "$35.88"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$43.98", "$41.32", "$40.92", "$40.61", "$39.55", "$38.55", "$38.07", "$37.14"] },
+            { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
         setupCharge: "$56.25 (V)",
-        repeatSetup: "Free",
-        pmsMatch: "We only offer close Match or contact us for standard PMS colors",
-        lessThanMinimum: "Call for pricing",
-        colorChangeFee: "$18.75 (V)",
-        sampleProof: "Contact for pricing",
-        artworkCharges: "$75.00 (V) / Hour",
-        secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$40.08", "$37.55", "$37.13", "$36.59", "$35.64", "$34.74", "$34.30", "$33.46"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb33",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "HDPE Plastic Water Bottle with Sipper Lid - 32 oz",
+  code: "IBSB33",
+  slug: "hdpe-plastic-water-bottle-with-sipper-lid-32-oz",
+  category: "Sports Bottles",
+  material: "HDPE Plastic",
+  size: '7.75" H x 3" W x 2" Brim',
+  imprint: '1 Color Imprint Area: 3.00" W x 3.50" H | 2+ Colors Imprint Area: 3.00" W x 4.00" H',
+  hideGusset: true,
+  price: 1.22,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Red.webp",
+  description: "32 oz HDPE plastic water bottle with a sipper lid, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Black.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Clear.webp" },
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Neon Orange.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Neon Pink.webp" },
+    { name: "Trans Aqua", hex: "#00FFFF", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Aqua.webp" },
+    { name: "Trans Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Blue.webp" },
+    { name: "Trans Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Neon Orange.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Neon Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Aqua.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Trans Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB33/IBSB33-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB33",
+    material: "HDPE Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "14 lbs",
+        boxDims: '29” x 19” x 19”'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.24", "$4.87", "$3.65", "$2.81", "$2.74", "$2.67", "$2.63", "$2.57"] },
+        { label: "2 Color Imprint", prices: ["$6.85", "$5.48", "$4.25", "$3.53", "$3.44", "$3.35", "$3.31", "$3.23"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.03", "$6.66", "$5.40", "$4.91", "$4.78", "$4.66", "$4.60", "$4.49"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.97", "$2.31", "$1.73", "$1.33", "$1.30", "$1.26", "$1.25", "$1.22"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb064",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Lenexa Plastic Water Bottle - 34 oz",
+  code: "IBSB064",
+  slug: "lenexa-plastic-water-bottle-34-oz",
+  category: "Sports Bottles",
+  material: "Plastic PET",
+  size: '3"W x 8.5"H',
+  imprint: '2.5" W x 4" H',
+  hideGusset: true,
+  price: 1.76,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Red.webp",
+  description: "34 oz Lenexa plastic water bottle, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Clear.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB064/IBSB064-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "34 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB064",
+    material: "Plastic PET",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "56 pcs",
+        boxWeight: "11 lbs",
+        boxDims: '23" x 22" x 15"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.31", "$6.09", "$4.95", "$4.03", "$3.93", "$3.83", "$3.78", "$3.69"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$3.48", "$2.89", "$2.35", "$1.92", "$1.87", "$1.82", "$1.80", "$1.76"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb153",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Aluminum Water Bottle with Snap Lid - 25 oz",
+  code: "IBSB153",
+  featureImage: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Featured.webp",
+  slug: "aluminum-water-bottle-with-snap-lid-25-oz",
+  category: "Sports Bottles",
+  material: "Aluminum",
+  size: '2.95"w x 8"h',
+  imprint: '1+ Colors: 3.00”W x 4.00"H',
+  hideGusset: true,
+  price: 5.73,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Red.webp",
+  description: "25 oz aluminum water bottle with a snap lid, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Blue.webp" },
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Charcoal.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Charcoal.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Promo2.webp",
+    "assets/assets/images/products/sports bottles/IBSB153/IBSB153-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB153",
+    material: "Aluminum",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "9.3 lbs",
+        boxDims: '15.75" L x 15.75" W x 11.02" H'
+      }
+    ]
+  },
+
+ pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$16.76", "$12.88", "$9.73", "$6.59", "$6.42", "$6.25", "$6.18", "$6.03"] },
+            { label: "2 Color Imprint", prices: ["$17.38", "$13.49", "$10.33", "$7.31", "$7.12", "$6.94", "$6.85", "$6.68"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$18.55", "$14.67", "$11.48", "$8.69", "$8.46", "$8.25", "$8.15", "$7.95"] },
+            { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$15.92", "$12.23", "$9.24", "$6.26", "$6.10", "$5.95", "$5.87", "$5.73"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb003",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "4-Piece Straw Pack with Brush",
+  code: "IBSB003",
+  slug: "4-piece-straw-pack-with-brush",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: 'Box: 4.5" W x 9" H | Straw: 9” L x 0.25” W',
+  imprint: 'N/A',
+  hideGusset: true,
+  price: 2.17,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Pack.webp",
+  description: "4-piece stainless steel straw pack with a cleaning brush, perfect for eco-friendly sipping on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Pack", hex: "#808080", image: "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Pack.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Pack.webp",
+    "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Promo2.webp",
+    "assets/assets/images/products/sports bottles/IBSB003/IBSB003-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "N/A",
+    imprintPlacement: "N/A",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB003",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "N/A",
+        boxWeight: "12.1 lbs",
+        boxDims: '13.78"L x 10.63"W x 14.17"H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.10", "$4.08", "$2.99", "$2.60", "$2.54", "$2.47", "$2.22", "$2.17"] }
+      ],
+      priceIncludes: "Blank",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb141",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Sicilia Stainless Steel Sports Water Bottle - 27 oz",
+  code: "IBSB141",
+  slug: "sicilia-stainless-steel-sports-water-bottle-27-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '9 1/2" H x 2 5/8" W',
+  imprint: '1+ Colors: 2.50”w x 4.00”h',
+  hideGusset: true,
+  price: 9.25,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Blue.webp",
+  description: "27 oz Sicilia stainless steel sports water bottle, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Red.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Silver.webp",
+    "assets/assets/images/products/sports bottles/IBSB141/IBSB141-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "27 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB141",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "11 lbs",
+        boxDims: '16.14" L x 16.14" W x 10.24" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$21.73", "$16.72", "$13.09", "$10.64", "$10.37", "$10.11", "$9.98", "$9.74"] },
+        { label: "2 Color Imprint", prices: ["$22.35", "$17.34", "$13.69", "$11.36", "$11.07", "$10.79", "$10.65", "$10.39"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$23.52", "$18.51", "$14.84", "$12.74", "$12.41", "$12.10", "$11.95", "$11.66"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$20.65", "$15.88", "$12.44", "$10.12", "$9.85", "$9.60", "$9.48", "$9.25"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
 },
 {
     id: "ibsb2463",
@@ -41424,33 +44721,32 @@ pricing: {
         ]
     },
 
-    pricing: {
-        spot: {
-            label: "PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "1 Color Imprint", prices: ["$5.70", "$6.12", "$4.63", "$4.51", "$3.95", "$2.87"] },
-                { label: "2 Color Imprint", prices: ["$6.36", "$6.96", "$5.44", "$5.31", "$4.73", "$3.64"] },
-                { label: "Colors - Full Color - 1 Location", prices: ["$7.62", "$8.57", "$6.99", "$6.84", "$6.23", "$5.11"] },
-                { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-            ],
-            priceIncludes: "1 Location",
-            printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-            leadTime: "5-7 Business Days after Art Approval",
-            setupCharge: "$56.25 (V)",
-            repeatSetup: "Free"
-        },
-        blank: {
-            label: "BLANK PRICING (USD)",
-            quantities: [50, 100, 250, 500, 1000, 2500],
-            rows: [
-                { label: "Blank", prices: ["$5.41", "$5.81", "$4.40", "$4.28", "$3.76", "$2.73"] }
-            ],
-            priceIncludes: "Blank",
-            leadTime: "Within 2 to 3 Business Days",
-            moq: "12 Pcs - Pls contact us for pricing"
-        }
+      pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.63", "$6.64", "$5.18", "$2.69", "$2.62", "$2.55", "$2.52", "$2.46"] },
+        { label: "2 Color Imprint", prices: ["$9.25", "$7.25", "$5.78", "$3.41", "$3.32", "$3.24", "$3.20", "$3.12"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.42", "$8.43", "$6.93", "$4.79", "$4.66", "$4.55", "$4.49", "$4.38"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
     },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.20", "$6.31", "$4.92", "$2.56", "$2.49", "$2.43", "$2.40", "$2.34"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
 
     additionalCharges: {
         setupCharge: "$56.25 (V)",
@@ -42084,33 +45380,33 @@ pricing: {
     ]
   },
 
-  pricing: {
+ pricing: {
     spot: {
-      label: "PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "1 Color Imprint", prices: ["$10.70", "$8.21", "$6.43", "$6.85", "$6.67", "$6.51", "$6.42", "$6.27"] },
-        { label: "2 Color Imprint", prices: ["$11.31", "$8.83", "$7.03", "$7.57", "$7.38", "$7.19", "$7.10", "$6.93"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$12.49", "$10.00", "$8.18", "$8.95", "$8.72", "$8.50", "$8.39", "$8.19"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
-      ],
-      priceIncludes: "1 Location",
-      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
-      leadTime: "5-7 Business Days after Art Approval",
-      setupCharge: "$56.25 (V)",
-      repeatSetup: "Free"
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$10.70", "$8.21", "$7.23", "$6.85", "$6.67", "$6.51", "$6.42", "$6.27"] },
+            { label: "2 Color Imprint", prices: ["$11.31", "$8.83", "$7.91", "$7.57", "$7.38", "$7.19", "$7.10", "$6.93"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$12.49", "$10.00", "$9.20", "$8.95", "$8.72", "$8.50", "$8.39", "$8.19"] },
+            { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
     },
     blank: {
-      label: "BLANK PRICING (USD)",
-      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
-      rows: [
-        { label: "Blank", prices: ["$10.17", "$7.80", "$6.11", "$6.50", "$6.34", "$6.17", "$6.10", "$5.95"] }
-      ],
-      priceIncludes: "Blank",
-      leadTime: "Within 2 to 3 Business Days",
-      moq: "12 Pcs - Pls contact us for pricing"
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$10.17", "$7.80", "$6.87", "$6.50", "$6.34", "$6.17", "$6.10", "$5.95"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
     }
-  },
+},
 
   additionalCharges: {
     setupCharge: "$56.25 (V)",
@@ -42288,6 +45584,97 @@ pricing: {
       quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
         { label: "Blank", prices: ["$6.70", "$5.49", "$4.42", "$3.06", "$2.98", "$2.91", "$2.87", "$2.80"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsbw323",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Genie Plastic Water Bottle with Strap - 17 oz",
+  code: "IBSBW323",
+  featureImage: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Featured.webp",
+  slug: "genie-plastic-water-bottle-with-strap-17-oz",
+  category: "Sports Bottles",
+  material: "AS Plastic",
+  size: '8.7" H x 2.5" W',
+  imprint: '3.00" W x 3.00" H',
+  hideGusset: true,
+  price: 4.06,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Lime Green.webp",
+  description: "17 oz BPA-free AS plastic water bottle with a sleek modern design and carrying strap. Hand wash only.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Clear.webp" },
+    { name: "Lime Green", hex: "#84CC16", image: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Lime Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Lime Green.webp",
+    "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSBW323/IBSBW323-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSBW323",
+    material: "AS Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "11.8 lbs",
+        boxDims: '23.62" L x 18.9" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.59", "$8.17", "$6.90", "$4.67", "$4.55", "$4.43", "$4.38", "$4.27"] },
+        { label: "2 Color Imprint", prices: ["$11.20", "$8.79", "$7.50", "$5.39", "$5.25", "$5.12", "$5.05", "$4.93"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$12.38", "$9.96", "$8.65", "$6.77", "$6.59", "$6.43", "$6.35", "$6.19"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$10.05", "$7.76", "$6.56", "$4.44", "$4.32", "$4.22", "$4.16", "$4.06"] }
       ],
       priceIncludes: "Blank",
       leadTime: "Within 2 to 3 Business Days",
@@ -42574,6 +45961,105 @@ pricing: {
   }
 },
 {
+  id: "ibsb271",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Posh Stainless Steel Water Bottle - 20 oz",
+  code: "IBSB271",
+  featureImage: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Featured.webp",
+  slug: "posh-stainless-steel-water-bottle-20-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '2.75”W x 10”H',
+  imprint: '2.75"w x 3.00"h',
+  hideGusset: true,
+  price: 14.78,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp",
+  description: "20 oz double-wall vacuum insulated stainless steel water bottle with a spill-proof screw-on cap and matte color finish.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Black.webp" },
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Charcoal.webp" },
+    { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Blue.webp" },
+    { name: "Light Pink", hex: "#FFB6C1", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Navy Blue.webp" },
+    { name: "Saige", hex: "#8A9A5B", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Saige.webp" },
+    { name: "Slate", hex: "#6A5ACD", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Slate.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB271/IBSB271-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Pink.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Charcoal.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Light Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Navy Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Saige.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Slate.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Promo1.webp",
+    "assets/assets/images/products/sports bottles/IBSB271/IBSB271-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB271",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "16.53 lbs",
+        boxDims: '15.35" L x 15.35" W x 11.42" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+        label: "PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "1 Color Imprint", prices: ["$24.17", "$19.62", "$16.85", "$16.79", "$16.57", "$16.15", "$15.95", "$15.56"] },
+            { label: "2 Color Imprint", prices: ["$24.78", "$20.23", "$17.98", "$17.50", "$17.28", "$16.84", "$16.63", "$16.22"] },
+            { label: "Colors - Full Color - 1 Location", prices: ["$25.96", "$21.41", "$19.30", "$18.86", "$18.62", "$18.15", "$17.92", "$17.48"] },
+            { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        ],
+        priceIncludes: "1 Location",
+        printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+        leadTime: "5-7 Business Days after Art Approval",
+        setupCharge: "$56.25 (V)",
+        repeatSetup: "Free"
+    },
+    blank: {
+        label: "BLANK PRICING (USD)",
+        quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+        rows: [
+            { label: "Blank", prices: ["$22.96", "$18.63", "$16.01", "$15.95", "$15.74", "$15.35", "$15.15", "$14.78"] }
+        ],
+        priceIncludes: "Blank",
+        leadTime: "Within 2 to 3 Business Days",
+        moq: "12 Pcs - Pls contact us for pricing"
+    }
+},
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
   id: "ibsb232",
   isBelpromo: true,
   templatesAvailable: false,
@@ -42665,6 +46151,432 @@ pricing: {
   }
 },
 {
+  id: "ibsb233",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Vacuum Insulated Water Bottle with Carrying Strap - 17 oz",
+  code: "IBSB233",
+  slug: "vacuum-insulated-water-bottle-with-carrying-strap-17-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '9"H x 2.5" W',
+  imprint: '3.00" W x 3.00" H',
+  hideGusset: true,
+  price: 5.62,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB233/IBSB233-Black.webp",
+  description: "17 oz vacuum insulated stainless steel water bottle with a carrying strap, perfect for on-the-go hydration.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB233/IBSB233-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB233/IBSB233-Black.webp"
+  ],
+
+  specs: {
+    weight: "17 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB233",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "19.2 lbs",
+        boxDims: '14.96" L x 14.96" W x 9.84" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$13.29", "$10.32", "$7.99", "$6.47", "$6.30", "$6.14", "$6.06", "$5.92"] },
+        { label: "2 Color Imprint", prices: ["$13.90", "$10.93", "$8.59", "$7.19", "$7.00", "$6.82", "$6.74", "$6.57"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$15.08", "$12.11", "$9.74", "$8.57", "$8.35", "$8.13", "$8.03", "$7.84"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$12.62", "$9.81", "$7.59", "$6.14", "$5.98", "$5.83", "$5.76", "$5.62"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb119",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Water Bottle - 24 oz",
+  code: "IBSB119",
+  slug: "plastic-water-bottle-24-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '9" H x 2.5" Diameter',
+  imprint: '2.50" W x 4.00" H',
+  hideGusset: true,
+  price: 3.41,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Blue.webp",
+  description: "24 oz slim translucent plastic water bottle with a screw-on lid, flip-top mechanism, and inside straw. BPA free.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Blue.webp" },
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Charcoal.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Clear.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Green.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Charcoal.webp",
+    "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Green.webp",
+    "assets/assets/images/products/sports bottles/IBSB119/IBSB119-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB119",
+    material: "Plastic PETG",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "8.7 lbs",
+        boxDims: '14.96" L x 14.96" W x 10.63" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.25", "$8.08", "$7.70", "$4.15", "$4.04", "$3.94", "$3.89", "$3.80"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.04", "$9.87", "$9.45", "$6.25", "$6.09", "$5.94", "$5.86", "$5.72"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.43", "$7.27", "$6.93", "$3.73", "$3.64", "$3.54", "$3.50", "$3.41"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb144",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Sports Water Bottle with Straw - 19 oz",
+  code: "IBSB144",
+  slug: "sports-water-bottle-with-straw-19-oz",
+  category: "Sports Bottles",
+  material: "Plastic PETG",
+  size: '10" H x 3" W',
+  imprint: '1 Color: 2.50”W x 4.25”H | Full Color Imprint: 2.50" W x 4.00" H',
+  hideGusset: true,
+  price: 8.12,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Red.webp",
+  description: "19 oz plastic sports water bottle with a straw, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Clear.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Blue.webp",
+    "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Clear.webp",
+    "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Orange.webp",
+    "assets/assets/images/products/sports bottles/IBSB144/IBSB144-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "19 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB144",
+    material: "Plastic PETG",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "14.8 lbs",
+        boxDims: '21.65" L x 15.75" W x 11.42" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$22.24", "$17.13", "$13.35", "$9.35", "$9.11", "$8.87", "$8.76", "$8.55"] },
+        { label: "2 Color Imprint", prices: ["$22.86", "$17.74", "$13.95", "$10.07", "$9.81", "$9.56", "$9.44", "$9.21"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$24.03", "$18.92", "$15.10", "$11.45", "$11.15", "$10.87", "$10.73", "$10.47"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$21.13", "$16.27", "$12.68", "$8.88", "$8.65", "$8.43", "$8.33", "$8.12"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb142",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Sports Bottle with Push Top - 26 oz",
+  code: "IBSB142",
+  slug: "plastic-sports-bottle-with-push-top-26-oz",
+  category: "Sports Bottles",
+  material: "Plastic",
+  size: '2.25" W x 9.25" H',
+  imprint: '2.25" W x 2.25" H',
+  hideGusset: true,
+  price: 1.11,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB142/IBSB142-White.webp",
+  description: "26 oz plastic sports bottle with a push top, perfect for staying hydrated on the go.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB142/IBSB142-Black.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/sports bottles/IBSB142/IBSB142-Red.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/sports bottles/IBSB142/IBSB142-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB142/IBSB142-White.webp",
+    "assets/assets/images/products/sports bottles/IBSB142/IBSB142-Black.webp",
+    "assets/assets/images/products/sports bottles/IBSB142/IBSB142-Red.webp",
+    "assets/assets/images/products/sports bottles/IBSB142/IBSB142-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "26 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB142",
+    material: "Plastic",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "9.4 lbs",
+        boxDims: '14.96" L x 14.96" W x 20.47" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.55", "$5.03", "$3.93", "$2.56", "$2.49", "$2.43", "$2.40", "$2.34"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$3.11", "$2.39", "$1.87", "$1.21", "$1.18", "$1.15", "$1.14", "$1.11"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsb26",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Double Wall Stainless Steel Bottle - 18 oz",
+  code: "IBSB26",
+  slug: "double-wall-stainless-steel-bottle-18-oz",
+  category: "Sports Bottles",
+  material: "Stainless Steel",
+  size: '10" H x 3" W',
+  imprint: '1 Color Imprint Area: 3.00" W x 3.50" H | 2+ Colors Imprint Area: 3.00" W x 3.50" H',
+  hideGusset: true,
+  price: 17.02,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/sports bottles/IBSB26/IBSB26-Black.webp",
+  description: "18 oz double wall stainless steel bottle, perfect for keeping your drinks hot or cold.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#1C1C1C", image: "assets/assets/images/products/sports bottles/IBSB26/IBSB26-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/sports bottles/IBSB26/IBSB26-Black.webp"
+  ],
+
+  specs: {
+    weight: "18 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSB26",
+    material: "Stainless Steel",
+    printMethod: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "22.5 lbs",
+        boxDims: '16.93" L x 16.93" W x 11.81" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$37.07", "$28.52", "$22.39", "$19.60", "$19.09", "$18.60", "$18.37", "$17.92"] },
+        { label: "2 Color Imprint", prices: ["$37.69", "$29.14", "$22.99", "$20.32", "$19.79", "$19.29", "$19.05", "$18.58"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$38.86", "$30.31", "$24.14", "$21.70", "$21.13", "$20.60", "$20.34", "$19.84"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$35.22", "$27.10", "$21.27", "$18.61", "$18.13", "$17.67", "$17.45", "$17.02"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
   id: "ibsb337",
   isBelpromo: true,
   templatesAvailable: false,
@@ -42708,15 +46620,14 @@ pricing: {
     ]
   },
 
-  pricing: {
+   pricing: {
     spot: {
       label: "PRICING (USD)",
       quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
         { label: "1 Color Imprint", prices: ["$18.23", "$16.04", "$14.96", "$14.76", "$14.38", "$14.01", "$13.84", "$13.50"] },
         { label: "2 Color Imprint", prices: ["$18.84", "$16.65", "$15.56", "$15.48", "$15.08", "$14.70", "$14.51", "$14.16"] },
-        { label: "Colors - Full Color - 1 Location", prices: ["$20.01", "$17.83", "$16.71", "$16.86", "$16.42", "$16.01", "$15.81", "$15.42"] },
-        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+        { label: "Colors - Full Color - 1 Location", prices: ["$20.01", "$17.83", "$17.09", "$16.86", "$16.42", "$16.01", "$15.81", "$15.42"] }
       ],
       priceIncludes: "1 Location",
       printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
@@ -42825,6 +46736,7886 @@ pricing: {
       quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
       rows: [
         { label: "Blank", prices: ["$14.04", "$10.83", "$8.45", "$5.81", "$5.66", "$5.51", "$5.45", "$5.31"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Acyrlic Tumblers//
+{
+  id: "ibat254",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Moran Plastic Cocktail Ball with Straw - 15 oz",
+  code: "IBAT254",
+  slug: "moran-plastic-cocktail-ball-with-straw-15-oz",
+  category: "Acrylic Tumblers",
+  material: "Plastic",
+  size: '2" W x 4" H x 1" B',
+  imprint: '1.75" W x 1.25" H',
+  hideGusset: true,
+  price: 3.10,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/acrylic tumblers/IBAT254/IBAT254-Clear.webp",
+  description: "15 oz Moran plastic cocktail ball with a straw, perfect for serving fun and festive drinks.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/acrylic tumblers/IBAT254/IBAT254-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/acrylic tumblers/IBAT254/IBAT254-Clear.webp"
+  ],
+
+  specs: {
+    weight: "15 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBAT254",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "14.33 lbs",
+        boxDims: '21.06" x 21.06" x 17.32"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$5.88", "$5.37", "$4.75", "$3.56", "$3.47", "$3.38", "$3.34", "$3.26"] },
+        { label: "2 Color Imprint", prices: ["$6.49", "$5.98", "$5.35", "$4.28", "$4.17", "$4.07", "$4.02", "$3.92"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$7.67", "$7.16", "$6.50", "$5.66", "$5.52", "$5.38", "$5.31", "$5.18"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.58", "$5.10", "$4.51", "$3.38", "$3.30", "$3.21", "$3.17", "$3.10"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+
+//Stadium Cups Starts Here//
+{
+  id: "ibsc16m",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Color Changing Mood Stadium Cup - 16 oz",
+  code: "IBSC16M",
+  featureImage: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Featured.webp",
+  slug: "color-changing-mood-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene Plastic",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  imprint: '2.50"W x 2.50"H',
+  hideGusset: true,
+  price: 1.12,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Blue.webp",
+  description: "16 oz color-changing mood stadium cup, perfect for parties and events where the cup changes color with cold drinks.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Blue.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Green.webp" },
+    { name: "Magenta", hex: "#FF00FF", image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Magenta.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Magenta.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Orange.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Promo2.webp",
+    "assets/assets/images/products/stadium cups/IBSC16M/IBSC16M-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC16M",
+    material: "Polypropylene Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "19 lbs",
+        boxDims: '18.9" L x 15.75" W x 18.9" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$3.58", "$2.73", "$2.15", "$1.34", "$1.31", "$1.28", "$1.26", "$1.23", "$1.19"] },
+        { label: "2 Color Imprint", prices: ["$4.19", "$3.34", "$2.75", "$2.06", "$2.01", "$1.96", "$1.94", "$1.89", "$1.82"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$5.37", "$4.52", "$3.90", "$3.44", "$3.35", "$3.27", "$3.23", "$3.15", "$3.04"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$3.41", "$2.60", "$2.04", "$1.27", "$1.24", "$1.21", "$1.18", "$1.16", "$1.12"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibscff12",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Flex Frosted Plastic Stadium Cup - 12 oz",
+  code: "IBSCFF12",
+  slug: "flex-frosted-plastic-stadium-cup-12-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '4.25” H x 3” W x 2” B',
+  imprint: '2" H x 2.25" W',
+  hideGusset: true,
+  price: 0.95,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Blue.webp",
+  description: "12 oz Flex frosted plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Blue.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Green.webp" },
+    { name: "Natural", hex: "#F5F5DC", image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Natural.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Red.webp" },
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Smoke.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Green.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Natural.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Purple.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Smoke.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF12/IBSCFF12-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSCFF12",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "11 lbs",
+        boxDims: '17" x 14" x 17"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$4.08", "$2.04", "$1.74", "$1.14", "$1.11", "$1.08", "$1.07", "$1.04", "$1.01"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$3.88", "$1.93", "$1.65", "$1.08", "$1.05", "$1.03", "$1.01", "$0.99", "$0.95"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc12",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Stadium Cup - 12 oz",
+  code: "IBSC12",
+  featureImage: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Featured.webp",
+  slug: "plastic-stadium-cup-12-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '12 oz. | 4.25” H X 2.25” BASE X 3 1/16” RIM',
+  imprint: '2.25"W x 2.00"H',
+  hideGusset: true,
+  price: 0.66,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Black.webp",
+  description: "12 oz plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Black.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Clear.webp" },
+    { name: "Dark Green", hex: "#006400", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Dark Green.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Kelly Green.webp" },
+    { name: "Maroon", hex: "#800000", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Maroon.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Navy Blue.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Orange.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Red.webp" },
+    { name: "Reflex Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Reflex Blue.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-White.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Yellow.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Black.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Clear.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Dark Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Kelly Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Maroon.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Navy Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Orange.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Pink.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Purple.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Reflex Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-White.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Yellow.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Promo2.webp",
+    "assets/assets/images/products/stadium cups/IBSC12/IBSC12-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC12",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "16.53 lbs",
+        boxDims: '16"L x 12.75"W x 17.625"H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$1.96", "$1.51", "$1.19", "$0.78", "$0.76", "$0.75", "$0.74", "$0.72", "$0.69"] },
+        { label: "2 Color Imprint", prices: ["$2.58", "$2.13", "$1.79", "$1.50", "$1.46", "$1.42", "$1.41", "$1.37", "$1.32"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$3.75", "$3.30", "$2.94", "$2.88", "$2.81", "$2.73", "$2.70", "$2.63", "$2.54"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$1.86", "$1.44", "$1.13", "$0.74", "$0.73", "$0.72", "$0.70", "$0.68", "$0.66"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc22",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Stadium Cup - 22 oz",
+  code: "IBSC22",
+  featureImage: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Featured.webp",
+  slug: "plastic-stadium-cup-22-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '22 oz | 5.5” H X 2 7/16” BASE X 3 9/16” RIM',
+  imprint: '1 Color: 2.55"w x 3.5"h|| 2 Colors: 2.25"w x 2.25"h||Full Color: 2.5"w x 3"h',
+  hideGusset: true,
+  price: 0.75,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Black.webp",
+  description: "22 oz plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Black.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Kelly Green.webp" },
+    { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Light Blue.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Lime Green.webp" },
+    { name: "Maroon", hex: "#800000", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Maroon.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Navy Blue.webp" },
+    { name: "Neon Green", hex: "#39FF14", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Neon Green.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Neon Pink.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Orange.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Red.webp" },
+    { name: "Reflex Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Reflex Blue.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Silver.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/stadium cups/IBSC22/IBSC22-White.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/stadium cups/IBSC22/Yellow-304089-sc-22-yellow-zoom.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Black.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Kelly Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Light Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Lime Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Maroon.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Navy Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Neon Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Neon Pink.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Orange.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Purple.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Reflex Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Silver.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-White.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Promo2.webp",
+    "assets/assets/images/products/stadium cups/IBSC22/IBSC22-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "22 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC22",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "32 lbs",
+        boxDims: '19.49" L x 15.75" W x 18.9" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.20", "$1.69", "$1.39", "$0.90", "$0.88", "$0.85", "$0.83", "$0.82", "$0.79"] },
+        { label: "2 Color Imprint", prices: ["$2.81", "$2.30", "$1.99", "$1.62", "$1.58", "$1.54", "$1.52", "$1.48", "$1.43"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$3.99", "$3.48", "$3.14", "$3.00", "$2.92", "$2.85", "$2.81", "$2.74", "$2.65"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$2.09", "$1.61", "$1.32", "$0.85", "$0.83", "$0.81", "$0.80", "$0.78", "$0.75"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc24m",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Color Changing Mood Stadium Cup - 24 oz",
+  code: "IBSC24M",
+  slug: "color-changing-mood-stadium-cup-24-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene Plastic",
+  size: '3.75" W x 7" H x 2.75" B',
+  imprint: '2.5" W x 2.5" H',
+  hideGusset: true,
+  price: 0.75,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Orange.webp",
+  description: "24 oz color-changing mood stadium cup, perfect for parties and events where the cup changes color with cold drinks.",
+  popular: false,
+
+  colors: [
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Orange.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Pink.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Orange.webp",
+    "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Pink.webp",
+    "assets/assets/images/products/stadium cups/IBSC24M/IBSC24M-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "24 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC24M",
+    material: "Polypropylene Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "27.11 lbs",
+        boxDims: '20.47" x 20.47" x 12.60"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$4.18", "$3.12", "$2.49", "$1.79", "$1.74", "$1.70", "$1.68", "$1.64", "$1.58"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$1.98", "$1.48", "$1.18", "$0.85", "$0.83", "$0.81", "$0.80", "$0.78", "$0.75"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc16l",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Stadium Cup with Lid and Straw - 16 oz",
+  code: "IBSC16L",
+  featureImage: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Featured.webp",
+  slug: "plastic-stadium-cup-with-lid-and-straw-16-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  imprint: '2.50"W x 2.50"H',
+  hideGusset: true,
+  price: 1.30,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Red.webp", // Colorful default
+  description: "16 oz plastic stadium cup with a matching lid and straw, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Red.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Kelly Green.webp" },
+    { name: "Reflex Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Reflex Blue.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Yellow.webp" },
+    // Black aur Clear baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Black.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Kelly Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Reflex Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Yellow.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Black.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Clear.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Promo2.webp",
+    "assets/assets/images/products/stadium cups/IBSC16L/IBSC16L-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC16L",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "19 lbs",
+        boxDims: '18.9" L x 15.75" W x 18.9" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.97", "$2.30", "$1.79", "$1.55", "$1.51", "$1.47", "$1.45", "$1.42", "$1.37"] },
+        { label: "2 Color Imprint", prices: ["$3.58", "$2.91", "$2.39", "$2.27", "$2.21", "$2.15", "$2.13", "$2.07", "$2.00"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$4.76", "$4.09", "$3.54", "$3.65", "$3.55", "$3.46", "$3.42", "$3.34", "$3.22"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$2.82", "$2.19", "$1.70", "$1.48", "$1.44", "$1.40", "$1.38", "$1.35", "$1.30"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc04",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Party Cup Shot Glasses - 2 oz",
+  code: "IBSC04",
+  slug: "party-cup-shot-glasses-2-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '2.25" H x 2.25" Rim x 1.5" Base',
+  imprint: '1.25"W x 0.50"H (PAD PRINT)',
+  hideGusset: true,
+  price: 1.50,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC04/IBSC04-Red.webp",
+  description: "2 oz party cup shot glasses, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC04/IBSC04-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC04/IBSC04-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC04/IBSC04-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "2 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC04",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "300 pcs",
+        boxWeight: "15.2 lbs",
+        boxDims: '12.4" L x 7.87" W x 19.69" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$3.73", "$2.91", "$2.25", "$1.79", "$1.74", "$1.70", "$1.68", "$1.64", "$1.58"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$3.55", "$2.77", "$2.14", "$1.70", "$1.66", "$1.62", "$1.60", "$1.56", "$1.50"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc32",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Stadium Cup - 32 oz",
+  code: "IBSC32",
+  slug: "plastic-stadium-cup-32-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '32 oz | 6.75” H X 2 7/8” BASE X 3 15/16” RIM',
+  imprint: '2.5"W x 3.00"H',
+  hideGusset: true,
+  price: 1.13,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Orange.webp", // Colorful default
+  description: "32 oz plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Red.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Kelly Green.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Blue.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Yellow.webp" },
+    // Black aur White baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/stadium cups/IBSC32/IBSC32-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Orange.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Kelly Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Yellow.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Black.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-White.webp",
+    "assets/assets/images/products/stadium cups/IBSC32/IBSC32-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "32 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC32",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "240 pcs",
+        boxWeight: "18.19 lbs",
+        boxDims: '22.3125" L x 18.1875" W x 14.5" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$3.25", "$2.52", "$1.96", "$1.36", "$1.32", "$1.29", "$1.27", "$1.24", "$1.20"] },
+        { label: "2 Color Imprint", prices: ["$3.87", "$3.13", "$2.56", "$2.08", "$2.02", "$1.97", "$1.95", "$1.90", "$1.83"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$5.04", "$4.31", "$3.71", "$3.46", "$3.37", "$3.28", "$3.24", "$3.16", "$3.05"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$3.09", "$2.39", "$1.86", "$1.28", "$1.25", "$1.22", "$1.20", "$1.17", "$1.13"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibscff16",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Flex Frosted Plastic Stadium Cup - 16 oz",
+  code: "IBSCFF16",
+  featureImage: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Featured.webp",
+  slug: "flex-frosted-plastic-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  imprint: '1 to 2+ Color Imprint Area: 2.5"W x 2.5"H',
+  hideGusset: true,
+  price: 0.91,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Pink.webp", // Colorful default
+  description: "16 oz Flex frosted plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Pink.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Blue.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Green.webp" },
+    { name: "Gold", hex: "#FFD700", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Gold.webp" },
+    // Neutral/Dark baad me
+    { name: "Natural", hex: "#F5F5DC", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Natural.webp" },
+    { name: "Pearl White", hex: "#FDFBF7", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Pearl White.webp" },
+    { name: "Smoke", hex: "#708090", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Smoke.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Pink.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Green.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Gold.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Natural.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Pearl White.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Smoke.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Silver.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Promo2.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Promo3.webp",
+    "assets/assets/images/products/stadium cups/IBSCFF16/IBSCFF16-Promo4.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSCFF16",
+    material: "Polypropylene",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "21.93 lbs",
+        boxDims: '18.125" L x 14.5" W x 15.25" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.54", "$2.29", "$1.91", "$1.09", "$1.06", "$1.04", "$1.02", "$1.00", "$0.96"] },
+        { label: "2 Color Imprint", prices: ["$3.15", "$2.90", "$2.51", "$1.81", "$1.76", "$1.72", "$1.70", "$1.66", "$1.60"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$4.33", "$4.08", "$3.66", "$3.19", "$3.11", "$3.03", "$2.99", "$2.92", "$2.82"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500, 5000],
+      rows: [
+        { label: "Blank", prices: ["$2.41", "$2.18", "$1.81", "$1.03", "$1.01", "$0.98", "$0.97", "$0.94", "$0.91"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc16",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Reusable Plastic Stadium Cup - 16 oz",
+  code: "IBSC16",
+  featureImage: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Featured.webp",
+  slug: "reusable-plastic-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Plastic",
+  size: '16 oz | 4 7/16” H X 2 9/16” BASE X 3.5” RIM',
+  imprint: '1 Color: 3.75"w x 2.75"h || Full Color: 2.5"W x 2.5"h (no wrap size)',
+  hideGusset: true,
+  price: 0.74,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Coral.webp", // Colorful default
+  description: "16 oz reusable plastic stadium cup, perfect for parties, events, and promotional giveaways.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Coral", hex: "#FF7F50", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Coral.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Blue.webp" },
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Orange.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Neon Pink.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Lime Green.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Kelly Green.webp" },
+    { name: "Dark Green", hex: "#006400", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Dark Green.webp" },
+    { name: "Light Blue", hex: "#ADD8E6", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Light Blue.webp" },
+    { name: "Robin Blue", hex: "#00CCCC", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Robin Blue.webp" },
+    { name: "Teal", hex: "#008080", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Teal.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Purple.webp" },
+    { name: "Maroon", hex: "#800000", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Maroon.webp" },
+    { name: "Gold", hex: "#FFD700", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Gold.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Yellow.webp" },
+    { name: "Bright Yellow", hex: "#FFFF00", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Bright Yellow.webp" },
+    { name: "Mint Green", hex: "#98FF98", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Mint Green.webp" },
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Silver.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Navy Blue.webp" },
+    // Black, White, Clear baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-White.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Coral.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Red.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Orange.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Neon Pink.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Lime Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Kelly Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Dark Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Light Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Robin Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Teal.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Purple.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Maroon.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Gold.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Yellow.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Bright Yellow.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Mint Green.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Silver.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Navy Blue.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Black.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-White.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Clear.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Promo2.webp",
+    "assets/assets/images/products/stadium cups/IBSC16/IBSC16-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC16",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "19 lbs",
+        boxDims: '18.9" L x 15.75" W x 18.9" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016, 5000],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.71", "$2.20", "$1.65", "$0.89", "$0.86", "$0.84", "$0.83", "$0.81", "$0.78"] },
+        { label: "2 Color Imprint", prices: ["$3.32", "$2.81", "$2.25", "$1.61", "$1.57", "$1.53", "$1.51", "$1.47", "$1.42"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$4.50", "$3.99", "$3.40", "$2.99", "$2.91", "$2.84", "$2.80", "$2.73", "$2.64"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016, 5000],
+      rows: [
+        { label: "Blank", prices: ["$2.58", "$2.09", "$1.57", "$0.84", "$0.82", "$0.80", "$0.79", "$0.77", "$0.74"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibsc013",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Stadium Cup - 16 oz",
+  code: "IBSC013",
+  slug: "full-color-stadium-cup-16-oz",
+  category: "Stadium Cups",
+  material: "Polypropylene (PP)",
+  size: '3.50" D x 4.25" H',
+  imprint: '10.00" L x 4.25" H',
+  hideGusset: true,
+  price: 1.32,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/stadium cups/IBSC013/IBSC013-Promo1.webp", // Colorful default
+  description: "16 oz full color stadium cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/stadium cups/IBSC013/IBSC013-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/stadium cups/IBSC013/IBSC013-Promo1.webp",
+    "assets/assets/images/products/stadium cups/IBSC013/IBSC013-White.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBSC013",
+    material: "Polypropylene (PP)",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "17 lbs",
+        boxDims: '20.00" L x 16.00" W x 12.00" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016, 5000],
+      rows: [
+        { label: "Full Color - 1 Location", prices: ["$1.89", "$1.79", "$1.65", "$1.50", "$1.46", "$1.42", "$1.41", "$1.37", "$1.32"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Can coolers Starts Here//
+{
+  id: "ibccepu",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Custom Collapsible Beer Can Cooler - 4mm",
+  code: "IBCCEPU",
+  featureImage: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Featured.webp",
+  slug: "custom-collapsible-beer-can-cooler-4mm",
+  category: "Can Coolers",
+  material: "Polyurethane Foam 4mm",
+  size: 'Holds most 12-16 oz. Cans, Longnecks, and Water Bottles | 4” W x 4” H x 2.5” B',
+  imprint: '1 Color: 2.75"w x 2.75"h || 2+ Colors: 2.75”W x 3”H',
+  hideGusset: true,
+  price: 0.74,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Coral.webp", // Colorful default
+  description: "Custom 4mm collapsible polyurethane foam can cooler, fits most 12-16 oz cans, longnecks, and water bottles.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Coral", hex: "#FF7F50", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Coral.webp" },
+    { name: "Fuchsia", hex: "#FF00FF", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Fuchsia.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Pink.webp" },
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Orange.webp" },
+    { name: "Neon Yellow", hex: "#FFFF00", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Yellow.webp" },
+    { name: "Texas Orange", hex: "#FF4500", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Texas Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Red.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Lime Green.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Kelly Green.webp" },
+    { name: "Forest Green", hex: "#228B22", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Forest Green.webp" },
+    { name: "Turquoise", hex: "#40E0D0", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Turquoise.webp" },
+    { name: "Neon Blue", hex: "#00BFFF", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Blue.webp" },
+    { name: "Robbins Egg Blue", hex: "#00CCCC", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Robins Egg Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Navy Blue.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Royal Blue.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Purple.webp" },
+    { name: "Burgundy", hex: "#800020", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Burgundy.webp" },
+    { name: "Mint", hex: "#98FF98", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Mint.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Yellow.webp" },
+    { name: "Camo1", hex: "#6B8E23", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Camo1.webp" },
+    { name: "Camo3", hex: "#556B2F", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Camo3.webp" },
+    { name: "Camo4", hex: "#8B7355", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Camo4.webp" },
+    // Neutral/Dark baad me
+    { name: "Charcoal", hex: "#36454F", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Charcoal.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Grey.webp" },
+    { name: "Khaki", hex: "#C3B091", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Khaki.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Coral.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Fuchsia.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Pink.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Yellow.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Texas Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Lime Green.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Kelly Green.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Forest Green.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Turquoise.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Neon Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Robins Egg Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Navy Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Royal Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Purple.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Burgundy.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Mint.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Yellow.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Camo1.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Camo3.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Camo4.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Charcoal.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Grey.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Khaki.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Black.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-White.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Promo1.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Promo2.webp",
+    "assets/assets/images/products/can coolers/IBCCEPU/IBCCEPU-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "4mm Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCEPU",
+    material: "Polyurethane Foam 4mm",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '14.96" L x 11.02" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$1.64", "$1.53", "$1.44", "$0.84", "$0.82", "$0.80", "$0.79", "$0.77"] },
+        { label: "2 Color Imprint", prices: ["$2.25", "$2.15", "$2.04", "$1.56", "$1.52", "$1.48", "$1.46", "$1.43"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$3.43", "$3.32", "$3.19", "$2.94", "$2.86", "$2.79", "$2.76", "$2.69"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$1.55", "$1.46", "$1.37", "$0.80", "$0.78", "$0.76", "$0.75", "$0.74"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccpuast",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Assorted Premium Collapsible Can Cooler - 4mm",
+  code: "IBCCPUAST",
+  featureImage: "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Featured.webp",
+  slug: "assorted-premium-collapsible-can-cooler-4mm",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Holds most 12-16 oz cans, Longnecks, and Water Bottles',
+  imprint: '1 Color: 2.75"w x 2.75"h || 2+ Colors: 2.75”W x 3”H',
+  hideGusset: true,
+  price: 0.77,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Assorted.webp", // Colorful assorted default
+  description: "Assorted premium 4mm collapsible polyurethane foam can cooler, fits most 12-16 oz cans, longnecks, and water bottles.",
+  popular: false,
+
+  colors: [
+    { name: "Assorted", hex: "#FF7F50", image: "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Assorted.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Assorted.webp",
+    "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Promo1.webp",
+    "assets/assets/images/products/can coolers/IBCCPUAST/IBCCPUAST-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "4mm Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCPUAST",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '14.96" L x 11.02" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$3.06", "$2.30", "$1.85", "$0.89", "$0.86", "$0.84", "$0.83", "$0.81"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.90", "$2.19", "$1.76", "$0.84", "$0.82", "$0.80", "$0.79", "$0.77"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccu018",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Digital Pattern Foam Can Cooler",
+  code: "IBCCU018",
+  slug: "digital-pattern-foam-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane 3MM Foam",
+  size: 'Laying Flat: 5" H x 4" W',
+  imprint: '2.75" W x 2.75" H',
+  hideGusset: true,
+  price: 1.45,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Orange.webp", // Colorful default
+  description: "Digital pattern 3mm polyurethane foam can cooler, perfect for vibrant promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Orange.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Red.webp" },
+    { name: "Teal", hex: "#008080", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Teal.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Blue.webp" },
+    { name: "Camo", hex: "#6B8E23", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Camo.webp" },
+    // Neutral/Dark baad me
+    { name: "Brown", hex: "#8B4513", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Brown.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Grey.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Pink.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Purple.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Teal.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Camo.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Brown.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Grey.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-White.webp",
+    "assets/assets/images/products/can coolers/IBCCU018/IBCCU018-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "3mm Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCU018",
+    material: "Polyurethane 3MM Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '15" x 11" x 8.625"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.85", "$2.24", "$1.75", "$1.67", "$1.62", "$1.58", "$1.56", "$1.53"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.71", "$2.13", "$1.66", "$1.58", "$1.54", "$1.50", "$1.49", "$1.45"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccp001",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Neoprene Collapsible Can Cooler",
+  code: "IBCCP001",
+  featureImage: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Featured.webp",
+  slug: "neoprene-collapsible-can-cooler",
+  category: "Can Coolers",
+  material: "3.5mm Neoprene",
+  size: 'Fit 12 oz Cans',
+  imprint: '2.75"w x 2.75"h',
+  hideGusset: true,
+  price: 1.21,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Neon Orange.webp", // Colorful default
+  description: "3.5mm neoprene collapsible can cooler, fits 12 oz cans, perfect for promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Neon Orange.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Red.webp" },
+    { name: "Turquoise", hex: "#40E0D0", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Turquoise.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Lime Green.webp" },
+    { name: "Dark Green", hex: "#006400", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Dark Green.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Royal Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Navy Blue.webp" },
+    // Camo/Neutral/Dark baad me
+    { name: "Camo1", hex: "#6B8E23", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Camo1.webp" },
+    { name: "Camo4", hex: "#8B7355", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Camo4.webp" },
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Grey.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Neon Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Turquoise.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Lime Green.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Dark Green.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Royal Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Navy Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Camo1.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Camo4.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Grey.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Black.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-White.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Promo1.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Promo2.webp",
+    "assets/assets/images/products/can coolers/IBCCP001/IBCCP001-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "3.5mm Neoprene",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCP001",
+    material: "3.5mm Neoprene",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7.94 lbs",
+        boxDims: '15.75" L x 11.02" W x 12.99" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$4.55", "$3.53", "$2.75", "$1.39", "$1.36", "$1.32", "$1.31", "$1.27"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$4.33", "$3.35", "$2.61", "$1.32", "$1.29", "$1.25", "$1.24", "$1.21"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccs001",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Custom Can Cooler",
+  code: "IBCCS001",
+  slug: "stainless-steel-custom-can-cooler",
+  category: "Can Coolers",
+  material: "Stainless Steel Exterior | Foam Interior",
+  size: '3.5" W x 4" H',
+  imprint: '3" W x 1.75" H',
+  hideGusset: true,
+  price: 5.20,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Promo1.webp", // Colorful/lively default
+  description: "Stainless steel exterior can cooler with foam interior, perfect for keeping beverages cold during promotions and events.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Promo1.webp",
+    "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Promo2.webp",
+    "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Promo3.webp",
+    "assets/assets/images/products/can coolers/IBCCS001/IBCCS001-Silver.webp"
+  ],
+
+  specs: {
+    weight: "Stainless Steel Exterior | Foam Interior",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCS001",
+    material: "Stainless Steel Exterior | Foam Interior",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "16.1 lbs",
+        boxDims: '18.5" L x 18.5" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1008, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$13.76", "$10.59", "$8.29", "$5.99", "$5.83", "$5.68", "$5.61", "$5.48"] },
+        { label: "2 Color Imprint", prices: ["$14.37", "$11.20", "$8.89", "$6.71", "$6.53", "$6.37", "$6.29", "$6.14"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$15.55", "$12.38", "$10.04", "$8.09", "$7.88", "$7.68", "$7.58", "$7.40"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1008, 2500],
+      rows: [
+        { label: "Blank", prices: ["$13.07", "$10.05", "$7.88", "$5.69", "$5.54", "$5.40", "$5.33", "$5.20"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccu002",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Zipper Beer Bottle Insulator",
+  code: "IBCCU002",
+  featureImage: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Featured.webp",
+  slug: "zipper-beer-bottle-insulator",
+  category: "Can Coolers",
+  material: "Polyurethane Foam",
+  size: 'Fits 12oz Longneck Bottles',
+  imprint: '2.75”W x 3”H',
+  hideGusset: true,
+  price: 1.69,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Neon Orange.webp", // Colorful default
+  description: "Zipper beer bottle insulator made from polyurethane foam, fits 12oz longneck bottles, perfect for events and promotions.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Neon Orange.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Lime Green.webp" },
+    { name: "Yellow", hex: "#FFFF00", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Yellow.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Red.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Royal Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Navy Blue.webp" },
+    // Camo/Dark baad me
+    { name: "Camo1", hex: "#6B8E23", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Camo1.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Neon Orange.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Lime Green.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Yellow.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Royal Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Navy Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Camo1.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Black.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Promo1.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Promo2.webp",
+    "assets/assets/images/products/can coolers/IBCCU002/IBCCU002-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCU002",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "8.15 lbs",
+        boxDims: '19.75" x 16.75" x 8.625"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.86", "$6.02", "$4.75", "$1.94", "$1.89", "$1.85", "$1.82", "$1.78"] },
+        { label: "2 Color Imprint", prices: ["$8.48", "$6.64", "$5.35", "$2.66", "$2.59", "$2.53", "$2.50", "$2.44"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.65", "$7.81", "$6.50", "$4.04", "$3.94", "$3.84", "$3.79", "$3.70"] },
+        { label: "Add Location", prices: ["$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13", "$1.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.48", "$5.73", "$4.51", "$1.85", "$1.80", "$1.75", "$1.73", "$1.69"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibccu019",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Canvas Foam Can Cooler",
+  code: "IBCCU019",
+  slug: "canvas-foam-can-cooler",
+  category: "Can Coolers",
+  material: "Polyurethane 3MM Foam",
+  size: 'Laying Flat: 4" W x 5" H',
+  imprint: '2.75" W x 2.75" H',
+  hideGusset: true,
+  price: 0.94,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Red.webp", // Colorful default
+  description: "Canvas-style 3mm polyurethane foam can cooler, perfect for events, promotions, and everyday use.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Blue.webp" },
+    { name: "Green", hex: "#4CAF50", image: "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Green.webp" },
+    // Neutral baad me
+    { name: "Brown", hex: "#8B4513", image: "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Brown.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Red.webp",
+    "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Blue.webp",
+    "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Green.webp",
+    "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Brown.webp",
+    "assets/assets/images/products/can coolers/IBCCU019/IBCCU019-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "3mm Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCCU019",
+    material: "Polyurethane 3MM Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '15" x 11" x 8.625"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.96", "$2.30", "$1.85", "$1.09", "$1.06", "$1.04", "$1.02", "$1.00"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.81", "$2.19", "$1.76", "$1.03", "$1.01", "$0.98", "$0.97", "$0.94"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Paper Cups Starts Here//
+{
+  id: "ibpc013",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Stadium Cup - 16 oz",
+  code: "IBPC013",
+  slug: "full-color-stadium-cup-16-oz",
+  category: "Paper Cups",
+  material: "Polypropylene (PP)",
+  size: '3.50" D x 4.25" H',
+  imprint: '10.00" L x 4.25" H',
+  hideGusset: true,
+  price: 1.37,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/paper cups/IBPC013/IBPC013-Promo1.webp", // Colorful default
+  description: "16 oz full color stadium cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/paper cups/IBPC013/IBPC013-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/paper cups/IBPC013/IBPC013-Promo1.webp",
+    "assets/assets/images/products/paper cups/IBPC013/IBPC013-White.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBPC013",
+    material: "Polypropylene (PP)",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "17 lbs",
+        boxDims: '20.00" L x 16.00" W x 12.00" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$1.89", "$1.79", "$1.65", "$1.50", "$1.46", "$1.42", "$1.41", "$1.37"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibpc052",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Paper Cup - 16 oz",
+  code: "IBPC052",
+  featureImage: "assets/assets/images/products/paper cups/IBPC052/IBPC052-Featured.webp",
+  slug: "full-color-paper-cup-16-oz",
+  category: "Paper Cups",
+  material: "FSC-certified paper",
+  size: '5.25" H x 3.5" D',
+  imprint: '10"W x 4.75" H',
+  hideGusset: true,
+  price: 1.81,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/paper cups/IBPC052/IBPC052-Promo1.webp", // Colorful default
+  description: "16 oz full color FSC-certified paper cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/paper cups/IBPC052/IBPC052-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/paper cups/IBPC052/IBPC052-Promo1.webp",
+    "assets/assets/images/products/paper cups/IBPC052/IBPC052-White.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBPC052",
+    material: "FSC-certified paper",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "10 lbs",
+        boxDims: '15" W x 20" H x 19" L'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$2.40", "$2.30", "$2.15", "$1.98", "$1.93", "$1.88", "$1.86", "$1.81"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibpc051",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Paper Cup - 12 oz",
+  code: "IBPC051",
+  slug: "full-color-paper-cup-12-oz",
+  category: "Paper Cups",
+  material: "FSC Certified paper",
+  size: '3.5" W x 4.4" H',
+  imprint: '3.75" W x 10" H',
+  hideGusset: true,
+  price: 1.70,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/paper cups/IBPC051/IBPC051-Promo1.webp", // Colorful default
+  description: "12 oz full color FSC Certified paper cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/paper cups/IBPC051/IBPC051-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/paper cups/IBPC051/IBPC051-Promo1.webp",
+    "assets/assets/images/products/paper cups/IBPC051/IBPC051-White.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBPC051",
+    material: "FSC Certified paper",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "12 lbs",
+        boxDims: '12" W x 16" H x 20" L'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$2.20", "$2.10", "$1.95", "$1.86", "$1.81", "$1.77", "$1.74", "$1.70"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibpc049",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Full Color Paper Cup - 5 oz",
+  code: "IBPC049",
+  slug: "full-color-paper-cup-5-oz",
+  category: "Paper Cups",
+  material: "FSC Certified paper",
+  size: '2.5" W x 3" H',
+  imprint: '6.75" W x 3" H',
+  hideGusset: true,
+  price: 1.37,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/paper cups/IBPC049/IBPC049-Promo1.webp", // Colorful default
+  description: "5 oz full color FSC Certified paper cup, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/paper cups/IBPC049/IBPC049-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/paper cups/IBPC049/IBPC049-Promo1.webp",
+    "assets/assets/images/products/paper cups/IBPC049/IBPC049-White.webp"
+  ],
+
+  specs: {
+    weight: "5 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBPC049",
+    material: "FSC Certified paper",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "10 lbs",
+        boxDims: '15" W x 20" H x 19" L'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$2.04", "$1.89", "$1.75", "$1.50", "$1.46", "$1.42", "$1.41", "$1.37"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc06",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Square Coaster - 3.5 inch",
+  code: "IBC06",
+  slug: "stainless-steel-square-coaster-3-5-inch",
+  category: "Coasters",
+  material: "Stainless Steel",
+  size: '3.5” W x 3.5” H',
+  imprint: '2.5”W X 2.5”H',
+  hideGusset: true,
+  price: 2.41,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC06/IBC06-Silver.webp", // Main product image, NO Promo
+  description: "3.5 inch square stainless steel coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/coasters/IBC06/IBC06-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC06/IBC06-Silver.webp",
+    "assets/assets/images/products/coasters/IBC06/IBC06-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Stainless Steel",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC06",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "300 pcs",
+        boxWeight: "32.6 lbs",
+        boxDims: '7.8" x 7.8" x 7.8"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.19", "$5.37", "$4.49", "$2.81", "$2.77", "$2.70", "$2.63", "$2.57"] },
+        { label: "2 Color Imprint", prices: ["$6.80", "$5.98", "$5.09", "$3.53", "$3.48", "$3.39", "$3.31", "$3.23"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$7.98", "$7.16", "$6.24", "$4.91", "$4.84", "$4.72", "$4.60", "$4.49"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.82", "$5.05", "$4.22", "$2.64", "$2.61", "$2.54", "$2.48", "$2.41"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibcw06",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Square Coaster Set with Stand - 6 Piece",
+  code: "IBCW06",
+  slug: "square-coaster-set-with-stand-6-piece",
+  category: "Coasters",
+  material: "430 Stainless Steel",
+  size: 'Stand 3.75"W x 3.75"H Coasters 3.5"W x 3.5"H',
+  imprint: '2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 6.88,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBCW06/IBCW06-Stainless Steel.webp",
+  description: "6 piece square stainless steel coaster set with stand, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Stainless Steel", hex: "#C0C0C0", image: "assets/assets/images/products/coasters/IBCW06/IBCW06-Stainless Steel.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBCW06/IBCW06-Stainless Steel.webp",
+   
+  ],
+
+  specs: {
+    weight: "430 Stainless Steel",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBCW06",
+    material: "430 Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "21.2 lbs",
+        boxDims: '8.66" L x 8.66" W x 7.09" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$18.40", "$15.84", "$14.49", "$16.02", "$15.81", "$15.40", "$15.02", "$14.65"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$20.19", "$17.63", "$16.24", "$18.12", "$17.88", "$17.42", "$16.99", "$16.57"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.65", "$7.45", "$6.81", "$7.52", "$7.43", "$7.23", "$7.05", "$6.88"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Coasters Start Here//
+{
+  id: "ibc1",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Round Foam Bud Coaster - 4 inch",
+  code: "IBC1",
+  featureImage: "assets/assets/images/products/coasters/IBC1/IBC1-Featured.webp",
+  slug: "round-foam-bud-coaster-4-inch",
+  category: "Coasters",
+  material: "Polyurethane Foam",
+  size: '4" Diameter x 1/8" Thickness',
+  imprint: '2.25"W x 2.25"H',
+  hideGusset: true,
+  price: 0.85,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC1/IBC1-Neon Orange.webp", // Colorful default
+  description: "4 inch round polyurethane foam bud coaster, perfect for events, promotions, and everyday use.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/coasters/IBC1/IBC1-Neon Orange.webp" },
+    { name: "Neon Pink", hex: "#FF6EC7", image: "assets/assets/images/products/coasters/IBC1/IBC1-Neon Pink.webp" },
+    { name: "Turquoise", hex: "#40E0D0", image: "assets/assets/images/products/coasters/IBC1/IBC1-Turquoise.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/coasters/IBC1/IBC1-Lime Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/coasters/IBC1/IBC1-Red.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/coasters/IBC1/IBC1-Royal Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/coasters/IBC1/IBC1-Navy Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Khaki", hex: "#C3B091", image: "assets/assets/images/products/coasters/IBC1/IBC1-Khaki.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/coasters/IBC1/IBC1-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/coasters/IBC1/IBC1-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC1/IBC1-Neon Orange.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Neon Pink.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Turquoise.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Lime Green.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Red.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Royal Blue.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Navy Blue.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Khaki.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Black.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-White.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC1/IBC1-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC1",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '14.96" L x 11.02" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.99", "$2.35", "$1.83", "$0.98", "$0.97", "$0.95", "$0.92", "$0.90"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.80", "$2.21", "$1.72", "$0.92", "$0.91", "$0.89", "$0.87", "$0.85"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc02",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Square Personalized Ceramic Coaster - 4 inch",
+  code: "IBC02",
+  slug: "square-personalized-ceramic-coaster-4-inch",
+  category: "Coasters",
+  material: "Ceramic",
+  size: '4" W x 4" H',
+  imprint: '1 to 2+ Colors: 3.50"W x 3.50"H || Laser: 2.50"W x 2.50"H',
+  hideGusset: true,
+  price: 2.51,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC02/IBC02-Promo2.webp", // Lively default
+  description: "4 inch square personalized ceramic coaster with cork bottom pad, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Natural", hex: "#F5F5DC", image: "assets/assets/images/products/coasters/IBC02/IBC02-Natural.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC02/IBC02-Promo2.webp",
+    "assets/assets/images/products/coasters/IBC02/IBC02-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC02/IBC02-Natural.webp"
+  ],
+
+  specs: {
+    weight: "Ceramic",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC02",
+    material: "Ceramic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "25.4 lbs",
+        boxDims: '16.93" L x 8.66" W x 5.12" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.40", "$7.21", "$5.65", "$2.93", "$2.89", "$2.82", "$2.75", "$2.68"] },
+        { label: "2 Color Imprint", prices: ["$10.01", "$7.82", "$6.25", "$3.65", "$3.60", "$3.51", "$3.42", "$3.34"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.19", "$9.00", "$7.40", "$5.03", "$4.96", "$4.83", "$4.71", "$4.60"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.84", "$6.78", "$5.31", "$2.75", "$2.71", "$2.64", "$2.58", "$2.51"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc2",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Squared Foam Custom Coaster - 4 inch",
+  code: "IBC2",
+  slug: "squared-foam-custom-coaster-4-inch",
+  category: "Coasters",
+  material: "Polyurethane Foam",
+  size: '4" W x 4" H',
+  imprint: '2.75" W x 2.75" H',
+  hideGusset: true,
+  price: 0.72,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC2/IBC2-Neon Orange.webp", // Colorful default
+  description: "4 inch squared polyurethane foam custom coaster, perfect for events, promotions, and everyday use.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Neon Orange", hex: "#FFA500", image: "assets/assets/images/products/coasters/IBC2/IBC2-Neon Orange.webp" },
+    { name: "Lime Green", hex: "#32CD32", image: "assets/assets/images/products/coasters/IBC2/IBC2-Lime Green.webp" },
+    { name: "Kelly Green", hex: "#4CBB17", image: "assets/assets/images/products/coasters/IBC2/IBC2-Kelly Green.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/coasters/IBC2/IBC2-Red.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/coasters/IBC2/IBC2-Royal Blue.webp" },
+    { name: "Navy Blue", hex: "#000080", image: "assets/assets/images/products/coasters/IBC2/IBC2-Navy Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Grey", hex: "#808080", image: "assets/assets/images/products/coasters/IBC2/IBC2-Grey.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/coasters/IBC2/IBC2-Black.webp" },
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/coasters/IBC2/IBC2-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC2/IBC2-Neon Orange.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Lime Green.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Kelly Green.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Red.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Royal Blue.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Navy Blue.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Grey.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Black.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-White.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Promo2.webp",
+    "assets/assets/images/products/coasters/IBC2/IBC2-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "Polyurethane Foam",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC2",
+    material: "Polyurethane Foam",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "7 lbs",
+        boxDims: '14.96" L x 11.02" W x 9.06" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.75", "$2.14", "$1.65", "$0.83", "$0.82", "$0.80", "$0.78", "$0.76"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.59", "$2.00", "$1.56", "$0.79", "$0.78", "$0.76", "$0.74", "$0.72"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc01",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Round Personalized Ceramic Coaster - 4 inch",
+  code: "IBC01",
+  slug: "round-personalized-ceramic-coaster-4-inch",
+  category: "Coasters",
+  material: "Ceramic",
+  size: '4" Diameter',
+  imprint: '3" Diameter',
+  hideGusset: true,
+  price: 2.51,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC01/IBC01-Promo1.webp",
+  description: "4 inch round personalized ceramic coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Natural", hex: "#F5F5DC", image: "assets/assets/images/products/coasters/IBC01/IBC01-Natural.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC01/IBC01-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC01/IBC01-Natural.webp"
+  ],
+
+  specs: {
+    weight: "Ceramic",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC01",
+    material: "Ceramic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "23.1 lbs",
+        boxDims: '16.54" L x 8.66" W x 5.12" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.40", "$7.21", "$5.65", "$2.93", "$2.89", "$2.82", "$2.75", "$2.68"] },
+        { label: "2 Color Imprint", prices: ["$10.01", "$7.82", "$6.25", "$3.65", "$3.60", "$3.51", "$3.42", "$3.34"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.19", "$9.00", "$7.40", "$5.03", "$4.96", "$4.83", "$4.71", "$4.60"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.84", "$6.78", "$5.31", "$2.75", "$2.71", "$2.64", "$2.58", "$2.51"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgc01",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Round Glass Coaster - 4 inch",
+  code: "IBGC01",
+  slug: "round-glass-coaster-4-inch",
+  category: "Coasters",
+  material: "Glass",
+  size: '4" Diameter',
+  imprint: '3.00" Diameter',
+  hideGusset: true,
+  price: 2.94,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBGC01/IBGC01-Promo1.webp", // Lively default
+  description: "4 inch round high-quality glass coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/coasters/IBGC01/IBGC01-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBGC01/IBGC01-Promo1.webp",
+    "assets/assets/images/products/coasters/IBGC01/IBGC01-Clear.webp"
+  ],
+
+  specs: {
+    weight: "Glass",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGC01",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "144 pcs",
+        boxWeight: "28.7 lbs",
+        boxDims: '11.81" L x 9.84" W x 9.45" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.11", "$7.76", "$6.05", "$3.42", "$3.38", "$3.29", "$3.21", "$3.13"] },
+        { label: "2 Color Imprint", prices: ["$10.73", "$8.38", "$6.65", "$4.14", "$4.09", "$3.98", "$3.88", "$3.79"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.90", "$9.55", "$7.80", "$5.52", "$5.45", "$5.31", "$5.18", "$5.05"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$9.51", "$7.29", "$5.69", "$3.22", "$3.17", "$3.09", "$3.02", "$2.94"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgc02",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Square Custom Glass Coaster - 4 inch",
+  code: "IBGC02",
+  slug: "square-custom-glass-coaster-4-inch",
+  category: "Coasters",
+  material: "Glass",
+  size: '4" W x 4" H',
+  imprint: '2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 2.94,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBGC02/IBGC02-Promo1.webp", // Lively default
+  description: "4 inch square custom glass coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/coasters/IBGC02/IBGC02-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBGC02/IBGC02-Promo1.webp",
+    "assets/assets/images/products/coasters/IBGC02/IBGC02-Clear.webp"
+  ],
+
+  specs: {
+    weight: "Glass",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGC02",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "144 pcs",
+        boxWeight: "35.3 lbs",
+        boxDims: '11.81" L x 9.84" W x 9.65" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.11", "$7.76", "$6.05", "$3.42", "$3.38", "$3.29", "$3.21", "$3.13"] },
+        { label: "2 Color Imprint", prices: ["$10.73", "$8.38", "$6.65", "$4.14", "$4.09", "$3.98", "$3.88", "$3.79"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.90", "$9.55", "$7.80", "$5.52", "$5.45", "$5.31", "$5.18", "$5.05"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$9.51", "$7.29", "$5.69", "$3.22", "$3.17", "$3.09", "$3.02", "$2.94"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc11",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Round Marble and Wood Coaster with Bottle Opener - 4 inch",
+  code: "IBC11",
+  slug: "round-marble-and-wood-coaster-with-bottle-opener-4-inch",
+  category: "Coasters",
+  material: "Marble and Wood",
+  size: '4" Diameter',
+  imprint: '3" Diameter',
+  hideGusset: true,
+  price: 3.24,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC11/IBC11-White.webp",
+  description: "4 inch round marble and wood coaster with bottle opener, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "White", hex: "#FFFFFF", image: "assets/assets/images/products/coasters/IBC11/IBC11-White.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC11/IBC11-White.webp",
+    "assets/assets/images/products/coasters/IBC11/IBC11-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Marble and Wood",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC11",
+    material: "Marble and Wood",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "23.1 lbs",
+        boxDims: '20.87" x 9.84" x 6.3"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.46", "$5.98", "$4.65", "$3.77", "$3.72", "$3.62", "$3.53", "$3.45"] },
+        { label: "2 Color Imprint", prices: ["$8.07", "$6.60", "$5.25", "$4.49", "$4.43", "$4.32", "$4.21", "$4.10"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.25", "$7.77", "$6.40", "$5.87", "$5.79", "$5.64", "$5.50", "$5.37"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.01", "$5.63", "$4.37", "$3.54", "$3.49", "$3.40", "$3.32", "$3.24"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc02f",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Square Full Color Custom Glass Coaster - 4 inch",
+  code: "IBC02F",
+  slug: "square-full-color-custom-glass-coaster-4-inch",
+  category: "Coasters",
+  material: "Glass",
+  size: '4" W x 4" H',
+  imprint: '2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 4.82,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC02F/IBC02F-Promo1.webp", // Colorful default
+  description: "4 inch square full color custom glass coaster, perfect for vibrant, high-impact promotional giveaways and events.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/coasters/IBC02F/IBC02F-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC02F/IBC02F-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC02F/IBC02F-Promo2.webp",
+    "assets/assets/images/products/coasters/IBC02F/IBC02F-Promo3.webp",
+    "assets/assets/images/products/coasters/IBC02F/IBC02F-Clear.webp"
+  ],
+
+  specs: {
+    weight: "Glass",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC02F",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "144 pcs",
+        boxWeight: "35.1 lbs",
+        boxDims: '11.81" L x 9.84" W x 9.65" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.80", "$8.52", "$6.11", "$5.60", "$5.53", "$5.39", "$5.25", "$5.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$10.16", "$8.01", "$5.74", "$5.27", "$5.20", "$5.07", "$4.94", "$4.82"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc08",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Round Slate Coaster - 4 inch",
+  code: "IBC08",
+  slug: "round-slate-coaster-4-inch",
+  category: "Coasters",
+  material: "Slate",
+  size: '4" Diameter',
+  imprint: '2.00”W x 2.00”H',
+  hideGusset: true,
+  price: 2.51,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC08/IBC08-Promo2.webp", // Lively default
+  description: "4 inch round slate coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/coasters/IBC08/IBC08-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC08/IBC08-Promo2.webp",
+    "assets/assets/images/products/coasters/IBC08/IBC08-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC08/IBC08-Black.webp"
+  ],
+
+  specs: {
+    weight: "Slate",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC08",
+    material: "Slate",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "12.3 lbs",
+        boxDims: '9.45" L x 8.66" W x 5.12" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.40", "$7.21", "$5.65", "$2.93", "$2.89", "$2.82", "$2.75", "$2.68"] },
+        { label: "2 Color Imprint", prices: ["$10.01", "$7.82", "$6.25", "$3.65", "$3.60", "$3.51", "$3.42", "$3.34"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.19", "$9.00", "$7.40", "$5.03", "$4.96", "$4.83", "$4.71", "$4.60"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.84", "$6.78", "$5.31", "$2.75", "$2.71", "$2.64", "$2.58", "$2.51"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc09",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Square Slate Coaster - 4 inch",
+  code: "IBC09",
+  slug: "square-slate-coaster-4-inch",
+  category: "Coasters",
+  material: "Slate",
+  size: '4"W X 4"H',
+  imprint: '2.00”W x 2.00”H',
+  hideGusset: true,
+  price: 2.51,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC09/IBC09-Promo1.webp", // Lively default
+  description: "4 inch square slate coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/coasters/IBC09/IBC09-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC09/IBC09-Promo1.webp",
+    "assets/assets/images/products/coasters/IBC09/IBC09-Black.webp"
+  ],
+
+  specs: {
+    weight: "Slate",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC09",
+    material: "Slate",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "48 pcs",
+        boxWeight: "15.2 lbs",
+        boxDims: '9.45" L x 8.66" W x 5.12" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.40", "$7.21", "$5.65", "$2.93", "$2.89", "$2.82", "$2.75", "$2.68"] },
+        { label: "2 Color Imprint", prices: ["$10.01", "$7.82", "$6.25", "$3.65", "$3.60", "$3.51", "$3.42", "$3.34"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.19", "$9.00", "$7.40", "$5.03", "$4.96", "$4.83", "$4.71", "$4.60"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.84", "$6.78", "$5.31", "$2.75", "$2.71", "$2.64", "$2.58", "$2.51"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc03",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Round Coaster - 4 inch",
+  code: "IBC03",
+  slug: "stainless-steel-round-coaster-4-inch",
+  category: "Coasters",
+  material: "Stainless Steel",
+  size: '4” Diameter',
+  imprint: '3”W X 3”H',
+  hideGusset: true,
+  price: 2.41,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC03/IBC03-Silver.webp",
+  description: "4 inch round stainless steel coaster, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/coasters/IBC03/IBC03-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC03/IBC03-Silver.webp",
+    "assets/assets/images/products/coasters/IBC03/IBC03-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Stainless Steel",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC03",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "300 pcs",
+        boxWeight: "31.5 lbs",
+        boxDims: '8.2" x 8.2" x 9"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.19", "$5.37", "$4.49", "$2.81", "$2.77", "$2.70", "$2.63", "$2.57"] },
+        { label: "2 Color Imprint", prices: ["$6.80", "$5.98", "$5.09", "$3.53", "$3.48", "$3.39", "$3.31", "$3.23"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$7.98", "$7.16", "$6.24", "$4.91", "$4.84", "$4.72", "$4.60", "$4.49"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.82", "$5.05", "$4.22", "$2.64", "$2.61", "$2.54", "$2.48", "$2.41"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibc10",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bamboo Coaster with Concealed Bottle Opener",
+  code: "IBC10",
+  slug: "bamboo-coaster-with-concealed-bottle-opener",
+  category: "Coasters",
+  material: "Bamboo and Metal",
+  size: '3.5" W x 3.5" H',
+  imprint: '3" W x 3" H',
+  hideGusset: true,
+  price: 1.71,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/coasters/IBC10/IBC10-Brown.webp", // Main product image, NO Promo
+  description: "3.5 inch square bamboo coaster with a concealed bottle opener, perfect for events, promotions, and home use.",
+  popular: false,
+
+  colors: [
+    { name: "Brown", hex: "#8B4513", image: "assets/assets/images/products/coasters/IBC10/IBC10-Brown.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/coasters/IBC10/IBC10-Brown.webp",
+    "assets/assets/images/products/coasters/IBC10/IBC10-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Bamboo and Metal",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBC10",
+    material: "Bamboo and Metal",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "200 pcs",
+        boxWeight: "24.7 lbs",
+        boxDims: '15.75" x 9.45" x 8.66"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$2.91", "$2.34", "$1.85", "$1.99", "$1.97", "$1.92", "$1.87", "$1.82"] },
+        { label: "2 Color Imprint", prices: ["$3.53", "$2.96", "$2.45", "$2.71", "$2.68", "$2.61", "$2.54", "$2.48"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$4.70", "$4.13", "$3.60", "$4.09", "$4.04", "$3.93", "$3.84", "$3.74"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$2.74", "$2.20", "$1.74", "$1.87", "$1.85", "$1.80", "$1.76", "$1.71"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Bottle Openers Starts Here//
+{
+  id: "ibbo06",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bottle Opener Metal Keychain",
+  code: "IBBO06",
+  slug: "bottle-opener-metal-keychain",
+  category: "Bottle Openers",
+  material: "Metal- Aluminum",
+  size: '3.25" W x .45" H',
+  imprint: '1.50" W x 0.25" H',
+  hideGusset: true,
+  price: 1.26,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Orange.webp", // Main product image, NO Promo
+  description: "3.25 inch metal aluminum bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Orange", hex: "#FFA500", image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Orange.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Green.webp" },
+    { name: "Dark Blue", hex: "#00008B", image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Dark Blue.webp" },
+    { name: "Royal Blue", hex: "#4169E1", image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Royal Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Silver.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Orange.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Green.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Dark Blue.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Royal Blue.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Silver.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Black.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Promo1.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Promo2.webp",
+    "assets/assets/images/products/bottle openers/IBBO06/IBBO06-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "Metal- Aluminum",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO06",
+    material: "Metal- Aluminum",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "1000 pcs",
+        boxWeight: "36.8 lbs",
+        boxDims: '12.99" L x 9.06" W x 13.39" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$5.27", "$4.04", "$3.15", "$1.45", "$1.41", "$1.38", "$1.36", "$1.33"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.00", "$3.84", "$2.99", "$1.38", "$1.34", "$1.31", "$1.29", "$1.26"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo165",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Reflection Metal Keychain with Bottle Opener",
+  code: "IBBO165",
+  slug: "reflection-metal-keychain-with-bottle-opener",
+  category: "Bottle Openers",
+  material: "Zinc Alloy",
+  size: '1” W x 3.5” H',
+  imprint: '.75”H X .5”W',
+  hideGusset: true,
+  price: 2.18,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO165/IBBO165-Silver.webp", // Main product image, NO Promo
+  description: "Reflection metal keychain with bottle opener made from zinc alloy, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/bottle openers/IBBO165/IBBO165-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO165/IBBO165-Silver.webp",
+    "assets/assets/images/products/bottle openers/IBBO165/IBBO165-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Zinc Alloy",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO165",
+    material: "Zinc Alloy",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "27.8 lbs",
+        boxDims: '14.7" x 10.63" x 12.6"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$10.07", "$8.23", "$6.95", "$2.51", "$2.44", "$2.38", "$2.35", "$2.29"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$9.57", "$7.82", "$6.60", "$2.39", "$2.33", "$2.27", "$2.24", "$2.18"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo148",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Aluminum Bottle Opener Keychain",
+  code: "IBBO148",
+  slug: "aluminum-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Aluminum",
+  size: '2.75" W x 1" H',
+  imprint: '1.5" W x 0.3" H',
+  hideGusset: true,
+  price: 1.67,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Purple.webp", // Main product image, NO Promo
+  description: "2.75 inch aluminum bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Purple.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Green.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Blue.webp" },
+    // Dark baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Purple.webp",
+    "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Green.webp",
+    "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Blue.webp",
+    "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Black.webp",
+    "assets/assets/images/products/bottle openers/IBBO148/IBBO148-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Aluminum",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO148",
+    material: "Aluminum",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "1000 pcs",
+        boxWeight: "27.4 lbs",
+        boxDims: '15.16" L x 9.84" W x 14.17" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$5.27", "$4.04", "$3.15", "$1.92", "$1.87", "$1.82", "$1.80", "$1.76"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.00", "$3.84", "$2.99", "$1.82", "$1.78", "$1.73", "$1.71", "$1.67"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo112",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bottle Opener & LED Keychain",
+  code: "IBBO112",
+  slug: "bottle-opener-led-keychain",
+  category: "Bottle Openers",
+  material: "Plastic",
+  size: '3" H x 2.85" W',
+  imprint: '1" W x 1" H',
+  hideGusset: true,
+  price: 1.26,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Red.webp", // Main product image, NO Promo
+  description: "Bottle opener and LED keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Red.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Green.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Blue.webp" },
+    // Dark baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Red.webp",
+    "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Green.webp",
+    "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Blue.webp",
+    "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Black.webp",
+    "assets/assets/images/products/bottle openers/IBBO112/IBBO112-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Plastic",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO112",
+    material: "Plastic",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "500 pcs",
+        boxWeight: "30.9 lbs",
+        boxDims: '11.42" L x 11.42" W x 20.87" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.94", "$5.37", "$4.15", "$1.45", "$1.41", "$1.38", "$1.36", "$1.33"] },
+        { label: "2 Color Imprint", prices: ["$7.56", "$5.98", "$4.75", "$2.17", "$2.12", "$2.06", "$2.04", "$1.99"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.73", "$7.16", "$5.90", "$3.55", "$3.46", "$3.37", "$3.33", "$3.25"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$6.60", "$5.10", "$3.94", "$1.38", "$1.34", "$1.31", "$1.29", "$1.26"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo147",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Portable Bottle Opener Keychain",
+  code: "IBBO147",
+  slug: "portable-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Aluminum",
+  size: '3" W x 0.56" H',
+  imprint: '1.5" W x 0.37" H',
+  hideGusset: true,
+  price: 1.26,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Red.webp", // Main product image, NO Promo
+  description: "3 inch portable aluminum bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Red.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Green.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Blue.webp" },
+    // Dark baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Red.webp",
+    "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Green.webp",
+    "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Blue.webp",
+    "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Black.webp",
+    "assets/assets/images/products/bottle openers/IBBO147/IBBO147-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Aluminum",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO147",
+    material: "Aluminum",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "1000 pcs",
+        boxWeight: "28.9 lbs",
+        boxDims: '14.96" L x 9.84" W x 14.37" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$5.27", "$4.04", "$3.15", "$1.45", "$1.41", "$1.38", "$1.36", "$1.33"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$5.00", "$3.84", "$2.99", "$1.38", "$1.34", "$1.31", "$1.29", "$1.26"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo4036",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Wine Bottle Opener",
+  code: "IBBO4036",
+  slug: "stainless-steel-wine-bottle-opener",
+  category: "Bottle Openers",
+  material: "Stainless Steel",
+  size: '4.38"W x 1.13"H x 0.50"D',
+  imprint: '1.50"W x 0.25"H',
+  hideGusset: true,
+  price: 3.86,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO4036/IBBO4036-Silver.webp", // Main product image, NO Promo
+  description: "Stainless steel wine bottle opener, perfect for events, promotions, and everyday use.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/bottle openers/IBBO4036/IBBO4036-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO4036/IBBO4036-Silver.webp"
+  ],
+
+  specs: {
+    weight: "Stainless Steel",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO4036",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "17 lbs",
+        boxDims: 'N/A'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.49", "$8.84", "$6.91", "$4.45", "$4.34", "$4.23", "$4.17", "$4.07"] },
+        { label: "2 Color Imprint", prices: ["$12.10", "$9.45", "$7.51", "$5.17", "$5.04", "$4.91", "$4.85", "$4.73"] },
+        { label: "Laser Engraving", prices: ["$13.28", "$10.63", "$8.66", "$6.55", "$6.38", "$6.22", "$6.14", "$5.99"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$10.91", "$8.40", "$6.56", "$4.22", "$4.11", "$4.01", "$3.96", "$3.86"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo4073",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stainless Steel Beer Bottle Opener",
+  code: "IBBO4073",
+  slug: "stainless-steel-beer-bottle-opener",
+  category: "Bottle Openers",
+  material: "Stainless Steel",
+  size: '7 1/8" W x 1 1/2" H',
+  imprint: '3.00"W x 1.25"H',
+  hideGusset: true,
+  price: 4.45,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO4073/IBBO4073-Silver.webp", // Main product image, NO Promo
+  description: "Stainless steel beer bottle opener, perfect for events, promotions, and everyday use.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/bottle openers/IBBO4073/IBBO4073-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO4073/IBBO4073-Silver.webp"
+  ],
+
+  specs: {
+    weight: "Stainless Steel",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO4073",
+    material: "Stainless Steel",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "100 pcs",
+        boxWeight: "17 lbs",
+        boxDims: 'N/A'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.49", "$8.84", "$6.91", "$5.11", "$4.98", "$4.85", "$4.79", "$4.68"] },
+        { label: "2 Color Imprint", prices: ["$12.10", "$9.45", "$7.51", "$5.83", "$5.68", "$5.54", "$5.47", "$5.33"] },
+        { label: "Laser Engraving", prices: ["$13.28", "$10.63", "$8.66", "$7.21", "$7.02", "$6.85", "$6.76", "$6.60"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$10.91", "$8.40", "$6.56", "$4.86", "$4.73", "$4.61", "$4.56", "$4.45"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo121",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "2-in-1 Bottle Opener Keychain",
+  code: "IBBO121",
+  slug: "2-in-1-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Metal",
+  size: '5" W x 1.5" H (including keyring)',
+  imprint: '0.75" W x 0.375" H',
+  hideGusset: true,
+  price: 3.18,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO121/IBBO121-Black.webp", // Main product image, NO Promo
+  description: "2-in-1 metal bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/bottle openers/IBBO121/IBBO121-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO121/IBBO121-Black.webp",
+    "assets/assets/images/products/bottle openers/IBBO121/IBBO121-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "Metal",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO121",
+    material: "Metal",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "19.4 lbs",
+        boxDims: '12.2" L x 7.87" W x 11.81" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$8.58", "$6.60", "$5.15", "$3.66", "$3.56", "$3.47", "$3.43", "$3.35"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$8.15", "$6.27", "$4.89", "$3.48", "$3.39", "$3.30", "$3.26", "$3.18"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo54",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Heart Shaped Bottle Opener Keychain",
+  code: "IBBO54",
+  slug: "heart-shaped-bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Polish chrome metal",
+  size: '3.25" x 1.25"',
+  imprint: '.75"W x .625"H',
+  hideGusset: true,
+  price: 2.97,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO54/IBBO54-Silver.webp", // Main product image, NO Promo
+  description: "3.25 inch heart shaped bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/bottle openers/IBBO54/IBBO54-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO54/IBBO54-Silver.webp"
+  ],
+
+  specs: {
+    weight: "Polish chrome metal",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO54",
+    material: "Polish chrome metal",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "17.9 lbs",
+        boxDims: '10.63" L x 8.27" W x 12.2" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$7.82", "$6.02", "$4.69", "$3.42", "$3.33", "$3.25", "$3.21", "$3.13"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.44", "$5.73", "$4.46", "$3.25", "$3.17", "$3.09", "$3.05", "$2.97"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibbo12",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bottle Opener Keychain",
+  code: "IBBO12",
+  slug: "bottle-opener-keychain",
+  category: "Bottle Openers",
+  material: "Polish chrome metal",
+  size: '3.25" x 1.15"',
+  imprint: '.75" W x .75" H',
+  hideGusset: true,
+  price: 2.86,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/bottle openers/IBBO12/IBBO12-Silver.webp", // Main product image, NO Promo
+  description: "3.25 inch polish chrome metal bottle opener keychain, perfect for events, promotions, and everyday carry.",
+  popular: false,
+
+  colors: [
+    { name: "Silver", hex: "#C0C0C0", image: "assets/assets/images/products/bottle openers/IBBO12/IBBO12-Silver.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/bottle openers/IBBO12/IBBO12-Silver.webp"
+  ],
+
+  specs: {
+    weight: "Polish chrome metal",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBBO12",
+    material: "Polish chrome metal",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "250 pcs",
+        boxWeight: "16.1 lbs",
+        boxDims: '10.63" L x 8.27" W x 11.81" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Laser Engraving", prices: ["$7.82", "$6.02", "$4.69", "$3.30", "$3.21", "$3.13", "$3.09", "$3.02"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 25, 50, 100, 250, 500, 1000, 2500],
+      rows: [
+        { label: "Blank", prices: ["$7.44", "$5.73", "$4.46", "$3.13", "$3.05", "$2.97", "$2.94", "$2.86"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Beer Glasses Starts Here//
+{
+  id: "ibgw16",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Glass Pint Beer Stein - 16 oz",
+  code: "IBGW16",
+  featureImage: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Featured.webp",
+  slug: "glass-pint-beer-stein-16-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '4.125" W x 5.875" H',
+  imprint: '1 Color: 2.50" W x 2.25" H || 3+ Colors: 3.00"W x 3.00"H || Laser: 2.00" W x 2.25" H',
+  hideGusset: true,
+  price: 5.08,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Blue.webp", // Main product image, NO Promo
+  description: "16 oz glass pint beer stein, perfect for events, promotions, and everyday use.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Red.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Promo2.webp",
+    "assets/assets/images/products/beer glasses/IBGW16/IBGW16-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW16",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "32 lbs",
+        boxDims: '15.75" L x 11.02" W x 12.99" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.86", "$9.91", "$8.13", "$6.13", "$5.97", "$5.82", "$5.75", "$5.61", "$5.41"] },
+        { label: "2 Color Imprint", prices: ["$12.48", "$10.52", "$8.73", "$6.85", "$6.67", "$6.51", "$6.42", "$6.27", "$6.05"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$13.65", "$11.70", "$9.88", "$8.23", "$8.02", "$7.82", "$7.72", "$7.53", "$7.26"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$11.15", "$9.32", "$7.64", "$5.76", "$5.61", "$5.47", "$5.40", "$5.27", "$5.08"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw25",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Oktoberfest Beer Mug - 1 Liter",
+  code: "IBGW25",
+  slug: "libbey-oktoberfest-beer-mug-1-liter",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '7.9" H x 4.2" W x 4.1" B',
+  imprint: '1 Color: 2"W x 2.25"H || 2+ Colors: 2.25"W x 2.25"H',
+  hideGusset: true,
+  price: 11.66,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Blue.webp", // Main product image, NO Promo
+  description: "1 liter Libbey Oktoberfest glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Red.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW25/IBGW25-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "1 Liter",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW25",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "6 pcs",
+        boxWeight: "19.01 lbs",
+        boxDims: '15.17” x 9.05” x 8.55”'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$14.31", "$12.77", "$10.49", "$11.11", "$10.82", "$10.55", "$10.42", "$10.16", "$9.80"] },
+        { label: "2 Color Imprint", prices: ["$14.92", "$13.39", "$11.09", "$11.83", "$11.52", "$11.23", "$11.09", "$10.82", "$10.44"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$16.10", "$14.56", "$12.24", "$13.21", "$12.87", "$12.54", "$12.39", "$12.08", "$11.66"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+
+    ],
+        
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw0314al",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Dimpled Glass Beer Mug - 17.75 oz",
+  code: "IBGW0314AL",
+  slug: "dimpled-glass-beer-mug-17-75-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '5.8" H x 3.3" D',
+  imprint: '1.75"W x 1.75"H',
+  hideGusset: true,
+  price: 5.18,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Green.webp", // Main product image, NO Promo
+  description: "17.75 oz dimpled glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Green.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Red.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Purple.webp" },
+    // Neutral baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW0314AL/IBGW0314AL-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "17.75 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW0314AL",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "38 lbs",
+        boxDims: '18" x 16" x 14"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.60", "$12.06", "$9.35", "$6.24", "$6.08", "$5.92", "$5.85", "$5.71", "$5.51"] },
+        { label: "2 Color Imprint", prices: ["$16.21", "$12.67", "$9.95", "$6.96", "$6.78", "$6.61", "$6.53", "$6.37", "$6.14"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.39", "$13.85", "$11.10", "$8.34", "$8.12", "$7.92", "$7.82", "$7.63", "$7.36"] },
+{ label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },      
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$14.67", "$11.33", "$8.79", "$5.87", "$5.72", "$5.57", "$5.50", "$5.37", "$5.18"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5011",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Rim Base Beer Mug - 15 oz",
+  code: "IBGW5011",
+  slug: "libbey-rim-base-beer-mug-15-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '5 3/8" H x 3" Rim x 2 1/2" Base',
+  imprint: '1-3+ Colors: 2.25" W x 2.25" H || Laser: 2.25" W x 2.25" H (front side only)',
+  hideGusset: true,
+  price: 4.44,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Blue.webp", // Main product image, NO Promo
+  description: "15 oz Libbey rim base glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW5011/IBGW5011-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "15 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5011",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "18.63 lbs",
+        boxDims: '14.84" L x 13.46" W x 6.18" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$12.72", "$9.79", "$7.66", "$5.03", "$4.90", "$4.77", "$4.71", "$4.60", "$4.44"] },
+        { label: "2 Color Imprint", prices: ["$13.34", "$10.40", "$8.26", "$5.75", "$5.60", "$5.46", "$5.39", "$5.26", "$5.07"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$14.51", "$11.58", "$9.41", "$7.13", "$6.94", "$6.77", "$6.68", "$6.52", "$6.29"] },
+{ label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5092",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Tankard Starburst Beer Mug - 16 oz",
+  code: "IBGW5092",
+  slug: "libbey-tankard-starburst-beer-mug-16-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '5.125" W x 6.25" H',
+  imprint: '2.50" W x 2.50" H || Laser: 2.00" W x 2.50" H',
+  hideGusset: true,
+  price: 4.75,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW5092/IBGW5092-Clear.webp", // Main product image, NO Promo
+  description: "16 oz Libbey Tankard Starburst glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW5092/IBGW5092-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW5092/IBGW5092-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW5092/IBGW5092-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5092",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "21.13 lbs",
+        boxDims: '14.38" L x 13.44" W x 6.94" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$15.88", "$12.22", "$9.56", "$5.39", "$5.25", "$5.12", "$5.05", "$4.93", "$4.75"] },
+        { label: "2 Color Imprint", prices: ["$16.50", "$12.84", "$10.16", "$6.11", "$5.95", "$5.80", "$5.73", "$5.59", "$5.39"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$17.67", "$14.01", "$11.31", "$7.49", "$7.29", "$7.11", "$7.02", "$6.85", "$6.61"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5272",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Tavern Glass Beer Mug - 25 oz",
+  code: "IBGW5272",
+  slug: "libbey-tavern-glass-beer-mug-25-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '3.5" W x 7" H',
+  imprint: '1 Color: 3.00" W x 3.00" H || 2+ Colors: 3.00" W x 3.00" H || Laser: 2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 6.02,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Clear.webp", // Main product image, NO Promo
+  description: "25 oz Libbey Tavern glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Blue.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Red.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW5272/IBGW5272-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5272",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "32.87 lbs",
+        boxDims: '16.3" L x 15.35" W x 7.91" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$19.32", "$14.84", "$11.61", "$6.83", "$6.65", "$6.48", "$6.40", "$6.25", "$6.02"] },
+        { label: "2 Color Imprint", prices: ["$19.93", "$15.45", "$12.21", "$7.55", "$7.35", "$7.17", "$7.08", "$6.90", "$6.66"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$21.11", "$16.63", "$13.36", "$8.93", "$8.70", "$8.48", "$8.37", "$8.17", "$7.88"] },
+{ label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+{ label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }     ],
+      
+priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5273",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Groomsmen Glass Beer Mug - 12 oz",
+  code: "IBGW5273",
+  slug: "libbey-groomsmen-glass-beer-mug-12-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '4.625" W x 5.5" H',
+  imprint: '1 + Full Color: 2.25" W x 2.75" H || Laser: 2.00"W x 2.50"H',
+  hideGusset: true,
+  price: 4.74,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Blue.webp", // Main product image, NO Promo
+  description: "12 oz Libbey Groomsmen glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Pink.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Red.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW5273/IBGW5273-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5273",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "16.3 lbs",
+        boxDims: '13.31" L x 12.44" W x 6.13" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$14.38", "$11.06", "$8.65", "$5.38", "$5.24", "$5.10", "$5.04", "$4.92", "$4.74"] },
+        { label: "2 Color Imprint", prices: ["$14.99", "$11.67", "$9.25", "$6.10", "$5.94", "$5.79", "$5.72", "$5.58", "$5.38"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$16.17", "$12.85", "$10.40", "$7.48", "$7.28", "$7.10", "$7.01", "$6.84", "$6.60"] },
+{ label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+{ label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }     ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw53331",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Glass Beer Mug - 14 oz",
+  code: "IBGW53331",
+  slug: "arc-glass-beer-mug-14-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '5" W x 5.5" H',
+  imprint: '1 Color to 3+ Colors: 2.50" W x 2.50" H || Laser: 2.00" W x 2.25" H',
+  hideGusset: true,
+  price: 5.86,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Blue.webp", // Main product image, NO Promo
+  description: "14 oz ARC glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Pink.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Red.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW53331/IBGW53331-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "14 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW53331",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "18.4 lbs",
+        boxDims: '14.6" L x 14" W x 6.7" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$14.21", "$10.92", "$8.55", "$7.06", "$6.87", "$6.70", "$6.62", "$6.45", "$6.23"] },
+        { label: "2 Color Imprint", prices: ["$14.82", "$11.54", "$9.15", "$7.78", "$7.57", "$7.38", "$7.29", "$7.11", "$6.86"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$16.00", "$12.71", "$10.30", "$9.16", "$8.92", "$8.69", "$8.58", "$8.37", "$8.08"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+    ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$13.36", "$10.27", "$8.04", "$6.64", "$6.46", "$6.30", "$6.22", "$6.07", "$5.86"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw53404",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Glass Beer Mug - 25 oz",
+  code: "IBGW53404",
+  slug: "arc-glass-beer-mug-25-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '5.5" W x 6.5" H',
+  imprint: '1 Color: 2.50" W x 2.50" H || 2 Color: 2.50" W x 2.50" H || 3+ Colors: 2.50" W x 2.50" H || Laser: 2.25" W x 2.00" H',
+  hideGusset: true,
+  price: 6.36,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Clear.webp", // Main product image, NO Promo
+  description: "25 oz ARC glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Clear.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Red.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW53404/IBGW53404-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW53404",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "28 lbs",
+        boxDims: '24" x 20" x 20"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$18.60", "$14.31", "$11.18", "$7.67", "$7.47", "$7.28", "$7.19", "$7.01", "$6.77"] },
+        { label: "2 Color Imprint", prices: ["$19.22", "$14.92", "$11.78", "$8.39", "$8.17", "$7.96", "$7.86", "$7.67", "$7.40"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$20.39", "$16.10", "$12.93", "$9.77", "$9.51", "$9.27", "$9.16", "$8.93", "$8.62"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$17.49", "$13.45", "$10.51", "$7.21", "$7.02", "$6.85", "$6.76", "$6.60", "$6.36"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw97084",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Mason Jar with Handle - 16 oz",
+  code: "IBGW97084",
+  slug: "libbey-mason-jar-with-handle-16-oz",
+  category: "Beer Glasses",
+  material: "Glass",
+  size: '4.1" W x 5.3" H',
+  imprint: '1-2 Color: 1.60" W x 2.25" H || 3+ Colors: 1.75"W x 2.25"H',
+  hideGusset: true,
+  price: 3.94,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Blue.webp", // Main product image, NO Promo
+  description: "16 oz Libbey Mason Jar with handle, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW97084/IBGW97084-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW97084",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "12 lbs",
+        boxDims: '13.44" L x 13.44" W x 6" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.03", "$7.34", "$6.81", "$4.46", "$4.35", "$4.24", "$4.19", "$4.08", "$3.94"] },
+        { label: "2 Color Imprint", prices: ["$9.64", "$7.96", "$7.41", "$5.18", "$5.05", "$4.92", "$4.86", "$4.74", "$4.57"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.82", "$9.13", "$8.56", "$6.56", "$6.39", "$6.23", "$6.15", "$6.00", "$5.79"] },
+          { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw1000038",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Soccer Chalice Beer Glass - 21 oz",
+  code: "IBGW1000038",
+  slug: "libbey-soccer-chalice-beer-glass-21-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4.25" W x 7.2" H x 4" B',
+  imprint: '2" W x 2" H || Laser: 1.5" W x 1.5" H',
+  hideGusset: true,
+  price: 3.24,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW1000038/IBGW1000038-Clear.webp", // Main product image, NO Promo
+  description: "21 oz Libbey Soccer Chalice glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW1000038/IBGW1000038-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW1000038/IBGW1000038-Clear.webp"
+  ],
+
+  specs: {
+    weight: "21 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW1000038",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "23.68 lbs",
+        boxDims: '20" x 15" x 8"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.65", "$5.78", "$5.38", "$5.16", "$5.03", "$4.90", "$4.84", "$4.72", "$4.55"] },
+        { label: "2 Color Imprint", prices: ["$7.16", "$6.29", "$5.88", "$5.76", "$5.61", "$5.47", "$5.40", "$5.27", "$5.08"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.18", "$7.31", "$6.88", "$6.96", "$6.78", "$6.61", "$6.53", "$6.37", "$6.14"] },
+         { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$6.48", "$5.64", "$5.25", "$5.03", "$4.90", "$4.77", "$4.71", "$4.60", "$4.44"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5027",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Maritime Glass Beer Mug - 15 oz",
+  code: "IBGW5027",
+  slug: "libbey-maritime-glass-beer-mug-15-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5" W x 5.125" H',
+  imprint: '3.00" W x 1.90" H || Laser: 2.25" W x 1.50" H',
+  hideGusset: true,
+  price: 5.39,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Blue.webp", // Main product image, NO Promo
+  description: "15 oz Libbey Maritime glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW5027/IBGW5027-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "15 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5027",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "20.26 lbs",
+        boxDims: '15.82" L x 14.25" W x 6.02" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$16.30", "$12.53", "$9.82", "$6.11", "$5.95", "$5.80", "$5.73", "$5.59", "$5.39"] },
+        { label: "2 Color Imprint", prices: ["$16.92", "$13.14", "$10.42", "$6.83", "$6.65", "$6.48", "$6.40", "$6.25", "$6.02"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$18.09", "$14.32", "$11.57", "$8.21", "$7.99", "$7.79", "$7.70", "$7.51", "$7.24"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw38519",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Britannia Glass Beer Mug - 10 oz",
+  code: "IBGW38519",
+  slug: "arc-britannia-glass-beer-mug-10-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.00" W x 3.75" H x 2.31" B',
+  imprint: '1.25" D',
+  hideGusset: true,
+  price: 3.13,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Blue.webp", // Main product image, NO Promo
+  description: "10 oz ARC Britannia glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Pink.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Red.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Purple.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW38519/IBGW38519-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "10 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW38519",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "36 pcs",
+        boxWeight: "28.4 lbs",
+        boxDims: '16.3" L x 13.2" W x 10.8" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.99", "$8.44", "$6.69", "$3.78", "$3.68", "$3.59", "$3.54", "$3.46", "$3.34"] },
+        { label: "2 Color Imprint", prices: ["$11.51", "$8.95", "$7.19", "$4.38", "$4.27", "$4.16", "$4.11", "$4.01", "$3.86"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$12.02", "$9.46", "$7.69", "$4.98", "$4.85", "$4.73", "$4.67", "$4.55", "$4.39"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$10.34", "$7.93", "$6.29", "$3.55", "$3.46", "$3.37", "$3.33", "$3.25", "$3.13"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw8670",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Ferdinand Glass Beer Mug - 18 oz",
+  code: "IBGW8670",
+  slug: "arc-ferdinand-glass-beer-mug-18-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '7 3/8" H x 3 1/8" Rim x 2 8/9" Base',
+  imprint: '2.5"w x 2.25"h',
+  hideGusset: true,
+  price: 5.46,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Blue.webp", // Main product image, NO Promo
+  description: "18 oz ARC Ferdinand glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW8670/IBGW8670-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "18 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW8670",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "20.5 lbs",
+        boxDims: '16.5" L x 10" W x 8.1" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$18.62", "$14.33", "$11.19", "$6.59", "$6.42", "$6.25", "$6.18", "$6.03", "$5.81"] },
+        { label: "2 Color Imprint", prices: ["$19.24", "$14.94", "$11.79", "$7.31", "$7.12", "$6.94", "$6.85", "$6.68", "$6.45"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$20.41", "$16.12", "$12.94", "$8.69", "$8.46", "$8.25", "$8.15", "$7.95", "$7.67"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$17.51", "$13.47", "$10.52", "$6.19", "$6.03", "$5.88", "$5.81", "$5.66", "$5.46"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw24",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Oktoberfest Beer Mug - .5 Liter",
+  code: "IBGW24",
+  slug: "libbey-oktoberfest-beer-mug-half-liter",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '6.25"H x 3.25" W x 3.5" B',
+  imprint: '2.25" W x 2.25" H',
+  hideGusset: true,
+  price: 6.11,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Clear.webp", // Main product image, NO Promo
+  description: ".5 Liter Libbey Oktoberfest glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW24/IBGW24-Promo2.webp"
+  ],
+
+  specs: {
+    weight: ".5 Liter",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW24",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "26.1 lbs",
+        boxDims: '15.17" x 9.02" x 8.55"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$11.75", "$9.71", "$7.49", "$6.92", "$6.74", "$6.57", "$6.49", "$6.33", "$6.11"] },
+        { label: "2 Color Imprint", prices: ["$12.36", "$10.32", "$8.09", "$7.64", "$7.45", "$7.26", "$7.17", "$6.99", "$6.74"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$13.54", "$11.50", "$9.24", "$9.02", "$8.79", "$8.57", "$8.46", "$8.25", "$7.96"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw363413",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Clear Glass Beer Growler - 64 oz",
+  code: "IBGW363413",
+  slug: "clear-glass-beer-growler-64-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '11.5" H x 4.5" Base x 1.5" R',
+  imprint: '3.00"W x 3.00"H',
+  hideGusset: true,
+  price: 6.89,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW363413/IBGW363413-Clear.webp", // Main product image, NO Promo
+  description: "64 oz clear glass beer growler, perfect for craft beer lovers, events, and promotions.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW363413/IBGW363413-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW363413/IBGW363413-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW363413/IBGW363413-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "64 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW363413",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "6 pcs",
+        boxWeight: "36 lbs",
+        boxDims: '10.313" L x 15.50" W x 11.188" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$16.85", "$12.96", "$10.14", "$8.32", "$8.10", "$7.89", "$7.80", "$7.61", "$7.34"] },
+        { label: "2 Color Imprint", prices: ["$17.47", "$13.57", "$10.74", "$9.04", "$8.80", "$8.58", "$8.47", "$8.26", "$7.97"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$18.64", "$14.75", "$11.89", "$10.42", "$10.15", "$9.89", "$9.77", "$9.53", "$9.19"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$15.84", "$12.18", "$9.53", "$7.81", "$7.61", "$7.42", "$7.32", "$7.15", "$6.89"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw9800",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Colored Mason Jar with Straw - 15 oz",
+  code: "IBGW9800",
+  slug: "colored-mason-jar-with-straw-15-oz",
+  category: "Beer Mugs",
+  material: "Glass/Tin/Plastic Straws",
+  size: '5.2" H x 2.6" Rim x 2.6" Base',
+  imprint: '1.50"W x 2.00"H || Laser: 1.50"W x 2.00"H',
+  hideGusset: true,
+  price: 2.13,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW9800/IBGW9800-Green.webp", // Main product image, NO Promo
+  description: "15 oz colored glass mason jar with straw, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW9800/IBGW9800-Green.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW9800/IBGW9800-Green.webp"
+  ],
+
+  specs: {
+    weight: "15 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW9800",
+    material: "Glass/Tin/Plastic Straws",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "12.2 lbs",
+        boxDims: '17.72" L x 10.63" W x 6.3" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$14.38", "$11.06", "$8.65", "$5.14", "$5.00", "$4.88", "$4.82", "$4.70", "$4.53"] },
+        { label: "2 Color Imprint", prices: ["$14.99", "$11.67", "$9.25", "$5.86", "$5.70", "$5.56", "$5.49", "$5.36", "$5.17"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$6.76", "$5.20", "$4.07", "$2.41", "$2.35", "$2.29", "$2.26", "$2.21", "$2.13"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw9709",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Mason Jar Sampler Glass - 4.5 oz",
+  code: "IBGW9709",
+  slug: "mason-jar-sampler-glass-4-5-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.25" H x 1.5" Rim x 2" Base',
+  imprint: '1.30" W x 1.25" H',
+  hideGusset: true,
+  price: 2.02,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Blue.webp", // Main product image, NO Promo
+  description: "4.5 oz Mason Jar Sampler glass, perfect for tastings, events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW9709/IBGW9709-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "4.5 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW9709",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "96 pcs",
+        boxWeight: "29.3 lbs",
+        boxDims: '25.2" L x 14.57" W x 8.66" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.77", "$7.52", "$5.89", "$2.44", "$2.37", "$2.31", "$2.28", "$2.23", "$2.15"] },
+        { label: "2 Color Imprint", prices: ["$10.38", "$8.13", "$6.49", "$3.16", "$3.07", "$3.00", "$2.96", "$2.89", "$2.78"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.56", "$9.31", "$7.64", "$4.54", "$4.42", "$4.31", "$4.25", "$4.15", "$4.00"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$9.18", "$7.07", "$5.54", "$2.29", "$2.23", "$2.18", "$2.15", "$2.10", "$2.02"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw0625al",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Brussels Glass Beer Tankard - 16.25 oz",
+  code: "IBGW0625AL",
+  slug: "brussels-glass-beer-tankard-16-25-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3"W X 5.75"H X 3.25"B',
+  imprint: '2"W X 2.75"H || Laser: 2"W X 2.75"H',
+  hideGusset: true,
+  price: 3.27,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Blue.webp", // Main product image, NO Promo
+  description: "16.25 oz Brussels glass beer tankard, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW0625AL/IBGW0625AL-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "16.25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW0625AL",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "N/A",
+        boxWeight: "17.75 lbs",
+        boxDims: '41.6" L x 32" W x 31.1" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.77", "$7.05", "$6.15", "$3.95", "$3.85", "$3.75", "$3.70", "$3.61", "$3.48"] },
+        { label: "2 Color Imprint", prices: ["$10.38", "$7.66", "$6.75", "$4.67", "$4.55", "$4.43", "$4.38", "$4.27", "$4.12"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.56", "$8.84", "$7.90", "$6.05", "$5.89", "$5.74", "$5.67", "$5.53", "$5.34"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$9.18", "$6.63", "$5.78", "$3.71", "$3.61", "$3.52", "$3.48", "$3.39", "$3.27"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw0378fr",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Frosted Pint Glass - 16 oz",
+  code: "IBGW0378FR",
+  slug: "frosted-pint-glass-16-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.375"W x 5.8125"H',
+  imprint: '2.50" W x 2.50" H',
+  hideGusset: true,
+  price: 2.17,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW0378FR/IBGW0378FR-Frosted.webp", // Main product image, NO Promo
+  description: "16 oz frosted glass pint glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Frosted", hex: "#F5F5F5", image: "assets/assets/images/products/beer glasses/IBGW0378FR/IBGW0378FR-Frosted.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW0378FR/IBGW0378FR-Frosted.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW0378FR",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "23.08 lbs",
+        boxDims: '19.45" x 13.07" x 6.54"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.72", "$5.92", "$4.65", "$2.63", "$2.56", "$2.49", "$2.46", "$2.40", "$2.32"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.26", "$5.56", "$4.37", "$2.46", "$2.40", "$2.34", "$2.31", "$2.25", "$2.17"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5262",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Super Taro Beer Mug - 33 oz",
+  code: "IBGW5262",
+  slug: "super-taro-beer-mug-33-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '4" W x 7.87" H',
+  imprint: '1 Color: 2.25" W x 2.25" H || 2+ Full Colors: 2.50" W x 2.50" H || Laser: 2.50" W x 2.25" H',
+  hideGusset: true,
+  price: 6.38,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Blue.webp", // Main product image, NO Promo
+  description: "33 oz Super Taro glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW5262/IBGW5262-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "33 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5262",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "40 lbs",
+        boxDims: '50.6" x 38" x 21.1"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$22.98", "$17.67", "$13.82", "$7.70", "$7.50", "$7.31", "$7.22", "$7.05", "$6.80"] },
+        { label: "2 Color Imprint", prices: ["$23.59", "$18.29", "$14.42", "$8.42", "$8.21", "$8.00", "$7.90", "$7.70", "$7.43"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$24.77", "$19.46", "$15.57", "$9.80", "$9.55", "$9.31", "$9.19", "$8.97", "$8.65"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$21.60", "$16.61", "$12.99", "$7.24", "$7.05", "$6.87", "$6.78", "$6.62", "$6.38"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw0621al",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Brussels Glass Beer Tankard - 16.25 oz",
+  code: "IBGW0621AL",
+  slug: "brussels-glass-beer-tankard-16-25-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3"W X 5.75"H X 3.25"B',
+  imprint: '2"W X 2.75"H || Laser: 2"W X 2.75"H',
+  hideGusset: true,
+  price: 3.75,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW0621AL/IBGW0621AL-Pink.webp", // Main product image, NO Promo
+  description: "16.25 oz Brussels glass beer tankard, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW0621AL/IBGW0621AL-Pink.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW0621AL/IBGW0621AL-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW0621AL/IBGW0621AL-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW0621AL/IBGW0621AL-Clear.webp"
+  ],
+
+  specs: {
+    weight: "16.25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW0621AL",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "N/A",
+        boxWeight: "17.75 lbs",
+        boxDims: '41.6" L x 32" W x 31.1" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$9.77", "$7.05", "$5.45", "$4.52", "$4.41", "$4.29", "$4.24", "$4.14", "$3.99"] },
+        { label: "2 Color Imprint", prices: ["$10.38", "$7.66", "$6.05", "$5.24", "$5.11", "$4.98", "$4.92", "$4.80", "$4.63"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.56", "$8.84", "$7.20", "$6.62", "$6.45", "$6.29", "$6.21", "$6.06", "$5.84"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$9.18", "$6.63", "$5.12", "$4.25", "$4.14", "$4.03", "$3.98", "$3.89", "$3.75"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw26",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Munich Glass Beer Mug - 14 oz",
+  code: "IBGW26",
+  slug: "munich-glass-beer-mug-14-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '5.25" H x 3.15" Rim x 2.25" Base',
+  imprint: '1 Color: 2.5" W x 2.5" H || 2+ Colors: 2.25"W x 2.25"H',
+  hideGusset: true,
+  price: 3.67,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Blue.webp", // Main product image, NO Promo
+  description: "14 oz Munich glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW26/IBGW26-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "14 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW26",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "18.3 lbs",
+        boxDims: '22.05" W x 6.69" H x 22.44" L'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.18", "$7.82", "$6.15", "$4.43", "$4.31", "$4.20", "$4.15", "$4.05", "$3.91"] },
+        { label: "2 Color Imprint", prices: ["$10.79", "$8.44", "$6.75", "$5.15", "$5.01", "$4.89", "$4.83", "$4.71", "$4.54"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.97", "$9.61", "$7.90", "$6.53", "$6.36", "$6.20", "$6.12", "$5.97", "$5.76"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$9.56", "$7.35", "$5.78", "$4.16", "$4.06", "$3.95", "$3.90", "$3.81", "$3.67"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw35",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Munich Das Boot Beer Glass - 44 oz",
+  code: "IBGW35",
+  slug: "munich-das-boot-beer-glass-44-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '10” H x 4” W x 5.25” L',
+  imprint: '2.50"W x 2.00"H',
+  hideGusset: true,
+  price: 11.83,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW35/IBGW35-Clear.webp", // Main product image, NO Promo
+  description: "44 oz Munich Das Boot glass beer boot, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW35/IBGW35-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW35/IBGW35-Clear.webp"
+  ],
+
+  specs: {
+    weight: "44 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW35",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "21.38 lbs",
+        boxDims: '18.5" L x 12.6" W x 17.32" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$18.05", "$17.85", "$13.95", "$14.26", "$13.89", "$13.53", "$13.37", "$13.04", "$12.58"] },
+        { label: "2 Color Imprint", prices: ["$18.66", "$18.46", "$14.55", "$14.98", "$14.59", "$14.22", "$14.04", "$13.70", "$13.21"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$19.84", "$19.64", "$15.70", "$16.36", "$15.93", "$15.53", "$15.33", "$14.96", "$14.43"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$16.97", "$16.77", "$13.11", "$13.40", "$13.06", "$12.73", "$12.57", "$12.26", "$11.83"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw38518",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Britannia Glass Beer Mug - 20 oz",
+  code: "IBGW38518",
+  slug: "arc-britannia-glass-beer-mug-20-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '3.75" W x 4.94" H x 2.69" B',
+  imprint: '1.50”W x 1.50”H',
+  hideGusset: true,
+  price: 3.61,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Blue.webp", // Main product image, NO Promo
+  description: "20 oz ARC Britannia glass beer mug, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Blue.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Green.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Pink.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Purple.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Red.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Clear.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Black.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW38518/IBGW38518-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "20 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW38518",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "31.65 lbs",
+        boxDims: '16.3" L x 13.2" W x 10.8" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$12.72", "$9.79", "$7.66", "$4.36", "$4.24", "$4.14", "$4.08", "$3.98", "$3.84"] },
+        { label: "2 Color Imprint", prices: ["$13.34", "$10.40", "$8.26", "$5.08", "$4.94", "$4.82", "$4.76", "$4.64", "$4.48"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$14.51", "$11.58", "$9.41", "$6.46", "$6.29", "$6.13", "$6.05", "$5.90", "$5.70"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$11.96", "$9.20", "$7.20", "$4.09", "$3.99", "$3.88", "$3.84", "$3.74", "$3.61"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw363411",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Amber Glass Beer Growler - 64 oz",
+  code: "IBGW363411",
+  slug: "amber-glass-beer-growler-64-oz",
+  category: "Beer Mugs",
+  material: "Glass",
+  size: '11.5" H x 4.5" Base x 1.5" R',
+  imprint: '3.00"W x 3.00"H',
+  hideGusset: true,
+  price: 6.89,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/beer glasses/IBGW363411/IBGW363411-Amber.webp", // Main product image, NO Promo
+  description: "64 oz amber glass beer growler, perfect for craft beer lovers, events, and promotions.",
+  popular: false,
+
+  colors: [
+    { name: "Amber", hex: "#8B4513", image: "assets/assets/images/products/beer glasses/IBGW363411/IBGW363411-Amber.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/beer glasses/IBGW363411/IBGW363411-Amber.webp",
+    "assets/assets/images/products/beer glasses/IBGW363411/IBGW363411-Promo1.webp",
+    "assets/assets/images/products/beer glasses/IBGW363411/IBGW363411-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "64 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW363411",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "6 pcs",
+        boxWeight: "36 lbs",
+        boxDims: '10.313" L x 15.50" W x 11.188" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$16.99", "$13.07", "$10.23", "$8.32", "$8.10", "$7.89", "$7.80", "$7.61", "$7.34"] },
+        { label: "2 Color Imprint", prices: ["$17.60", "$13.68", "$10.83", "$9.04", "$8.80", "$8.58", "$8.47", "$8.26", "$7.97"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$18.78", "$14.86", "$11.98", "$10.42", "$10.15", "$9.89", "$9.77", "$9.53", "$9.19"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$15.96", "$12.28", "$9.62", "$7.81", "$7.61", "$7.42", "$7.32", "$7.15", "$6.89"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+//Wine Glasses Start Here//
+{
+  id: "ibgw5414al",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Rioja White Wine Glass - 10 oz",
+  code: "IBGW5414AL",
+  featureImage: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Featured.webp",
+  slug: "rioja-white-wine-glass-10-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2"W X 7.75"H X 2.75"B',
+  imprint: '1 Color to Full Color: 2.50”W x 1.50”H || Laser: 2.25”W x 1.25”H',
+  hideGusset: true,
+  price: 2.63,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Blue.webp",
+  description: "10 oz Rioja white wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Red.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Promo2.webp",
+    "assets/assets/images/products/wine glasses/IBGW5414AL/IBGW5414AL-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "10 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5414AL",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "11.84 lbs",
+        boxDims: '12.91" W x 8.5" H x 19.15" D'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.07", "$7.72", "$6.05", "$3.17", "$3.09", "$3.01", "$2.97", "$2.90", "$2.80"] },
+        { label: "2 Color Imprint", prices: ["$10.69", "$8.34", "$6.65", "$3.89", "$3.79", "$3.69", "$3.65", "$3.56", "$3.43"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.86", "$9.51", "$7.80", "$5.27", "$5.13", "$5.00", "$4.94", "$4.82", "$4.65"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$9.47", "$7.26", "$5.69", "$2.98", "$2.90", "$2.83", "$2.79", "$2.72", "$2.63"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw8303",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Stemless Wine Glass - 15 oz",
+  code: "IBGW8303",
+  featureImage: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Featured.webp",
+  slug: "arc-stemless-wine-glass-15-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.5" R x 4.5" H',
+  imprint: '2.25" W x 1.50" H || Laser: 2.25" W x 1.25" H',
+  hideGusset: true,
+  price: 2.10,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Blue.webp", // Main product image, NO Promo
+  description: "15 oz ARC stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Promo2.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Promo3.webp",
+    "assets/assets/images/products/wine glasses/IBGW8303/IBGW8303-Promo4.webp"
+  ],
+
+  specs: {
+    weight: "15 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW8303",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "5.55 lbs",
+        boxDims: '14.8" L x 10.8" W x 5" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.82", "$5.95", "$4.68", "$2.53", "$2.47", "$2.40", "$2.37", "$2.32", "$2.23"] },
+        { label: "2 Color Imprint", prices: ["$8.44", "$6.57", "$5.28", "$3.25", "$3.17", "$3.09", "$3.05", "$2.97", "$2.87"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.61", "$7.74", "$6.43", "$4.63", "$4.51", "$4.40", "$4.34", "$4.24", "$4.09"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.35", "$5.59", "$4.40", "$2.38", "$2.31", "$2.26", "$2.23", "$2.17", "$2.10"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw207",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stemless Wine Glass - 9 oz",
+  code: "IBGW207",
+  featureImage: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Featured.webp",
+  slug: "stemless-wine-glass-9-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.15" W x 3.75" H',
+  imprint: '2.25” W x 1.50” H || Laser: 2.25"W x 1.25"H',
+  hideGusset: true,
+  price: 2.08,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Blue.webp", // Main product image, NO Promo
+  description: "9 oz stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Promo2.webp",
+    "assets/assets/images/products/wine glasses/IBGW207/IBGW207-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "9 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW207",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "4.3 lbs",
+        boxDims: '12.44" L x 9.38" W x 4.25" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$6.51", "$6.06", "$5.68", "$2.35", "$2.29", "$2.23", "$2.21", "$2.15", "$2.08"] },
+        { label: "2 Color Imprint", prices: ["$7.13", "$6.68", "$6.28", "$3.07", "$2.99", "$2.92", "$2.88", "$2.81", "$2.71"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$8.30", "$7.85", "$7.43", "$4.45", "$4.34", "$4.23", "$4.17", "$4.07", "$3.93"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5468ap",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Brunello Color Hue Wine Goblet - 11 oz",
+  code: "IBGW5468AP",
+  slug: "brunello-color-hue-wine-goblet-11-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.45” W x 8.5” H x 3” B',
+  imprint: '2.5” W x 1.25" H || Laser: 2.125” W x 1.25" H',
+  hideGusset: true,
+  price: 1.93,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Blue.webp", // Main product image, NO Promo
+  description: "11 oz Brunello color hue wine goblet, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Green.webp" },
+    // Dark baad me
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW5468AP/IBGW5468AP-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "11 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5468AP",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "577.78 lbs",
+        boxDims: 'N/A'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.68", "$6.64", "$5.49", "$2.87", "$2.79", "$2.72", "$2.69", "$2.62", "$2.53"] },
+        { label: "2 Color Imprint", prices: ["$9.30", "$7.25", "$6.09", "$3.59", "$3.49", "$3.41", "$3.36", "$3.28", "$3.17"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$10.47", "$8.43", "$7.24", "$4.97", "$4.84", "$4.72", "$4.66", "$4.54", "$4.38"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$6.60", "$5.04", "$4.17", "$2.18", "$2.13", "$2.07", "$2.05", "$2.00", "$1.93"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw8832",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stemless Etched Wine Glass - 9 oz",
+  code: "IBGW8832",
+  featureImage: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Featured.webp",
+  slug: "stemless-etched-wine-glass-9-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.25” W x 4”H',
+  imprint: '2.25”W x 1.50”H || Laser: 2.25"W x 1.25"H',
+  hideGusset: true,
+  price: 2.11,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Blue.webp", // Main product image, NO Promo
+  description: "9 oz stemless etched wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Promo2.webp",
+    "assets/assets/images/products/wine glasses/IBGW8832/IBGW8832-Promo3.webp"
+  ],
+
+  specs: {
+    weight: "9 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW8832",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "4.3 lbs",
+        boxDims: '12.3" L x 9.4" W x 4.3" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.85", "$7.05", "$6.29", "$2.54", "$2.48", "$2.42", "$2.39", "$2.33", "$2.24"] },
+        { label: "2 Color Imprint", prices: ["$8.47", "$7.66", "$6.89", "$3.26", "$3.18", "$3.10", "$3.06", "$2.99", "$2.88"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.64", "$8.84", "$8.04", "$4.64", "$4.52", "$4.41", "$4.35", "$4.25", "$4.10"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.38", "$6.63", "$5.91", "$2.39", "$2.33", "$2.27", "$2.24", "$2.18", "$2.11"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw8304",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Stemless Wine Glass - 21 oz",
+  code: "IBGW8304",
+  slug: "arc-stemless-wine-glass-21-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '3" W x 5" H',
+  imprint: '3.00" W x 2.00" H || Laser: 2.50" W x 1.50" H',
+  hideGusset: true,
+  price: 2.36,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Blue.webp", // Main product image, NO Promo
+  description: "21 oz ARC stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Blue.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Red.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW8304/IBGW8304-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "21 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW8304",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "6.85 lbs",
+        boxDims: '15.8" L x 12" W x 5.2" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.10", "$6.22", "$4.88", "$2.84", "$2.77", "$2.70", "$2.67", "$2.60", "$2.51"] },
+        { label: "2 Color Imprint", prices: ["$8.71", "$6.83", "$5.48", "$3.56", "$3.47", "$3.38", "$3.34", "$3.26", "$3.14"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.89", "$8.01", "$6.63", "$4.94", "$4.82", "$4.69", "$4.64", "$4.52", "$4.36"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.61", "$5.85", "$4.59", "$2.68", "$2.61", "$2.54", "$2.51", "$2.45", "$2.36"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw0760al",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Silicia Stemless Wine Glass - 12 oz",
+  code: "IBGW0760AL",
+  slug: "silicia-stemless-wine-glass-12-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.4” W x 4.5” H',
+  imprint: '1 Color: 1.5"W x 1.75"H || 2 - Full Color: 1.50"W x 2.25"H || Laser: 1.50"W x 2.25"H',
+  hideGusset: true,
+  price: 1.78,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Pink.webp", // Main product image, colorful (Pink), NO Promo
+  description: "12 oz Silicia stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Pink.webp" },
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Green.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW0760AL/IBGW0760AL-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW0760AL",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "11.22 lbs",
+        boxDims: '14.09" W x 9.06" H x 21" D'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$3.42", "$3.41", "$3.25", "$2.15", "$2.09", "$2.04", "$2.01", "$1.96", "$1.90"] },
+        { label: "2 Color Imprint", prices: ["$4.03", "$4.02", "$3.85", "$2.87", "$2.79", "$2.72", "$2.69", "$2.62", "$2.53"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$5.21", "$5.20", "$5.00", "$4.25", "$4.14", "$4.03", "$3.98", "$3.89", "$3.75"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$3.21", "$3.20", "$3.06", "$2.02", "$1.96", "$1.91", "$1.89", "$1.84", "$1.78"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw102",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Champagne Flute - 6.7 oz",
+  code: "IBGW102",
+  slug: "plastic-champagne-flute-6-7-oz",
+  category: "Wine Glasses",
+  material: "PS Material",
+  size: '2.5"w x 7"h',
+  imprint: '1.00" W x 1.5" H',
+  hideGusset: true,
+  price: 3.13,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW102/IBGW102-Clear.webp", // Main product image, NO Promo
+  description: "6.7 oz durable plastic champagne flute made from versatile PS material. Hand wash only.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW102/IBGW102-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW102/IBGW102-Clear.webp"
+  ],
+
+  specs: {
+    weight: "6.7 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW102",
+    material: "PS Material",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "7.3 lbs",
+        boxDims: '13.78" L x 13.78" W x 8.27" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$12.22", "$9.40", "$7.35", "$3.78", "$3.68", "$3.59", "$3.54", "$3.46", "$3.34"] },
+        { label: "2 Color Imprint", prices: ["$12.84", "$10.01", "$7.95", "$4.50", "$4.38", "$4.27", "$4.22", "$4.12", "$3.97"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$11.49", "$8.84", "$6.91", "$3.55", "$3.46", "$3.37", "$3.33", "$3.25", "$3.13"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw8766",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Libbey Wine Glass - 6.5 oz",
+  code: "IBGW8766",
+  slug: "libbey-wine-glass-6-5-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.5" W x 6.75" H',
+  imprint: '2.00" W x 1.125" H || Laser: 2.00" W x 1.125" H',
+  hideGusset: true,
+  price: 2.91,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Green.webp", // Main product image, colorful, NO Promo
+  description: "6.5 oz Libbey glass wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW8766/IBGW8766-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "6.5 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW8766",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "36 pcs",
+        boxWeight: "12.2 lbs",
+        boxDims: '17.5" L x 8.81" W x 13.94" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.08", "$7.75", "$6.08", "$3.30", "$3.21", "$3.13", "$3.09", "$3.02", "$2.91"] },
+        { label: "2 Color Imprint", prices: ["$10.70", "$8.37", "$6.68", "$4.02", "$3.92", "$3.82", "$3.77", "$3.68", "$3.55"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$11.87", "$9.54", "$7.83", "$5.40", "$5.26", "$5.13", "$5.06", "$4.94", "$4.76"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw104",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Stemless Plastic Wine Glass - 10 oz",
+  code: "IBGW104",
+  slug: "stemless-plastic-wine-glass-10-oz",
+  category: "Wine Glasses",
+  material: "PS Material",
+  size: '2.5"w x 4"h',
+  imprint: '2.50" W x 1.50" H',
+  hideGusset: true,
+  price: 2.24,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW104/IBGW104-Clear.webp", // Main product image, NO Promo
+  description: "10 oz stemless plastic wine glass made from durable PS material, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW104/IBGW104-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW104/IBGW104-Clear.webp"
+  ],
+
+  specs: {
+    weight: "10 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW104",
+    material: "PS Material",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "50 pcs",
+        boxWeight: "4.9 lbs",
+        boxDims: '15.75" L x 15.75" W x 7.87" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$10.73", "$8.23", "$6.45", "$2.68", "$2.61", "$2.54", "$2.51", "$2.45", "$2.36"] },
+        { label: "2 Color Imprint", prices: ["$11.34", "$8.85", "$7.05", "$3.40", "$3.31", "$3.22", "$3.18", "$3.11", "$3.00"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$10.20", "$7.82", "$6.13", "$2.54", "$2.48", "$2.42", "$2.39", "$2.33", "$2.24"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw101",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic White Wine Glass - 10 oz",
+  code: "IBGW101",
+  slug: "plastic-white-wine-glass-10-oz",
+  category: "Wine Glasses",
+  material: "PS Material",
+  size: '3"w x 7"h',
+  imprint: '1 Color: 2.75" W x 1.50" H || 2 Color: 2.00" W x 1.25" H',
+  hideGusset: true,
+  price: 3.17,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW101/IBGW101-Clear.webp", // Main product image, NO Promo
+  description: "10 oz plastic white wine glass made from durable PS material, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW101/IBGW101-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW101/IBGW101-Clear.webp"
+  ],
+
+  specs: {
+    weight: "10 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW101",
+    material: "PS Material",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "25 pcs",
+        boxWeight: "7.7 lbs",
+        boxDims: '16.54" L x 16.54" W x 8.27" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$12.22", "$9.40", "$7.35", "$3.78", "$3.68", "$3.59", "$3.54", "$3.46", "$3.34"] },
+        { label: "2 Color Imprint", prices: ["$12.84", "$10.01", "$7.95", "$4.50", "$4.38", "$4.27", "$4.22", "$4.12", "$3.97"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$11.61", "$8.93", "$6.98", "$3.59", "$3.49", "$3.41", "$3.36", "$3.28", "$3.17"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw5477al",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Bolonia Wine Glass - 12 oz",
+  code: "IBGW5477AL",
+  slug: "bolonia-wine-glass-12-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '2.5"W x 8.25"H x 3"B',
+  imprint: '2.25"W x 1.5"H',
+  hideGusset: true,
+  price: 2.09,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Green.webp", // Main product image, colorful Green, NO Promo
+  description: "12 oz Bolonia glass wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW5477AL/IBGW5477AL-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "12 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW5477AL",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "N/A",
+        boxDims: 'N/A'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.52", "$5.37", "$4.25", "$2.51", "$2.44", "$2.38", "$2.35", "$2.29", "$2.21"] },
+        { label: "2 Color Imprint", prices: ["$8.13", "$5.98", "$4.85", "$3.23", "$3.14", "$3.06", "$3.03", "$2.95", "$2.85"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.31", "$7.16", "$6.00", "$4.61", "$4.49", "$4.37", "$4.32", "$4.21", "$4.07"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.07", "$5.04", "$3.99", "$2.36", "$2.30", "$2.24", "$2.22", "$2.16", "$2.09"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw106",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Plastic Stemless Wine Glass - 16 oz",
+  code: "IBGW106",
+  slug: "plastic-stemless-wine-glass-16-oz",
+  category: "Wine Glasses",
+  material: "PET Material",
+  size: '2.75" W x 4.75" H',
+  imprint: '2.50" W x 1.75" H',
+  hideGusset: true,
+  price: 2.04,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Blue.webp", // Main product image, colorful Blue, NO Promo
+  description: "16 oz plastic stemless wine glass made from durable PET material, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Blue.webp" },
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Clear.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW106/IBGW106-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "16 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW106",
+    material: "PET Material",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "60 pcs",
+        boxWeight: "8 lbs",
+        boxDims: '17" x 13" x 15"'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$8.18", "$6.30", "$4.92", "$2.44", "$2.37", "$2.31", "$2.28", "$2.23", "$2.15"] },
+        { label: "2 Color Imprint", prices: ["$8.80", "$6.91", "$5.52", "$3.16", "$3.07", "$3.00", "$2.96", "$2.89", "$2.78"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.77", "$5.98", "$4.67", "$2.32", "$2.26", "$2.20", "$2.17", "$2.12", "$2.04"] }
+      ],
+      priceIncludes: "Blank",
+      leadTime: "Within 2 to 3 Business Days",
+      moq: "12 Pcs - Pls contact us for pricing"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgwc102",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "Lead Free Crystal Wine Glass - 13.25 oz",
+  code: "IBGWC102",
+  slug: "lead-free-crystal-wine-glass-13-25-oz",
+  category: "Wine Glasses",
+  material: "Lead Free Crystal Glass",
+  size: '8 13/16" H x 2 3/8" Rim x 3" Base',
+  imprint: '1 Color: 2.5"w x 1.75"h || 2+ Colors: 2.50" W x 1.75" H || Laser: 2.25" W x 1.25" H',
+  hideGusset: true,
+  price: 7.02,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Green.webp", // Main product image, colorful Green, NO Promo
+  description: "13.25 oz lead free crystal glass wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGWC102/IBGWC102-Promo1.webp"
+  ],
+
+  specs: {
+    weight: "13.25 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGWC102",
+    material: "Lead Free Crystal Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "24 pcs",
+        boxWeight: "13.1 lbs",
+        boxDims: '20.87" L x 14.57" W x 10.24" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$25.93", "$20.04", "$15.59", "$7.96", "$7.75", "$7.55", "$7.46", "$7.28", "$7.02"] },
+        { label: "2 Color Imprint", prices: ["$26.54", "$20.65", "$16.19", "$8.68", "$8.45", "$8.24", "$8.13", "$7.94", "$7.66"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$27.72", "$21.83", "$17.34", "$10.06", "$9.79", "$9.55", "$9.43", "$9.20", "$8.87"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    }
+  },
+
+  additionalCharges: {
+    setupCharge: "$56.25 (V)",
+    repeatSetup: "Free",
+    pmsMatch: "We only offer close Match or contact us for standard PMS colors",
+    lessThanMinimum: "Call for pricing",
+    colorChangeFee: "$18.75 (V)",
+    sampleProof: "Contact for pricing",
+    artworkCharges: "$75.00 (V) / Hour",
+    secondSideImprint: "$1.00 (G) for Any Amount of Colors"
+  }
+},
+{
+  id: "ibgw2015",
+  isBelpromo: true,
+  templatesAvailable: false,
+  name: "ARC Perfection Stemless Wine Glass - 5.5 oz",
+  code: "IBGW2015",
+  slug: "arc-perfection-stemless-wine-glass-5-5-oz",
+  category: "Wine Glasses",
+  material: "Glass",
+  size: '3 1/4" H x 1 7/8" Rim x 1 1/2" Base',
+  imprint: '1 color to 3+ colors: 2.00”W x 1.25”H || Laser: 1.75”W x 1.00”H',
+  hideGusset: true,
+  price: 2.12,
+  originalPrice: 50.00,
+  image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Green.webp", // Main product image, colorful Green, NO Promo
+  description: "5.5 oz ARC Perfection stemless wine glass, perfect for events, promotions, and parties.",
+  popular: false,
+
+  colors: [
+    // Colorful pehle
+    { name: "Green", hex: "#008000", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Green.webp" },
+    { name: "Pink", hex: "#FFC0CB", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Pink.webp" },
+    { name: "Purple", hex: "#800080", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Purple.webp" },
+    { name: "Red", hex: "#FF0000", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Red.webp" },
+    { name: "Blue", hex: "#0047AB", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Blue.webp" },
+    // Neutral/Dark baad me
+    { name: "Clear", hex: "#F0F8FF", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Clear.webp" },
+    { name: "Black", hex: "#000000", image: "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Black.webp" }
+  ],
+
+  images: [
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Green.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Pink.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Purple.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Red.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Blue.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Clear.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Black.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Promo1.webp",
+    "assets/assets/images/products/wine glasses/IBGW2015/IBGW2015-Promo2.webp"
+  ],
+
+  specs: {
+    weight: "5.5 oz",
+    imprintPlacement: "Front Side, Back Side or Both Side",
+    specSample: "Free Spec Sample with Free Ground Shipping",
+    itemNo: "IBGW2015",
+    material: "Glass",
+    printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+    packagingOptions: [
+      {
+        type: "Case",
+        qtyPerBox: "12 pcs",
+        boxWeight: "5.7 lbs",
+        boxDims: '16" L x 10.8" W x 3.8" H'
+      }
+    ]
+  },
+
+  pricing: {
+    spot: {
+      label: "PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "1 Color Imprint", prices: ["$7.79", "$5.99", "$4.69", "$2.56", "$2.49", "$2.43", "$2.40", "$2.34", "$2.26"] },
+        { label: "2 Color Imprint", prices: ["$8.41", "$6.61", "$5.29", "$3.28", "$3.19", "$3.11", "$3.07", "$3.00", "$2.89"] },
+        { label: "Colors - Full Color - 1 Location", prices: ["$9.58", "$7.78", "$6.44", "$4.66", "$4.54", "$4.42", "$4.37", "$4.26", "$4.11"] },
+        { label: "Color Bottom Add", prices: ["$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58", "$1.58"] },
+        { label: "Add Location", prices: ["$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19", "$1.19"] }
+      ],
+      priceIncludes: "1 Location",
+      printMethods: "Our Drinkware is printed with UV DTF for 2 Color & Full Color Designs. PLEASE NOTE THESE ARE NOT SCREEN PRINTED OR SPOT PRINTED.",
+      leadTime: "5-7 Business Days after Art Approval",
+      setupCharge: "$56.25 (V)",
+      repeatSetup: "Free"
+    },
+    blank: {
+      label: "BLANK PRICING (USD)",
+      quantities: [12, 24, 36, 72, 144, 288, 576, 1008, 2016],
+      rows: [
+        { label: "Blank", prices: ["$7.32", "$5.64", "$4.41", "$2.40", "$2.34", "$2.28", "$2.25", "$2.20", "$2.12"] }
       ],
       priceIncludes: "Blank",
       leadTime: "Within 2 to 3 Business Days",
@@ -44677,27 +56468,30 @@ function initFreightModal() {
 
     // ============================================================
     // ✅ BELPROMO HELPERS — sirf tab padding karo jab 9 se kam hon
-    // (Ceramic mugs jaise 9-qty items bilkul untouched rahenge)
+    // ✅ FIX: Paper cups (12, 36, 72...) me 24 prepend nahi hoga
     // ============================================================
     const originalQty = data.quantities || [];
     const targetQty = 9;
 
-    // Kitni quantities missing hain (9 tak pahunchne ke liye)
+    // Standard Belpromo quantities
     const STANDARD_QTY = [12, 24, 36, 72, 144, 288, 576, 1008, 2016];
-const isStandardTier = originalQty.every(q => STANDARD_QTY.includes(Number(q)));
-const missingCount = (product.isBelpromo && isStandardTier)
-    ? Math.max(0, targetQty - originalQty.length)
-    : 0;
+    const isStandardTier = originalQty.every(q => STANDARD_QTY.includes(Number(q)));
 
-    // Priority order: pehle 12, phir 24, phir 2016 — jitni zaroorat ho utni
+    const has12 = originalQty.includes(12) || originalQty.includes('12');
+    const has24 = originalQty.includes(24) || originalQty.includes('24');
+    const has2016 = originalQty.includes(2016) || originalQty.includes('2016');
+
+    const shouldPad = product.isBelpromo && isStandardTier && (originalQty.length < targetQty) && 
+                      (has12 && !has24 && !has2016);
+
+    const missingCount = shouldPad ? Math.max(0, targetQty - originalQty.length) : 0;
+
     const padCandidates = [12, 24, 2016].filter(
         q => !originalQty.includes(q) && !originalQty.includes(String(q))
     );
 
-    // Sirf missingCount jitni padding lo
     const padQty = padCandidates.slice(0, missingCount);
 
-    // 12/24 start mein prepend, 2016 1008 ke baad
     const prependQty = padQty.filter(q => q === 12 || q === 24);
     const prependCount = prependQty.length;
 
@@ -44711,25 +56505,21 @@ const missingCount = (product.isBelpromo && isStandardTier)
     // HEADER RENDER
     // ============================================================
     if (thead) {
-        // ✅ Cups ke blank tab me bhi quantities show karo
         const isCupBlank = isBlank && product.isBelpromo && data.quantities;
 
         thead.style.display = (isBlank && !isCupBlank) ? 'none' : '';
         if (!isBlank || isCupBlank) {
-            // Final quantities array banao: [12, 24, ...original with 2016 inserted]
             let quantities = [...prependQty, ...originalQty];
             if (insert2016AfterIndex !== -1) {
                 const insertAt = prependCount + insert2016AfterIndex + 1;
                 quantities.splice(insertAt, 0, 2016);
             }
 
-            // ✅ Belpromo ke liye "Pieces" label, warna "Quantity"
             const qtyLabel = product.isBelpromo ? 'Quantity (Pcs)' : 'Quantity';
 
             let html = `<tr style="color: #C81F45 !important; text-transform: uppercase; letter-spacing: 0.05em;">
 <th style="color: #C81F45 !important; text-align: left;">${qtyLabel}</th>`;
 
-            // ✅ Hard-coded 10 nahi — actual quantities length (ceramic mugs = 9, ASW47 = 8)
             for (let i = 0; i < quantities.length; i++) {
                 html += `<th id="p-qty-${i + 1}" style="color: #C81F45 !important;">${quantities[i]}</th>`;
             }
@@ -44744,26 +56534,21 @@ const missingCount = (product.isBelpromo && isStandardTier)
 
     // ============================================================
     // ✅ Helper: ek row ke liye price cells render karo
-    // (12/24 prepend + 2016 insertion ke saath — sirf jab padding ho)
     // ============================================================
     function renderPriceCells(row) {
         let cells = '';
 
-        // 1. Start mein — (12, 24 ke liye) — sirf jab prependCount > 0
         for (let p = 0; p < prependCount; p++) {
             cells += `<td class="text-brand-text text-center">—</td>`;
         }
 
-        // 2. Original prices, 2016 ke baad — insert karo
         for (let i = 0; i < row.prices.length; i++) {
-            // Agar 1008 ke baad 2016 insert karna hai
             if (insert2016AfterIndex !== -1 && i === insert2016AfterIndex + 1) {
                 cells += `<td class="text-brand-text text-center">—</td>`;
             }
             cells += `<td class="text-brand-text">${row.prices[i]}</td>`;
         }
 
-        // 3. Agar 1008 last tha aur 2016 uske baad insert karna hai
         if (insert2016AfterIndex !== -1 && insert2016AfterIndex === row.prices.length - 1) {
             cells += `<td class="text-brand-text text-center">—</td>`;
         }
@@ -44772,10 +56557,9 @@ const missingCount = (product.isBelpromo && isStandardTier)
     }
 
     // ============================================================
-    // ✅ BLANK TAB (Center aligned - jaise Blankets page par)
+    // ✅ BLANK TAB (Center aligned)
     // ============================================================
     if (isBlank) {
-        // 1. Blank Pricing Rows (bags, blankets, cups)
         if (product.isBelpromo && data.quantities) {
             if (data.rows) {
                 data.rows.forEach((row) => {
@@ -44788,7 +56572,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
                 });
             }
         }
-        // ✅ Baaki products ke liye purana behavior (single price)
         else if (data.rows) {
             data.rows.forEach((row) => {
                 const tr = document.createElement('tr');
@@ -44801,7 +56584,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
             });
         }
 
-        // 2. Base Price (T-shirts, hoodies)
         if (data.basePrice) {
             const tr = document.createElement('tr');
             tr.innerHTML = `
@@ -44812,7 +56594,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
             pricingBody.appendChild(tr);
         }
 
-        // 3. Upsize Charges (T-shirts, hoodies)
         if (data.upsizeCharges) {
             const headingTr = document.createElement('tr');
             headingTr.innerHTML = `
@@ -44833,27 +56614,24 @@ const missingCount = (product.isBelpromo && isStandardTier)
             });
         }
 
-        // ✅ Setup aur Repeat containers ko hide karo
         const setupContainer = document.getElementById('setup-charge-container');
         const repeatContainer = document.getElementById('repeat-setup-container');
         if (setupContainer) setupContainer.style.display = 'none';
         if (repeatContainer) repeatContainer.style.display = 'none';
 
-        // ✅ Grid ko CENTER karo
         adjustInfoGrid();
     } else {
         // ============================================================
-        // ✅ SPOT / TRANSFER / LASER TAB (Normal rendering)
+        // ✅ SPOT / TRANSFER / LASER TAB
         // ============================================================
         if (data.rows) {
             data.rows.forEach((row, index) => {
                 const tr = document.createElement('tr');
-                const isExtraRow = index >= 2; // ADD LOCATION, ADD COLOR
+                const isExtraRow = index >= 2; // ✅ Har product me pehli 2 rows visible, baaki View More pe
 
                 let html = `<td class="font-medium text-brand-textSecondary">${row.label}</td>`;
                 html += renderPriceCells(row);
 
-                // ✅ REGEX FIX — trailing space aur (V) suffix bhi handle hoga
                 const isExtraCharge = /ADD\s*(LOCATION|COLOR)/i.test(row.label || '');
 
                 if (isExtraCharge) {
@@ -44864,7 +56642,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
 
                 tr.innerHTML = html;
 
-                // ✅ Extra rows ke liye class (View More ke liye)
                 if (isExtraRow) {
                     tr.className = 'pricing-extra-row';
                 }
@@ -44873,27 +56650,22 @@ const missingCount = (product.isBelpromo && isStandardTier)
             });
         }
 
-        // ============================================================
-        // ✅ SPOT / TRANSFER / LASER GRID - Center aligned
-        // ============================================================
         const infoGrid = document.getElementById('dynamic-info-grid');
         if (infoGrid) {
             const setupContainer = document.getElementById('setup-charge-container');
             const repeatContainer = document.getElementById('repeat-setup-container');
 
-            // Setup aur Repeat ko show karo (agar product mein hide nahi hai)
             if (setupContainer) setupContainer.style.display = 'flex';
             if (repeatContainer) {
                 repeatContainer.style.display = product.hideImprint ? 'none' : 'flex';
             }
 
-            // ✅ Grid ko CENTER karo
             adjustInfoGrid();
         }
     }
 
     // ============================================================
-    // ✅ PRINT METHODS NOTE (Sab tabs ke liye, function ke aakhir me)
+    // ✅ PRINT METHODS NOTE
     // ============================================================
     const printNote = document.getElementById('print-methods-note');
     const printText = document.getElementById('print-methods-text');
@@ -45067,7 +56839,10 @@ const missingCount = (product.isBelpromo && isStandardTier)
         productSubtitle.textContent = product.subtitle || '';
         productDescription.textContent = product.description;
         productSize.textContent = product.size;
-        productImprint.innerHTML = (product.imprint || '10"W x 8"H').replace(/\|/g, '<br>');
+        productImprint.innerHTML = (product.imprint || '10"W x 8"H')
+    .split('|')
+    .map(line => `<div class="leading-tight">${line.trim()}</div>`)
+    .join('');
         productNameBreadcrumb.textContent = product.name;
         // ✅ Belpromo products ke liye featureImage logic
         if (product.isBelpromo && product.featureImage) {
@@ -45310,15 +57085,15 @@ const missingCount = (product.isBelpromo && isStandardTier)
     }
 
     // ✅ NEW HELPER: Check karo kya extra rows (ADD COLOR etc.) available hain
-    function hasExtraPricingRows(product) {
+   function hasExtraPricingRows(product) {
         const spot = product.pricing?.spot;
         const transfer = product.pricing?.transfer;
         const laser = product.pricing?.laserEngraving || product.pricing?.laser;
 
-        // ✅ ADD COLOR ya ADD LOCATION — dono me se koi bhi ho to extra rows hain
         const hasExtraRow = (rows) => {
             if (!Array.isArray(rows)) return false;
-            return rows.some(r => /ADD\s*(COLOR|LOCATION)/i.test(r.label || ''));
+            // ✅ rows > 2 OR koi ADD row ho
+            return rows.length > 2 || rows.some(r => /ADD\s*(COLOR|LOCATION)/i.test(r.label || ''));
         };
 
         if (spot && hasExtraRow(spot.rows)) return true;
@@ -45335,13 +57110,9 @@ const missingCount = (product.isBelpromo && isStandardTier)
         const viewMoreBtn = document.getElementById('viewMorePricingBtn');
         const pricing = product.pricing || {};
 
-        // ✅ Check karo konsi tabs available hain
         const hasSpot = !!pricing.spot;
         const hasTransfer = !!pricing.transfer;
         const hasBlank = !!pricing.blank;
-
-        // ✅ NEW: Laser Engraving (sirf Belpromo products ke liye)
-        // pricing.laserEngraving ya pricing.laser dono support
         const hasLaser = product.isBelpromo && !!(pricing.laserEngraving || pricing.laser);
 
         if (!hasSpot && !hasTransfer && !hasBlank && !hasLaser) {
@@ -45349,16 +57120,12 @@ const missingCount = (product.isBelpromo && isStandardTier)
             return;
         }
 
-        // ✅ Flexbox layout - har tab apni jagah
         container.className = 'flex gap-1 sm:gap-2 mb-3 sm:mb-4';
 
         let tabsHTML = '';
 
-        // 1. Spot Printing / Imprint Pricing Matrix (agar available hai)
         if (hasSpot) {
-            // ✅ Belpromo ke liye "IMPRINT PRICING MATRIX", warna "SPOT PRINTING"
             const spotLabel = product.isBelpromo ? 'IMPRINT PRICING MATRIX' : 'SPOT PRINTING';
-
             tabsHTML += `
             <button class="flex-1 border border-brand-crimson bg-brand-crimson/10 text-brand-crimson 
                     py-2 sm:py-2.5 text-[10px] sm:text-xs font-semibold rounded tracking-wider" 
@@ -45368,7 +57135,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
         `;
         }
 
-        // 2. Heat Transfer (agar available hai)
         if (hasTransfer) {
             tabsHTML += `
             <button class="flex-1 border border-brand-border hover:border-brand-text/20 
@@ -45380,7 +57146,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
         `;
         }
 
-        // ✅ 3. NEW: LASER ENGRAVING tab (sirf agar data available ho)
         if (hasLaser) {
             tabsHTML += `
             <button class="flex-1 border border-brand-border hover:border-brand-text/20 
@@ -45392,12 +57157,10 @@ const missingCount = (product.isBelpromo && isStandardTier)
         `;
         }
 
-        // ✅ Agar na Transfer hai na Laser, to empty placeholder (layout ke liye)
         if (!hasTransfer && !hasLaser) {
             tabsHTML += `<div class="flex-1"></div>`;
         }
 
-        // 4. Blank (agar available hai)
         if (hasBlank) {
             tabsHTML += `
             <button class="flex-1 border border-brand-border hover:border-brand-text/20 
@@ -45412,6 +57175,9 @@ const missingCount = (product.isBelpromo && isStandardTier)
         container.innerHTML = tabsHTML;
 
         // ✅ DYNAMIC methodInfo - product ke pricing data se
+        const spotRows = pricing.spot?.rows || [];
+        const laserRows = (pricing.laserEngraving || pricing.laser)?.rows || [];
+
         const methodInfo = {
             spot: {
                 leadTime: pricing.spot?.leadTime || '5-7 Business Days',
@@ -45421,9 +57187,7 @@ const missingCount = (product.isBelpromo && isStandardTier)
                 showRepeatSetup: true,
                 showSetupCharge: true,
                 priceIncludes: pricing.spot?.priceIncludes || '1 Color, 1 Location',
-                showViewMore: pricing.spot?.rows
-                    ? pricing.spot.rows.some(r => /ADD\s*(COLOR|LOCATION)/i.test(r.label || ''))
-                    : false
+                showViewMore: spotRows.length > 2 || spotRows.some(r => /ADD\s*(COLOR|LOCATION)/i.test(r.label || ''))
             },
             transfer: {
                 leadTime: pricing.transfer?.leadTime || '7-9 Business Days',
@@ -45435,7 +57199,6 @@ const missingCount = (product.isBelpromo && isStandardTier)
                 priceIncludes: pricing.transfer?.priceIncludes || 'Heat Transfer, 1 Location',
                 showViewMore: false
             },
-            // ✅ NEW: LASER ENGRAVING ka methodInfo
             laser: {
                 leadTime: (pricing.laserEngraving || pricing.laser)?.leadTime || '5-7 Business Days',
                 leadLabel: 'Production Time',
@@ -45444,9 +57207,7 @@ const missingCount = (product.isBelpromo && isStandardTier)
                 showRepeatSetup: true,
                 showSetupCharge: true,
                 priceIncludes: (pricing.laserEngraving || pricing.laser)?.priceIncludes || 'Laser Engraved, 1 Location',
-                showViewMore: (pricing.laserEngraving || pricing.laser)?.rows
-                    ? (pricing.laserEngraving || pricing.laser).rows.some(r => /ADD\s*(COLOR|LOCATION)/i.test(r.label || ''))
-                    : false
+                showViewMore: laserRows.length > 2 || laserRows.some(r => /ADD\s*(COLOR|LOCATION)/i.test(r.label || ''))
             },
             blank: {
                 leadTime: pricing.blank?.leadTime || 'Within 1-2 Business Days',
@@ -45460,17 +57221,14 @@ const missingCount = (product.isBelpromo && isStandardTier)
             }
         };
 
-        // ✅ Event listeners sirf buttons pe lagao (empty div pe nahi)
         container.querySelectorAll('button').forEach(tab => {
             tab.addEventListener('click', function () {
                 const method = this.dataset.method;
                 currentMethod = method;
 
-                // Saare buttons ka style reset karo
                 container.querySelectorAll('button').forEach(t => {
                     t.className = 'flex-1 border border-brand-border hover:border-brand-text/20 text-brand-textSecondary hover:text-brand-text transition-colors py-2 sm:py-2.5 text-[10px] sm:text-xs font-semibold rounded tracking-wider';
                 });
-                // Active button ka style lagao
                 this.className = 'flex-1 border border-brand-crimson bg-brand-crimson/10 text-brand-crimson py-2 sm:py-2.5 text-[10px] sm:text-xs font-semibold rounded tracking-wider';
 
                 renderPricing(method);
@@ -45509,13 +57267,11 @@ const missingCount = (product.isBelpromo && isStandardTier)
             });
         });
 
-        // ✅ Pehla available tab (Spot/Imprint) automatically click karo
         const firstTab = container.querySelector('button');
         if (firstTab) {
             firstTab.click();
         }
     }
-
     // ============================================================
     // ✅ DYNAMIC GRID ADJUSTMENT
     // ============================================================

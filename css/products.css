@@ -540,7 +540,7 @@
 
     .popular-card .popular-code {
       font-size: 16 px;
-      color: #6B6B8A;
+      color: #151553;
       margin-bottom: 4px;
     }
 
@@ -854,3 +854,101 @@
         gap: 16px !important;
       }
     }
+
+
+    /* New slider Logic Here */
+/* ============================================================
+   POPULAR MARQUEE — FINAL (continuous smooth scroll + layout safe)
+   ============================================================ */
+
+/* ✅ Right content column ko shrink hone do — warna grid screen se bahar nikal jata hai */
+main > div.flex-1,
+#popular-section,
+#product-grid {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#popular-section {
+  overflow: hidden;
+}
+
+#product-grid {
+  width: 100%;
+}
+
+/* ✅ Marquee wrapper — edges pe fade, page se bahar nahi nikalta */
+.popular-marquee-wrap {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 8px 0 16px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+}
+
+/* ✅ Actual moving track */
+#popular-grid {
+  display: flex !important;
+  flex-wrap: nowrap;
+  gap: 16px;
+  width: max-content;
+  max-width: none;
+  animation: popularMarquee 20s linear infinite;
+  will-change: transform;
+}
+
+/* Hover pe pause */
+.popular-marquee-wrap:hover #popular-grid {
+  animation-play-state: paused;
+}
+
+@keyframes popularMarquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ✅ Cards — fixed width, float animation band */
+#popular-grid .popular-card {
+  flex: 0 0 240px;
+  margin: 0;
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+/* ✅ Images — badi nahi, square contain */
+#popular-grid .popular-card .popular-image {
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  padding: 10px;
+  background: #F8F9FC;
+}
+
+/* ✅ Clones pe click/pointer band (seamless loop ke liye) */
+#popular-grid .marquee-clone {
+  pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #popular-grid .popular-card {
+    flex: 0 0 200px;
+  }
+  #popular-grid {
+    animation-duration: 22s;
+  }
+}
+
+@media (max-width: 480px) {
+  #popular-grid .popular-card {
+    flex: 0 0 170px;
+  }
+  #popular-grid .popular-card .popular-image {
+    aspect-ratio: 4 / 3;
+  }
+  #popular-grid {
+    animation-duration: 18s;
+  }
+}
